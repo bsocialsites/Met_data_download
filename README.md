@@ -1,214 +1,177 @@
-# Met Éireann Climate Data Downloader for R
+# Irish Climate Data | Met Éireann station directory and downloader
 
-An R function for downloading, cleaning, and filtering historical
-climate data directly from the **Met Éireann Climate Database**.
+Find a weather station in Ireland and download hourly, daily or monthly observations from Met Éireann. The web app works without R or Python. This repository maintains the station directory used by the app and the companion scripts.
 
-The `download_met_data()` function provides a convenient workflow for
-retrieving **hourly, daily, or monthly weather observations** from Met
-Éireann climate stations in Ireland.
+**[Open the Irish Climate Data web app](https://script.google.com/macros/s/AKfycbxye6dlcXVZhl37atks810iTVlX_9EfJ668yomMDsrFMpiO-5tIWLo06q8qhRnvmUyD/exec)** · [Browse the station directory](Met%20Stations.csv) · [Download the CSV](https://raw.githubusercontent.com/bsocialsites/Met_data_download/main/Met%20Stations.csv)
 
-## Features
+## Download weather data
 
-`download_met_data()` can:
+1. Choose **Open**, **Closed** or **All** under **Station status**. Filter by county, search by name or number, or select a marker on the map.
+2. Check the station number, coordinates and operating years in **Request summary**. Nearby sites can share a name.
+3. Choose a frequency, select the weather variables and enter your dates. Leave **All available** selected to include every measurement in the source file.
+4. Choose **Excel** or **CSV**, then select **Direct download** or **Email delivery**. Direct downloads require no email address. Keep the tab open until the file is ready.
 
--   Download hourly, daily, or monthly Met Éireann climate data
--   Select stations using their Met Éireann station ID
--   Validate whether the requested station and data frequency are
-    available
--   Download and cache the station database
--   Automatically identify the data header in Met Éireann CSV files
--   Clean and parse dates and timestamps
--   Convert measurement variables to numeric format
--   Filter observations to a specified date range
--   Handle monthly date filtering at the calendar-month level
--   Generate sequential day numbers for hourly and daily datasets
--   Attach station and download information as metadata
--   Retry failed downloads automatically
--   Provide informative progress and error messages
+**Try it with Johnstown Castle 2.** Search for station `1775` in County Wexford. Choose hourly data from 15 November 2024 to 5 April 2025 and select rainfall and air temperature. The period contains 3,408 expected UTC hours. Compare this with the **Data Quality** report to check for gaps or duplicates.
 
-## Requirements
+For a historical example, select **Closed** and search for `326`, Aasleagh Hse. in County Mayo. Try daily rainfall for January 1941.
 
-The function uses:
+## Station directory
 
-``` r
-library(dplyr)
-library(lubridate)
-library(httr2)
-```
+The [23 December 2026 snapshot](https://github.com/bsocialsites/Met_data_download/blob/3ea60e75543732645b02ddf0ce213a17c9b4e2a1/Met%20Stations.csv) contains **2,088 unique station numbers**. Each frequency column counts stations with a listed file. A station can appear in several columns.
 
-Install them if required:
+| Status | Stations | Minutely | Hourly | Daily | Monthly |
+|---|---:|---:|---:|---:|---:|
+| Open | 597 | 20 | 25 | 597 | 531 |
+| Closed | 1,491 | 0 | 6 | 1,477 | 1,409 |
+| **Total** | **2,088** | **20** | **31** | **2,074** | **1,940** |
 
-``` r
-install.packages(c("dplyr", "lubridate", "httr2"))
-```
+Minutely availability is included for reference. The web app and Version 5 scripts support hourly, daily and monthly downloads.
 
-The `writexl` package is optional and can be used to export results to
-Excel:
+<details>
+<summary><strong>Station CSV column guide</strong></summary>
 
-``` r
-install.packages("writexl")
-library(writexl)
-```
-
-## Function
-
-The main function is:
-
-``` r
-download_met_data()
-```
-
-### Arguments
-
-| Argument | Description |
+| Column | Meaning |
 |---|---|
-| `timeline` | Data frequency: `"hourly"`, `"daily"`, or `"monthly"`. |
-| `start_date` | Start date as a `Date` object or `"YYYY-MM-DD"`. |
-| `end_date` | End date as a `Date` object or `"YYYY-MM-DD"`. |
-| `station` | Met Éireann station ID, e.g. `1775` or `"1775"`. |
-| `timeout_sec` | Maximum time allowed for each download request. Default = `60` seconds. |
-| `max_retries` | Maximum number of download attempts. Default = `3`. |
-| `refresh_cache` | If `TRUE`, downloads a fresh copy of the station database. Default = `FALSE`. |
-| `verbose` | If `TRUE`, displays progress and completion messages. Default = `TRUE`. |
+| `Station Number` | Met Éireann identifier. Use this field to match records across datasets. |
+| `Station Name`, `County` | Station label and county. Check the notes for inferred or unlisted values. |
+| `Minutely`, `Hourly`, `Daily`, `Monthly` | `Yes` indicates a listed source file at that frequency. |
+| `Status` | Open or Closed, as recorded by Met Éireann. |
+| `Latitude`, `Longitude` | Decimal degrees. West longitudes are negative. |
+| `Elevation (m)` | Station elevation in metres. |
+| `Opening Year`, `Closing Year` | Reported operating years. Blank entries mean that no year was supplied. |
+| `In Historical Data Selector` | Whether the station appeared in the Met Éireann selector at the time of the audit. |
+| `Metadata Notes` | Additional information about names, counties, coordinates or conflicting dates. |
 
+</details>
 
-## Basic Usage
+**Check coverage before analysis.** In this snapshot, 114 stations marked open also have a closing year. The app warns about conflicting dates and lets you continue. A listed file does not guarantee every variable or every date is available. Check the first and last observations and completeness for your chosen variable.
 
-### Hourly Data
+## What the download contains
 
-``` r
-Hourly_data <- download_met_data(
+Excel workbooks contain four worksheets in the order below. CSV exports contain the equivalent four files. Direct CSV downloads arrive as a ZIP. The web app splits large exports into parts of up to 50,000 observations each and packages multiple parts together.
+
+| Worksheet or file | Contents |
+|---|---|
+| **Variables** | Field names, descriptions and units for the exported columns |
+| **Weather Data** | Time fields and selected observations, with missing measurements left blank |
+| **Data Quality** | Coverage, missing periods, duplicates, irregular timestamps and invalid measurements |
+| **Metadata** | Station details, requested and returned dates, source URL, download time and software version |
+
+The app retrieves observations directly from Met Éireann for each accepted request. It caches the station directory for up to six hours. If GitHub is unavailable, the app displays a notice and uses its bundled station directory. It does not substitute stored weather observations.
+
+### Interpreting dates and missing values
+
+- **Hourly and daily** requests include both boundary dates. `Days` ranks the distinct dates present in the result. A missing calendar day does not advance this counter.
+- **Monthly** requests include every calendar month overlapping the requested period. A request from 15 November to 5 April includes six whole months. The first day labels each month.
+- **Completeness** counts each expected time slot once per variable, even when duplicate rows are present. A recorded zero counts as a value. An off-hour observation does not fill a missing whole hour.
+- **Observation conventions** can vary by station. Check the original file for rainfall reporting periods, weather codes, indicator flags and special numeric values before calculating summaries.
+
+## Find stations in R or Python
+
+These examples read the public CSV directly. Both find open stations in County Wexford with hourly files.
+
+### R
+
+```r
+url <- "https://raw.githubusercontent.com/bsocialsites/Met_data_download/main/Met%20Stations.csv"
+stations <- read.csv(url, check.names = FALSE, colClasses = "character")
+
+subset(
+  stations,
+  County == "Wexford" & Status == "Open" & Hourly == "Yes",
+  select = c("Station Number", "Station Name", "Opening Year")
+)
+```
+
+### Python
+
+```python
+import pandas as pd
+
+url = "https://raw.githubusercontent.com/bsocialsites/Met_data_download/main/Met%20Stations.csv"
+stations = pd.read_csv(url, dtype={"Station Number": str})
+matches = stations.query("County == 'Wexford' and Status == 'Open' and Hourly == 'Yes'")
+print(matches[["Station Number", "Station Name", "Opening Year"]])
+```
+
+## Download observations with the Version 5.0 scripts
+
+The following examples require the separate R or Python script in your working folder. This repository currently hosts the directory and documentation. If you do not have the scripts, use the [web app](https://script.google.com/macros/s/AKfycbxye6dlcXVZhl37atks810iTVlX_9EfJ668yomMDsrFMpiO-5tIWLo06q8qhRnvmUyD/exec).
+
+### R and RStudio
+
+Use R 4.1 or later. Install `httr2` for downloads and `writexl` for Excel export.
+
+```r
+# Install once
+install.packages(c("httr2", "writexl"))
+source("download_met_data_v5.R", encoding = "UTF-8")
+
+weather <- download_met_data(
   station = 1775,
   timeline = "hourly",
   start_date = "2024-11-15",
-  end_date = "2025-04-05"
+  end_date = "2025-04-05",
+  variables = c("rain", "temp"),
+  export_excel = "Johnstown_R.xlsx"
 )
+
+head(weather)
+attr(weather, "variables")
+attr(weather, "data_quality")
+attr(weather, "metadata")
 ```
 
-Hourly output begins with:
+### Python and Spyder
 
-``` text
-Timestamp | Date | Hour | Days | ...
+Use Python 3.10 or later. Install the dependencies in the environment used by your Python interpreter.
+
+```bash
+python -m pip install "pandas>=2.2" "numpy>=1.26" "openpyxl>=3.1"
 ```
 
-### Daily Data
+Save your analysis under a different filename from `download_met_data.py`. In Spyder, double-click `weather` in Variable Explorer after running the example.
 
-``` r
-Daily_data <- download_met_data(
-  station = 1775,
-  timeline = "daily",
-  start_date = "2024-11-15",
-  end_date = "2025-04-05"
+```python
+from download_met_data import download_met_data
+
+weather = download_met_data(
+    station=1775,
+    timeline="hourly",
+    start_date="2024-11-15",
+    end_date="2025-04-05",
+    variables=["rain", "temp"],
+    export_excel="Johnstown_Python.xlsx",
 )
+
+print(weather.head())
+print(weather.attrs["variables"])
+print(weather.attrs["data_quality"])
+print(weather.attrs["metadata"])
 ```
 
-Daily output includes:
+### Function arguments
 
-``` text
-Date | Days | ...
-```
+| Argument | R default | Python default | Purpose |
+|---|---|---|---|
+| `timeline` | `"hourly"` | `"hourly"` | Select hourly, daily or monthly observations. |
+| `start_date` | `NULL` | `None` | First date, in YYYY-MM-DD format. Omit to start at the beginning of the record. |
+| `end_date` | `NULL` | `None` | Last date. Omit to include the rest of the record. |
+| `station` | `"1775"` | `"1775"` | Supply a station number as digits or an integer. |
+| `timeout_sec` | `60` | `60` | Network timeout in seconds per attempt. |
+| `max_retries` | `3` | `3` | Maximum total attempts for retryable failures. |
+| `refresh_cache` | `FALSE` | `False` | Refresh the station directory. Each call retrieves fresh observations. |
+| `verbose` | `TRUE` | `True` | Display progress and the completion summary. |
+| `variables` | `NULL` | `None` | Select measurement codes or leave unset for all available measurements. |
+| `quality_check` | `TRUE` | `True` | Calculate the data quality report. |
+| `export_excel` | `NULL` | `None` | Write a new Excel workbook in an existing folder. |
 
-### Monthly Data
+## Weather variable reference
 
-``` r
-Monthly_data <- download_met_data(
-  station = 1775,
-  timeline = "monthly",
-  start_date = "2024-11-15",
-  end_date = "2025-04-05"
-)
-```
+The fields below are common examples. Consult the **Variables** sheet for the exact columns in your download. Wind speeds are in knots (kt). Present and past weather codes are categories.
 
-Monthly output begins with:
-
-``` text
-Date | year | month | Month Name | ...
-```
-
-Monthly filtering is performed at the **calendar-month level**. The
-example above therefore includes November 2024 through April 2025 even
-though the supplied dates occur partway through those months.
-
-## Partial Date Ranges
-
-Both dates are optional.
-
-``` r
-Daily_data <- download_met_data(
-  station = 1775,
-  timeline = "daily",
-  start_date = "2025-01-01"
-)
-```
-
-If `end_date` is omitted, the function uses the current date.
-
-``` r
-Daily_data <- download_met_data(
-  station = 1775,
-  timeline = "daily",
-  end_date = "2025-01-01"
-)
-```
-
-If only `end_date` is supplied, filtering begins at `1900-01-01`. If
-neither date is supplied, all available observations returned by Met
-Éireann are retained.
-
-## Station Database
-
-The function validates the requested station against a station database
-containing station number, station name, county, and data-frequency
-availability.
-
-The station database used by the function is available in this
-repository as:
-
-`Met Stations.csv`
-
-It contains fields such as:
-
-``` text
-Station Number
-Station Name
-County
-Minutely
-Hourly
-Daily
-Monthly
-```
-
-The database is downloaded once and cached during the R session. To
-force a fresh download:
-
-``` r
-Daily_data <- download_met_data(
-  station = 1775,
-  timeline = "daily",
-  refresh_cache = TRUE
-)
-```
-
-The current function supports **hourly, daily, and monthly** climate
-data.
-
-## Station and Timeline Validation
-
-Before downloading climate observations, the function checks whether the
-station ID exists and whether the requested timeline is available for
-that station.
-
-``` r
-download_met_data(
-  station = 1775,
-  timeline = "hourly"
-)
-```
-
-If the requested frequency is unavailable, the function stops and
-reports the frequencies available for that station.
-
-## Hourly Weather Variables
+<details>
+<summary><strong>Hourly weather variables</strong></summary>
 
 | Variable | Description | Unit |
 |---|---|---|
@@ -222,12 +185,17 @@ reports the frequencies available for that station.
 | `msl` | Mean sea level pressure | hPa |
 | `wdsp` | Mean wind speed | kt |
 | `wddir` | Predominant wind direction | degrees |
+| `ww` | Present weather | SYNOP code |
+| `w` | Past weather | SYNOP code |
+| `sun` | Sunshine duration | hours |
+| `vis` | Horizontal visibility | m |
+| `clht` | Cloud ceiling height | hundreds of feet |
+| `clamt` | Cloud amount | oktas |
 
-The original date/time field is converted into `Timestamp`, `Date`, and
-`Hour`. A `Days` variable is generated from the sequential rank of each
-unique date.
+</details>
 
-## Daily Weather Variables
+<details>
+<summary><strong>Daily weather variables</strong></summary>
 
 | Variable | Description | Unit |
 |---|---|---|
@@ -248,13 +216,17 @@ unique date.
 | `smd_md` | Soil moisture deficit, moderately drained soil | mm |
 | `smd_pd` | Soil moisture deficit, poorly drained soil | mm |
 | `glorad` | Global radiation | J cm⁻² |
+| `sun` | Sunshine duration | hours |
 
-## Monthly Weather Variables
+</details>
+
+<details>
+<summary><strong>Monthly weather variables</strong></summary>
 
 | Variable | Description | Unit |
 |---|---|---|
-| `year` | Year | |
-| `month` | Month | |
+| `year` | Year | calendar year |
+| `month` | Month | 1 to 12 |
 | `rain` | Precipitation amount | mm |
 | `meant` | Mean air temperature | °C |
 | `maxtp` | Maximum air temperature | °C |
@@ -263,138 +235,29 @@ unique date.
 | `mnmin` | Mean minimum temperature | °C |
 | `gmin` | Grass minimum temperature | °C |
 | `wdsp` | Mean wind speed | kt |
-| `mxgt` | Highest gust | kt |
+| `mxgt` or `maxgt` | Highest gust | kt |
 | `sun` | Sunshine duration | hours |
 
-The function also creates `Date` and `Month Name`. The monthly `Date`
-represents the first day of the corresponding calendar month.
+</details>
 
-## Metadata
+## Troubleshooting
 
-Download information is attached to the returned data frame as a
-`metadata` attribute:
+| Problem | What to check |
+|---|---|
+| Station missing from search | Select **All**, clear the county and search by station number. |
+| Frequency or measurement unavailable | Check the station’s frequency flags and try **All available** to inspect the actual file. |
+| No matching observations | Check operating years and try a wider period. Coverage varies by frequency. |
+| Large export fails | Select fewer variables, shorten the period or try CSV. Splitting cannot reduce the size of the original file retrieved from Met Éireann. |
+| R or Python cannot find the script | Confirm the filename and working folder with `getwd()` in R or `Path.cwd()` from Python’s `pathlib` module. |
 
-``` r
-attr(Hourly_data, "metadata")
-```
+## Source and acknowledgement
 
-Metadata include:
+Weather observations and station metadata come from [Met Éireann Historical Data](https://www.met.ie/climate/available-data/historical-data). Irish Climate Data is an independent project. The map uses [Natural Earth](https://www.naturalearthdata.com/) coastline data.
 
-``` text
-station_id
-station_name
-county
-timeline
-period_start
-period_end
-downloaded
-source
-download_url
-function_version
-```
+For research, acknowledge Met Éireann and retain the original download, station number, frequency, date range, retrieval date and software version. Cite the directory snapshot used in your analysis and consult the data provider’s terms for reuse.
 
-Example:
+**Developer:** [Dr. Benjamin Macartan](https://ie.linkedin.com/in/benjaminmacartan) · [GitHub](https://github.com/bsocialsites/Met_data_download)
 
-``` r
-metadata <- attr(Hourly_data, "metadata")
+Use **Contact, Feedback & Support** in the [web app](https://script.google.com/macros/s/AKfycbxye6dlcXVZhl37atks810iTVlX_9EfJ668yomMDsrFMpiO-5tIWLo06q8qhRnvmUyD/exec) to report errors or suggest improvements. Include the station number, frequency, dates and request reference where available.
 
-metadata$station_name
-metadata$county
-metadata$period_start
-metadata$period_end
-```
-
-## Exporting Data to Excel
-
-A single dataset can be exported using `writexl`:
-
-``` r
-writexl::write_xlsx(
-  Hourly_data,
-  "Hourly_Weather_Data.xlsx"
-)
-```
-
-Multiple datasets can be saved in separate worksheets:
-
-``` r
-Met_data <- list(
-  "Hourly Data" = Hourly_data,
-  "Daily Data" = Daily_data,
-  "Monthly Data" = Monthly_data
-)
-
-writexl::write_xlsx(
-  Met_data,
-  "Met_Eireann_Weather_Data.xlsx"
-)
-```
-
-## Example Workflow
-
-``` r
-Hourly_data <- download_met_data(
-  station = 1775,
-  timeline = "hourly",
-  start_date = "2024-11-15",
-  end_date = "2025-04-05"
-)
-
-head(Hourly_data)
-summary(Hourly_data)
-attr(Hourly_data, "metadata")
-```
-
-## Error Handling
-
-The function checks for common problems including:
-
--   Invalid station IDs
--   Stations not present in the station database
--   Unavailable hourly, daily, or monthly data
--   Invalid date ranges
--   Failed internet requests
--   Empty downloads
--   Unexpected CSV structures
--   Missing required variables
--   Dates or timestamps that cannot be parsed
-
-Download requests also use timeout and retry handling to improve
-reliability.
-
-## Data Source
-
-Climate observations are obtained from the **Met Éireann Climate
-Database**.
-
-Met Éireann remains the original provider and owner of the climate data.
-Users should consult Met Éireann for the applicable data terms,
-documentation, and guidance when using these observations in research or
-other applications.
-
-## Version
-
-Current function version:
-
-``` text
-download_met_data() Version 4.4
-```
-
-## Author
-
-**Benjamin Macartan**
-
-## Citation
-
-If this code is used in research, reports, or publications, please
-acknowledge the original climate data source as **Met Éireann**.
-
-A formal citation for this R code can be added if the repository is
-archived and assigned a DOI in the future.
-
-## License
-
-No software license has yet been specified for this repository.
-
-If the code is intended for public reuse, an open-source license such as
-the **MIT License** can be added to the repository.
+No separate software licence is specified in this repository.
