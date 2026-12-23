@@ -1,9 +1,9 @@
 # Irish Climate Data | Met Éireann Historical Data Downloader
-![Version](https://img.shields.io/badge/Version-1.7.1-blue)
+![Version](https://img.shields.io/badge/Version-1.7.2-blue)
 ![Stations](https://img.shields.io/badge/Weather_Stations-2%2C088-green)
 ![Data Source](https://img.shields.io/badge/Data_Source-Met_Éireann-darkgreen)
-![R Script](https://img.shields.io/badge/R_Script-v5.0-276DC3)
-![Python Script](https://img.shields.io/badge/Python_Script-v5.0-3776AB)
+![R Script](https://img.shields.io/badge/R_Script-v5.0.1-276DC3)
+![Python Script](https://img.shields.io/badge/Python_Script-v5.0.1-3776AB)
 ![Platform](https://img.shields.io/badge/Platform-Google_Apps_Script-orange)
 [![Data Licence](https://img.shields.io/badge/Data_Licence-CC_BY_4.0-green)](https://clidata.met.ie/cli/climate_data/showdata.php?action=data&file=Data_Licence.pdf)
 
@@ -130,14 +130,14 @@ matches = stations.query("County == 'Wexford' and Status == 'Open' and Hourly ==
 print(matches[["Station Number", "Station Name", "Opening Year"]])
 ```
 
-## Download observations with the Version 5.0 scripts
+## Download observations with the Version 5.0.1 scripts
 
-The Version 5.0 scripts are available directly from this repository.
+The Version 5.0.1 scripts are available directly from this repository.
 
 | Language | Script | Version |
 |---|---|---|
-| R | [Download R Script](download_met_data_v5.R) | 5.0 |
-| Python | [Download Python Script](download_met_data.py) | 5.0 |
+| R | [Download R Script](download_met_data_v5.R) | 5.0.1 |
+| Python | [Download Python Script](download_met_data.py) | 5.0.1 |
 
 Download the appropriate script and save it in your working directory
 before running the examples below.
@@ -314,6 +314,12 @@ Weather observations and station metadata are obtained from
   have been processed, filtered, standardised and reformatted by Irish
   Climate Data. Additional derived fields, completeness assessments and
   metadata have been generated to facilitate research and analysis.
+
+### Sharing downloaded data
+
+Each Excel workbook or CSV part carries the source, licence links, liability notice and processing details in **Metadata**. Keep this information with the observations when sharing extracts. Describe any further changes you make. The combined R and Python example workbooks include a **Data Licence** sheet.
+
+The data licence applies to Met Éireann material. Software licensing is separate.
 
 ### Research Acknowledgement
 
