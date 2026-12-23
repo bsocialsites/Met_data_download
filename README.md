@@ -1,4 +1,4 @@
-# Irish Climate Data | Met Éireann Station Directory and Downloader
+# Irish Climate Data | Met Éireann Historical Data Downloader
 ![Version](https://img.shields.io/badge/Version-1.7.1-blue)
 ![Stations](https://img.shields.io/badge/Weather_Stations-2%2C088-green)
 ![Data Source](https://img.shields.io/badge/Data_Source-Met_Éireann-darkgreen)
