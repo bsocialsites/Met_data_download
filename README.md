@@ -2,9 +2,10 @@
 ![Version](https://img.shields.io/badge/Version-1.7.1-blue)
 ![Stations](https://img.shields.io/badge/Weather_Stations-2%2C088-green)
 ![Data Source](https://img.shields.io/badge/Data_Source-Met_Éireann-darkgreen)
-![R](https://img.shields.io/badge/R-5.0-276DC3)
-![Python](https://img.shields.io/badge/Python-5.0-3776AB)
+![R Script](https://img.shields.io/badge/R_Script-v5.0-276DC3)
+![Python Script](https://img.shields.io/badge/Python_Script-v5.0-3776AB)
 ![Platform](https://img.shields.io/badge/Platform-Google_Apps_Script-orange)
+
 ## Overview
 
 **Irish Climate Data** is an independent, research-oriented web application designed to simplify the extraction, processing and assessment of historical meteorological observations from Met Éireann.
@@ -29,7 +30,7 @@ Weather observations are retrieved directly from Met Éireann for each request, 
 - **Custom variable selection** based on research requirements.
 - **Automated data cleaning** and standardisation.
 - **Data completeness assessment** for individual weather variables.
-- **Missing observations, duplicate records and data gap assessment.**
+- **Automatic detection** of missing observations, duplicate timestamps and data gaps.
 - **Agricultural seasonal presets**, including growing and winter housing periods.
 - **Automatic dataset splitting** for large exports.
 - **Structured Excel and CSV exports** with comprehensive documentation.
