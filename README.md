@@ -1,5 +1,10 @@
 # Irish Climate Data | Met Éireann Station Directory and Downloader
-
+![Version](https://img.shields.io/badge/Version-1.7.1-blue)
+![Stations](https://img.shields.io/badge/Weather_Stations-2%2C088-green)
+![Data Source](https://img.shields.io/badge/Data_Source-Met_Éireann-darkgreen)
+![R](https://img.shields.io/badge/R-5.0-276DC3)
+![Python](https://img.shields.io/badge/Python-5.0-3776AB)
+![Platform](https://img.shields.io/badge/Platform-Google_Apps_Script-orange)
 ## Overview
 
 **Irish Climate Data** is an independent, research-oriented web application designed to simplify the extraction, processing and assessment of historical meteorological observations from Met Éireann.
