@@ -17,6 +17,10 @@ Weather observations are retrieved directly from Met Éireann for each request, 
 
 **[Open the Irish Climate Data web app](https://script.google.com/macros/s/AKfycbxye6dlcXVZhl37atks810iTVlX_9EfJ668yomMDsrFMpiO-5tIWLo06q8qhRnvmUyD/exec)** · [Browse the station directory](Met%20Stations.csv) · [Download the CSV](https://raw.githubusercontent.com/bsocialsites/Met_data_download/main/Met%20Stations.csv)
 
+## Application Preview
+
+![Irish Climate Data Web Application](Station_Map_Layout.png)
+
 ## Download weather data
 
 1. Choose **Open**, **Closed** or **All** under **Station status**. Filter by county, search by name or number, or select a marker on the map.
