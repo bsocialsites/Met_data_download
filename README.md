@@ -131,7 +131,18 @@ print(matches[["Station Number", "Station Name", "Opening Year"]])
 
 ## Download observations with the Version 5.0 scripts
 
-The following examples require the separate R or Python script in your working folder. This repository currently hosts the directory and documentation. If you do not have the scripts, use the [web app](https://script.google.com/macros/s/AKfycbxye6dlcXVZhl37atks810iTVlX_9EfJ668yomMDsrFMpiO-5tIWLo06q8qhRnvmUyD/exec).
+The Version 5.0 scripts are available directly from this repository.
+
+| Language | Script | Version |
+|---|---|---|
+| R | [Download R Script](download_met_data_v5.R) | 5.0 |
+| Python | [Download Python Script](download_met_data.py) | 5.0 |
+
+Download the appropriate script and save it in your working directory
+before running the examples below.
+
+Both implementations retrieve weather observations directly from
+Met Éireann and include a backup directory of 2,088 weather stations.
 
 ### R and RStudio
 
