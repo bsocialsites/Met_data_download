@@ -5,6 +5,7 @@
 ![R Script](https://img.shields.io/badge/R_Script-v5.0-276DC3)
 ![Python Script](https://img.shields.io/badge/Python_Script-v5.0-3776AB)
 ![Platform](https://img.shields.io/badge/Platform-Google_Apps_Script-orange)
+[![Data Licence](https://img.shields.io/badge/Data_Licence-CC_BY_4.0-green)](https://clidata.met.ie/cli/climate_data/showdata.php?action=data&file=Data_Licence.pdf)
 
 ## Overview
 
@@ -296,11 +297,37 @@ The fields below are common examples. Consult the **Variables** sheet for the ex
 | Large export fails | Select fewer variables, shorten the period or try CSV. Splitting cannot reduce the size of the original file retrieved from Met Éireann. |
 | R or Python cannot find the script | Confirm the filename and working folder with `getwd()` in R or `Path.cwd()` from Python’s `pathlib` module. |
 
-## Source and acknowledgement
+## Data Source and Licence
 
-Weather observations and station metadata come from [Met Éireann Historical Data](https://www.met.ie/climate/available-data/historical-data). Irish Climate Data is an independent project. The map uses [Natural Earth](https://www.naturalearthdata.com/) coastline data.
+Weather observations and station metadata are obtained from
+[Met Éireann Historical Data](https://www.met.ie/climate/available-data/historical-data).
 
-For research, acknowledge Met Éireann and retain the original download, station number, frequency, date range, retrieval date and software version. Cite the directory snapshot used in your analysis and consult the data provider’s terms for reuse.
+### Data Attribution
+
+- **Copyright:** Copyright Met Éireann
+- **Source:** [Met Éireann](https://www.met.ie)
+- **Licence:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+- **Official licence document:** [Met Éireann Data Licence (PDF)](https://clidata.met.ie/cli/climate_data/showdata.php?action=data&file=Data_Licence.pdf)
+- **Liability:** Met Éireann assumes no responsibility for inaccuracies,
+  omissions, data availability or losses resulting from the use of its data.
+- **Modifications:** The original meteorological data and station metadata
+  have been processed, filtered, standardised and reformatted by Irish
+  Climate Data. Additional derived fields, completeness assessments and
+  metadata have been generated to facilitate research and analysis.
+
+### Research Acknowledgement
+
+Users should acknowledge Met Éireann as the original data provider
+in publications, reports and other research outputs.
+
+For reproducibility, users are encouraged to retain the station number,
+observation frequency, study period, retrieval date, original source URL
+and software version.
+
+### Map Attribution
+
+The interactive station map uses coastline data from
+[Natural Earth](https://www.naturalearthdata.com/).
 
 **Developer:** [Dr. Benjamin Macartan](https://ie.linkedin.com/in/benjaminmacartan) · [GitHub](https://github.com/bsocialsites/Met_data_download)
 
