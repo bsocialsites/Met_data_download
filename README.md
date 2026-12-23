@@ -295,3 +295,19 @@ For research, acknowledge Met Éireann and retain the original download, station
 Use **Contact, Feedback & Support** in the [web app](https://script.google.com/macros/s/AKfycbxye6dlcXVZhl37atks810iTVlX_9EfJ668yomMDsrFMpiO-5tIWLo06q8qhRnvmUyD/exec) to report errors or suggest improvements. Include the station number, frequency, dates and request reference where available.
 
 No separate software licence is specified in this repository.
+
+## Disclaimer
+
+Irish Climate Data is an independent research tool developed by
+Dr. Benjamin Macartan. It is not affiliated with, endorsed by or
+operated by Met Éireann.
+
+All original meteorological observations remain attributable to
+Met Éireann.
+
+The automated data quality assessment evaluates data availability,
+completeness and structural consistency. It does not replace official
+meteorological quality assurance procedures or scientific validation.
+
+Users are responsible for assessing the suitability of downloaded
+datasets for their intended applications.
