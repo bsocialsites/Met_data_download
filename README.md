@@ -1,6 +1,14 @@
-# Irish Climate Data | Met Éireann station directory and downloader
+# Irish Climate Data | Met Éireann Station Directory and Downloader
 
-Find a weather station in Ireland and download hourly, daily or monthly observations from Met Éireann. The web app works without R or Python. This repository maintains the station directory used by the app and the companion scripts.
+## Overview
+
+**Irish Climate Data** is an independent, research-oriented web application designed to simplify the extraction, processing and assessment of historical meteorological observations from Met Éireann.
+
+The application provides access to a directory of **2,088 open and closed weather stations** across Ireland through an interactive geographical interface. Users can select observation frequencies, weather variables and study periods, with automated data cleaning, completeness assessment and metadata generation.
+
+The platform produces structured **Excel and CSV datasets** suitable for further statistical analysis, supporting researchers, students, agricultural professionals and environmental practitioners without requiring programming experience.
+
+Weather observations are retrieved directly from Met Éireann for each request, ensuring users receive the latest available source records.
 
 **[Open the Irish Climate Data web app](https://script.google.com/macros/s/AKfycbxye6dlcXVZhl37atks810iTVlX_9EfJ668yomMDsrFMpiO-5tIWLo06q8qhRnvmUyD/exec)** · [Browse the station directory](Met%20Stations.csv) · [Download the CSV](https://raw.githubusercontent.com/bsocialsites/Met_data_download/main/Met%20Stations.csv)
 
