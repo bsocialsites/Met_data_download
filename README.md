@@ -21,6 +21,23 @@ Weather observations are retrieved directly from Met Éireann for each request, 
 
 ![Irish Climate Data Web Application](Station_Map_Layout.png)
 
+## Key Features
+
+- **Interactive station map** for geographical station selection.
+- **2,088 weather stations**, including operational and closed stations.
+- **Hourly, daily and monthly** meteorological observations.
+- **Custom variable selection** based on research requirements.
+- **Automated data cleaning** and standardisation.
+- **Data completeness assessment** for individual weather variables.
+- **Missing observations, duplicate records and data gap assessment.**
+- **Agricultural seasonal presets**, including growing and winter housing periods.
+- **Automatic dataset splitting** for large exports.
+- **Structured Excel and CSV exports** with comprehensive documentation.
+- **Direct download and email delivery.**
+- **Research reproducibility** through automatically generated metadata.
+- **Fresh weather observations** retrieved directly from Met Éireann.
+- **No programming experience required** to use the web application.
+
 ## Download weather data
 
 1. Choose **Open**, **Closed** or **All** under **Station status**. Filter by county, search by name or number, or select a marker on the map.
