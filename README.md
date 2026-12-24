@@ -19,8 +19,6 @@ Weather observations are retrieved directly from Met Éireann for each request, 
 
 **[Open the Irish Climate Data web app](https://script.google.com/macros/s/AKfycbxye6dlcXVZhl37atks810iTVlX_9EfJ668yomMDsrFMpiO-5tIWLo06q8qhRnvmUyD/exec)** · [Browse the station directory](Met%20Stations.csv) · [Download the CSV](https://raw.githubusercontent.com/bsocialsites/Met_data_download/main/Met%20Stations.csv)
 
-**Research use.** Completeness measures the presence of numeric observations. For analyses that distinguish estimates from measured values, retain the original Met Éireann files with their indicator columns.
-
 ## Finding available observations
 
 Choose a station and frequency. The **Data availability** panel checks the published source records for that selection. Publication dates can vary by station and frequency. The last timestamp can fall partway through a day, and individual variables may have gaps.
