@@ -1,4 +1,4 @@
-"""Met Éireann climate data | Version 5.0.1 | Dr. Benjamin Macartan
+"""Met Éireann climate data | Version 5.1.0 | Dr. Benjamin Macartan
 
 Python companion to download_met_data_v5.R. Python 3.10+.
 Install once from a terminal: python -m pip install pandas numpy openpyxl
@@ -49,10 +49,11 @@ import pandas as pd
 #........................................................................................
 # 1. Settings. Keep the example switches from the R script.
 #........................................................................................
+# Example: data = download_met_data("1min", "2026-11-01", "2026-11-01", station=1775, end_time="00:59")
 RUN_EXAMPLES = True
 SAVE_EXCEL = False
 OUTPUT_DIR = Path.cwd()  # Example: Path.home() / "Desktop"
-VERSION = "5.0.1"
+VERSION = "5.1.0"
 _CREDIT = {
     "data_copyright": "Copyright Met Éireann",
     "data_source_url": "https://www.met.ie/",
@@ -83,6 +84,55 @@ _CACHE = None
 # Treat ww and w as categories. Check special codes such as clht = 999 before analysis.
 # All returned fields and units are available in data.attrs["variables"].
 _DICTIONARY = {
+    'speed': ('Wind speed', 'kt'),
+    'dir': ('Wind direction', 'degrees'),
+    'maxgust': ('Maximum instantaneous wind speed', 'kt'),
+    'dirmgust': ('Direction at maximum gust', 'degrees'),
+    'timemgust': ('Time of maximum gust', 's'),
+    'minspeed': ('Minimum instantaneous wind speed', 'kt'),
+    'speedstdev': ('Wind speed standard deviation', 'kt'),
+    'drybulb': ('Dry bulb temperature', '°C'),
+    'grasstemp': ('Grass temperature', '°C'),
+    't5cm': ('Soil temperature at 5 cm', '°C'),
+    't10cm': ('Soil temperature at 10 cm', '°C'),
+    't20cm': ('Soil temperature at 20 cm', '°C'),
+    't30cm': ('Earth temperature at 30 cm', '°C'),
+    't50cm': ('Earth temperature at 50 cm', '°C'),
+    't100cm': ('Earth temperature at 100 cm', '°C'),
+    'relhum': ('Relative humidity', '%'),
+    'soltot': ('Solar radiation', 'J/cm²'),
+    'maxdry': ('Maximum dry bulb temperature', '°C'),
+    'mindry': ('Minimum dry bulb temperature', '°C'),
+    'stdddry': ('Standard deviation of dry bulb temperature', '°C'),
+    'maxgrass': ('Maximum grass temperature', '°C'),
+    'mingrass': ('Minimum grass temperature', '°C'),
+    'stdgrass': ('Standard deviation of grass temperature', '°C'),
+    'maxsoil5': ('Maximum soil temperature at 5 cm', '°C'),
+    'minsoil5': ('Minimum soil temperature at 5 cm', '°C'),
+    'stdsoil5': ('Standard deviation of soil temperature at 5 cm', '°C'),
+    'maxsoil10': ('Maximum soil temperature at 10 cm', '°C'),
+    'minsoil10': ('Minimum soil temperature at 10 cm', '°C'),
+    'stdsoil10': ('Standard deviation of soil temperature at 10 cm', '°C'),
+    'maxsoil20': ('Maximum soil temperature at 20 cm', '°C'),
+    'minsoil20': ('Minimum soil temperature at 20 cm', '°C'),
+    'stdsoil20': ('Standard deviation of soil temperature at 20 cm', '°C'),
+    'maxearth30': ('Maximum earth temperature at 30 cm', '°C'),
+    'minearth30': ('Minimum earth temperature at 30 cm', '°C'),
+    'stdearth30': ('Standard deviation of earth temperature at 30 cm', '°C'),
+    'maxearth50': ('Maximum earth temperature at 50 cm', '°C'),
+    'minearth50': ('Minimum earth temperature at 50 cm', '°C'),
+    'stdearth50': ('Standard deviation of earth temperature at 50 cm', '°C'),
+    'maxearth100': ('Maximum earth temperature at 100 cm', '°C'),
+    'minearth100': ('Minimum earth temperature at 100 cm', '°C'),
+    'stdearth100': ('Standard deviation of earth temperature at 100 cm', '°C'),
+    'maxhum': ('Maximum relative humidity', '%'),
+    'minhum': ('Minimum relative humidity', '%'),
+    'stdhum': ('Standard deviation of relative humidity', '%'),
+    'maxbaro': ('Maximum CBL pressure', 'hPa'),
+    'minbaro': ('Minimum CBL pressure', 'hPa'),
+    'stdbaro': ('Standard deviation of CBL pressure', 'hPa'),
+    'Minute': ('Minute of hour in UTC', '0 to 59'),
+
     'rain': ('Precipitation amount', 'mm'),
     'temp': ('Air temperature', '°C'),
     'wetb': ('Wet bulb temperature', '°C'),
@@ -102,7 +152,7 @@ _DICTIONARY = {
     'mintp': ('Minimum air temperature', '°C'),
     'gmin': ('Grass minimum temperature', '°C'),
     'soil': ('Mean soil temperature at 10 cm depth', '°C'),
-    'cbl': ('Mean CBL pressure', 'hPa'),
+    'cbl': ('CBL pressure', 'hPa'),
     'hm': ('Highest 10-minute mean wind speed', 'kt'),
     'ddhm': ('Wind direction at the highest 10-minute mean speed', 'degrees'),
     'hg': ('Highest wind gust', 'kt'),
@@ -133,7 +183,7 @@ _DICTIONARY = {
 #........................................................................................
 def _fetch(url, path, timeout, attempts):
     """Stream a fresh response to disk and retry temporary failures."""
-    request = Request(url, headers={"User-Agent": "Python download_met_data/5.0.1"})
+    request = Request(url, headers={"User-Agent": "Python download_met_data/5.1.0"})
     for attempt in range(attempts):
         try:
             with urlopen(request, timeout=timeout) as response, path.open("wb") as target:
@@ -269,7 +319,58 @@ def _times(block, timeline):
     return pd.to_datetime(text, format="%Y-%m-%d %H:%M:%S", errors="coerce", utc=True)
 
 
+_STEPS = {"1min": 1, "10min": 10}
+
+
+def _minute_files(path, station, timeline, start, end, a, b, timeout, tries):
+    step = _STEPS[timeline]
+    if not start or not end or (end-start).days >= (31 if step == 1 else 62):
+        raise ValueError("Supply both dates. Limit 1min to 31 days and 10min to 62 days.")
+    a = "00:00" if a is None else a
+    b = ("23:59" if step == 1 else "23:50") if b is None else b
+    if not all(isinstance(t, str) and re.fullmatch(r"(?:[01]\d|2[0-3]):[0-5]\d", t)
+               and int(t[-2:]) % step == 0 for t in (a, b)) or (start == end and a > b):
+        raise ValueError("Choose ordered HH:MM times aligned with the selected UTC interval.")
+    urls, schema = [], None
+    with path.open("w", newline="", encoding="utf-8") as target:
+        writer = csv.writer(target, lineterminator="\n")
+        for month in pd.period_range(start, end, freq="M"):
+            tag = f"{station}_{month.year}_{month.month:02d}"
+            url = _SOURCE + "mindata/mindata_" + tag + ".zip"
+            urls.append(url)
+            archive = path.with_suffix(".zip")
+            _fetch(url, archive, timeout, tries)
+            name = f"data_{timeline}_{tag}.csv"
+            with zipfile.ZipFile(archive) as z, z.open(name) as stream:
+                reader = csv.reader(io.TextIOWrapper(stream, encoding="utf-8-sig"))
+                header = next(reader, [])
+                if (header[:7] != "stno year month day hour minute date".split()
+                        or len(header) < 9 or len(header) % 2 != 1
+                        or not all(k.startswith("i") for k in header[7::2])
+                        or any(k.startswith("i") for k in header[8::2])):
+                    raise ValueError(f"Unexpected columns in {name}")
+                if schema is None:
+                    schema = header
+                    writer.writerow(["date", *header[8::2]])
+                if header != schema:
+                    raise ValueError("Minute columns changed. Request each month separately.")
+                count = 0
+                for row in reader:
+                    if not row:
+                        continue
+                    if len(row) != len(header) or row[0].strip() != station:
+                        raise ValueError(f"Unexpected record in {name}")
+                    writer.writerow([row[6]] + ["" if row[j-1].strip() == "4" else row[j]
+                                                 for j in range(8, len(row), 2)])
+                    count += 1
+                if not count:
+                    raise ValueError(f"Empty file in {name}")
+    return " | ".join(urls), (pd.Timestamp(f"{start} {a}", tz="UTC"), pd.Timestamp(f"{end} {b}", tz="UTC"))
+
+
 def _position(d, timeline):
+    if timeline in _STEPS:
+        return (d.toordinal()*1440 + d.hour*60 + d.minute) // _STEPS[timeline]
     if timeline == "monthly":
         return d.year * 12 + d.month
     if timeline == "daily":
@@ -282,9 +383,11 @@ def _position(d, timeline):
 #........................................................................................
 def _quality(times, data, fields, invalid, timeline, bounds, coverage, bad):
     hourly = timeline == "hourly"
-    unit = {"hourly": "hours", "daily": "days", "monthly": "months"}[timeline]
+    unit = {"1min":"1-minute intervals", "10min":"10-minute intervals", "hourly": "hours", "daily": "days", "monthly": "months"}[timeline]
     positions = np.fromiter((_position(t, timeline) for t in times), dtype=np.int64, count=len(times))
     regular = ((times.dt.minute == 0) & (times.dt.second == 0)).to_numpy() if hourly else np.ones(len(times), bool)
+    if timeline in _STEPS:
+        regular = ((times.dt.minute % _STEPS[timeline] == 0) & (times.dt.second == 0)).to_numpy()
     expected = bounds[1] - bounds[0] + 1
     lo, hi = max(bounds[0], coverage[0]), min(bounds[1], coverage[1])
     within = max(0, hi - lo + 1)
@@ -306,16 +409,16 @@ def _quality(times, data, fields, invalid, timeline, bounds, coverage, bad):
         "Variable", "Expected", "Outside coverage", "Expected in coverage", "Available",
         "Missing in coverage", "Missing total", "Complete pct", "Complete in coverage pct",
         "Longest gap", "Longest gap in coverage", "Invalid measurements", "Gap unit",
-        "Duplicate rows", "Off hour rows", "Invalid source dates"])
+        "Duplicate rows", "Off grid rows" if timeline in _STEPS else "Off hour rows", "Invalid source dates"])
 
 #........................................................................................
 # 6. Read only requested columns and retain rows in the selected date range
 #........................................................................................
-def _process(path, timeline, start, end, variables, quality_check):
+def _process(path, timeline, start, end, variables, quality_check, window=None):
     skip, indices, required, notes = _header(path, timeline)
     available = [k for k in indices if k not in required]
     fields = available if variables is None else list(variables)
-    hourly, monthly = timeline == "hourly", timeline == "monthly"
+    hourly, monthly = timeline in ("1min","10min","hourly"), timeline == "monthly"
     gust = [k for k in available if k in ("mxgt", "maxgt")]
     if monthly and len(gust) == 1:
         fields = [gust[0] if k in ("mxgt", "maxgt") else k for k in fields]
@@ -347,6 +450,8 @@ def _process(path, timeline, start, end, variables, quality_check):
                 keep &= times >= pd.Timestamp(lower, tz=times.dt.tz)
             if upper:
                 keep &= times.dt.normalize() <= pd.Timestamp(upper, tz=times.dt.tz)
+            if window:
+                keep &= times.between(*window)
             if keep.any():
                 part = chunk.loc[keep, fields].copy()
                 part["_time"] = times[keep]
@@ -364,10 +469,12 @@ def _process(path, timeline, start, end, variables, quality_check):
         times = pd.Series([], dtype="datetime64[ns, UTC]" if hourly else "datetime64[ns]")
     start = start or min(first.date(), end or first.date())
     end = end or max(start, last.date())
-    bounds = (_position(start, timeline), _position(end, timeline) + (23 if hourly else 0))
+    bounds = tuple(_position(x,timeline) for x in window) if window else (_position(start, timeline), _position(end, timeline) + (23 if hourly else 0))
     coverage = (_position(first, timeline), _position(last, timeline))
     dates = times.dt.tz_localize(None).dt.normalize() if hourly else times
     result = pd.DataFrame({"Timestamp": times, "Date": dates, "Hour": times.dt.hour}) if hourly else pd.DataFrame({"Date": dates})
+    if window:
+        result["Minute"] = times.dt.minute
     if monthly:
         result["year"] = dates.dt.year
         result["month"] = dates.dt.month
@@ -502,10 +609,11 @@ def _archive(datasets, path):
 #........................................................................................
 def download_met_data(timeline="hourly", start_date=None, end_date=None, station="1775",
                       timeout_sec=60, max_retries=3, refresh_cache=False, verbose=True,
-                      variables=None, quality_check=True, export_excel=None):
+                      variables=None, quality_check=True, export_excel=None, start_time=None, end_time=None):
     """Return a pandas DataFrame of observations in chronological order.
 
-    timeline: 'hourly', 'daily' or 'monthly'. station: digits or integer ID.
+    timeline: '1min', '10min', 'hourly', 'daily' or 'monthly'. station: digits or integer ID.
+    Minute archives require both dates. Optional start_time and end_time are inclusive UTC HH:MM.
     Dates: YYYY-MM-DD or datetime.date. Both bounds inclusive, either may be None.
     timeout_sec: socket timeout. max_retries: total permitted attempts.
     refresh_cache: reload the station list. Observations are fetched on every call.
@@ -519,8 +627,8 @@ def download_met_data(timeline="hourly", start_date=None, end_date=None, station
     They describe the original download and do not update after edits.
     """
     started = time.monotonic()
-    if not isinstance(timeline, str) or timeline not in _PREFIX:
-        raise ValueError("Choose hourly, daily or monthly.")
+    if not isinstance(timeline, str) or timeline not in (*_PREFIX, *_STEPS):
+        raise ValueError("Choose 1min, 10min, hourly, daily or monthly.")
     station = str(station).strip()
     if not re.fullmatch("[0-9]+", station):
         raise ValueError("Enter a single station number, e.g. 1775.")
@@ -550,27 +658,38 @@ def download_met_data(timeline="hourly", start_date=None, end_date=None, station
         raise ValueError(f"Station {station} is absent from the catalogue. Try refresh_cache=True.")
     st = db[station]
     available = [t for t in _PREFIX if st[t].upper() == "YES"]
+    if st.get("minutely","").upper() == "YES":
+        available.extend(_STEPS)
     if timeline not in available:
         raise ValueError(f"{st['name']} does not provide {timeline} data. Available: {', '.join(available) or 'none'}.")
     if verbose:
         print(f"Station found. {st['name']} ({station}), County {st['county']}. Downloading {timeline} data...")
 
-    url = f"{_SOURCE}{_PREFIX[timeline]}{station}.csv"
+    window = None
     with tempfile.TemporaryDirectory() as folder:
         path = Path(folder) / "station.csv"
-        _fetch(url, path, timeout_sec, attempts)
+        if timeline in _STEPS:
+            url, window = _minute_files(path, station, timeline, start, end, start_time, end_time, timeout_sec, attempts)
+        else:
+            if start_time is not None or end_time is not None:
+                raise ValueError("Times apply only to 1min and 10min.")
+            url = f"{_SOURCE}{_PREFIX[timeline]}{station}.csv"
+            _fetch(url, path, timeout_sec, attempts)
         downloaded = datetime.now(timezone.utc)
         digest = hashlib.md5(usedforsecurity=False)  # Match R's source-file identifier.
         with path.open("rb") as source:
             for block in iter(lambda: source.read(1024 * 1024), b""):
                 digest.update(block)
-        result = _process(path, timeline, start, end, variables, quality_check)
+        result = _process(path, timeline, start, end, variables, quality_check, window)
         meta = dict(station_id=station, station_name=st["name"], county=st["county"],
                     **result.attrs["metadata"], downloaded=downloaded,
                     source="Met Éireann Climate Database", download_url=url,
                     source_bytes=path.stat().st_size, source_md5=digest.hexdigest(),
                     catalogue=origin, catalogue_retrieved=retrieved, function_version=VERSION,
                     python_version=platform.python_version(), pandas_version=pd.__version__)
+        if window:
+            meta.update(start_utc=str(window[0]),end_utc=str(window[1]),interval_minutes=_STEPS[timeline],
+                        duplicate_and_irregular_observations="Monthly ZIPs. Source bounds cover retrieved months only. Size and MD5 describe the temporary combined CSV. Indicator 4 blanked. Estimates retained. Only on-grid observations count.")
         meta.update(_CREDIT)
         result.attrs["metadata"] = meta
     if export_excel is not None:
