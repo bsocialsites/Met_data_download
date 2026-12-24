@@ -435,11 +435,7 @@ Weather observations and station metadata are obtained from
   Climate Data. Additional derived fields, completeness assessments and
   metadata have been generated to facilitate research and analysis.
 
-### Sharing downloaded data
-
-Each Excel workbook or CSV part carries the source, licence links, liability notice and processing details in **Metadata**. Keep this information with the observations when sharing extracts. Describe any further changes you make. The combined R and Python example workbooks include a **Data Licence** sheet.
-
-The data licence applies to Met Éireann material. Software licensing is separate.
+Each Excel workbook or CSV part carries the source, licence links, liability notice and processing details in **Metadata**. 
 
 ### Research Acknowledgement
 
