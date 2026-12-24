@@ -1,5 +1,5 @@
 # Irish Climate Data | Met Éireann Historical Data Downloader
-![Version](https://img.shields.io/badge/Version-1.8.2-blue)
+![Version](https://img.shields.io/badge/Version-1.8.3-blue)
 ![Stations](https://img.shields.io/badge/Weather_Stations-2%2C088-green)
 ![Data Source](https://img.shields.io/badge/Data_Source-Met_Éireann-darkgreen)
 ![R Script](https://img.shields.io/badge/R_Script-v5.1.0-276DC3)
@@ -19,17 +19,21 @@ Weather observations are retrieved directly from Met Éireann for each request, 
 
 **[Open the Irish Climate Data web app](https://script.google.com/macros/s/AKfycbxye6dlcXVZhl37atks810iTVlX_9EfJ668yomMDsrFMpiO-5tIWLo06q8qhRnvmUyD/exec)** · [Browse the station directory](Met%20Stations.csv) · [Download the CSV](https://raw.githubusercontent.com/bsocialsites/Met_data_download/main/Met%20Stations.csv)
 
-## Finding available observations in v1.8.2
+## Finding available observations in v1.8.3
 
-In **Quick dates (UTC)**, choose one of the source-based periods to check the station's latest published data before submitting. Review the resulting dates and observation estimate. If the station file has no records for a custom period, **Use latest available dates** fills a suggested range without submitting another request.
+Choose a station and frequency. The **Data availability** panel checks the published source records for that selection. Publication dates can vary by station and frequency. The last timestamp can fall partway through a day, and individual variables may have gaps.
 
-| Period ending at the latest source date | Eligible frequencies |
-|---|---|
-| Last 7 or 30 available days | 1-minute, 10-minute, hourly and daily |
-| Latest available calendar month | All five frequencies |
-| Latest 12 available months | Hourly, daily and monthly |
+The default window covers the **last 30 calendar days ending on the latest record**, limited by the start of coverage. Monthly data defaults to the latest available month. Review the dates before requesting a file.
 
-These are calendar windows. Gaps remain visible and the final day or month can be partial. A minute lookup checks the latest listed archive. The actual request fetches each required month separately. The portal stores no weather observations between requests. A check uses a separate short rate limit.
+| Quick dates | Choices |
+| --- | --- |
+| Latest available observations | Last 7 or 30 available days, latest available calendar month, latest 12 available months, current year to latest available observation |
+| Historical periods | Previous calendar year, last 5 or 10 complete years |
+| Research periods | Growing season, winter housing period, custom period |
+
+A seven-day period includes the latest date and the six preceding calendar dates. Missing days remain visible in the quality assessment. Monthly records do not support daily windows. Minute requests must fit the limits below. Current-year selection requires published records for the current year.
+
+If a check fails, enter a custom period or retry later. The availability check uses a separate rate limit and never submits a download. The page retains the coverage summary for the current selection. Each request retrieves fresh weather data from Met Éireann.
 
 For a failed request, keep the reference and use Contact & Support if needed. The private request history stores the same sanitised message returned by the server, available date bounds when known, and any allowance adjustment. It excludes recipient addresses, session identifiers and administrator credentials. The normal cooldown still applies after a restored allowance.
 
