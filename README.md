@@ -438,17 +438,10 @@ Weather observations and station metadata are obtained from
 
 Each Excel workbook or CSV part carries the source, licence links, liability notice and processing details in **Metadata**. 
 
-### Research Acknowledgement
-
-Users should acknowledge Met Éireann as the original data provider
-in publications, reports and other research outputs.
-
-For reproducibility, users are encouraged to retain the station number,
-observation frequency, study period, retrieval date, original source URL
-and software version.
 
 ### Developer
 [Dr. Benjamin Macartan](https://ie.linkedin.com/in/benjaminmacartan) · [GitHub](https://github.com/bsocialsites/Met_data_download)
+
 Use **Contact, Feedback & Support** in the [web app](https://script.google.com/macros/s/AKfycbxye6dlcXVZhl37atks810iTVlX_9EfJ668yomMDsrFMpiO-5tIWLo06q8qhRnvmUyD/exec) to report errors or suggest improvements. Include the station number, frequency, dates and request reference where available.
 
 
