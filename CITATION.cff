@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: >-
+  If you use Irish Climate Data in your research, please cite this software
+  and acknowledge Met Éireann as the source of the meteorological observations.
+type: software
+title: >-
+  Irish Climate Data: A Research-Oriented Tool for the Extraction, Processing
+  and Completeness Assessment of Historical Meteorological Observations in Ireland
+authors:
+  - family-names: Macartan
+    given-names: Benjamin Peter
+    orcid: "https://orcid.org/0000-0003-3045-4698"
+version: "1.8.6"
+date-released: 2026-12-24
+doi: "10.5281/zenodo.25595877"
+repository-code: "https://github.com/bsocialsites/Met_data_download"
+url: "https://doi.org/10.5281/zenodo.25595877"
