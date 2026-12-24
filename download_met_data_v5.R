@@ -3,7 +3,7 @@
 ##........................................................................................
 
 # Author       Dr. Benjamin Macartan
-# Version      5.0.1 | Standalone teaching and research script
+# Version      5.1.0 | Standalone teaching and research script
 # Data         https://www.met.ie/climate/available-data/historical-data
 # Data attribution (applies to the data only)
 # Copyright Met Éireann
@@ -46,6 +46,8 @@ if (!requireNamespace("httr2", quietly = TRUE))
 if (!requireNamespace("writexl", quietly = TRUE))
   message('For Excel export, run install.packages("writexl").')
 
+# Minute archives require both dates. Optional start_time and end_time are inclusive UTC HH:MM.
+# x <- download_met_data("10min", "2026-11-01", "2026-11-01", station = 1775, end_time = "00:50")
 RUN_EXAMPLES <- FALSE
 SAVE_EXCEL   <- FALSE
 OUTPUT_DIR   <- getwd()
@@ -60,7 +62,7 @@ OUTPUT_DIR   <- getwd()
 # cannot be reached. Weather observations still require an internet connection.
 #
 # Argument       Default    Purpose
-# timeline       "hourly"   Choose "hourly", "daily" or "monthly".
+# timeline       "hourly"   Choose "1min", "10min", "hourly", "daily" or "monthly".
 # start_date     NULL       First date as YYYY-MM-DD or a Date object.
 # end_date       NULL       Last date as YYYY-MM-DD or a Date object.
 # station        "1775"     Met Éireann ID. Johnstown Castle is in County Wexford.
@@ -119,7 +121,7 @@ OUTPUT_DIR   <- getwd()
 # mintp       Minimum air temperature                          °C
 # gmin        Grass minimum temperature                        °C
 # soil        Mean soil temperature at 10 cm depth             °C
-# cbl         Mean CBL pressure                                hPa
+# cbl         CBL pressure                                hPa
 # wdsp        Mean wind speed                                  kt
 # hm          Highest 10-minute mean wind speed                kt
 # ddhm        Wind direction at the highest 10-minute mean speed degrees
@@ -199,7 +201,7 @@ OUTPUT_DIR   <- getwd()
   if (!requireNamespace("httr2", quietly = TRUE))
     .met5_stop("Install httr2 before downloading.")
   req <- httr2::request(url) |>
-    httr2::req_user_agent("R download_met_data/5.0.1") |>
+    httr2::req_user_agent("R download_met_data/5.1.0") |>
     httr2::req_timeout(timeout_sec) |>
     httr2::req_retry(max_tries = max_retries, backoff = ~ 2^.x)
   httr2::req_perform(req, path = path)
@@ -217,7 +219,9 @@ OUTPUT_DIR   <- getwd()
   if (!nrow(db) || !all(keys %in% nm) || anyDuplicated(nm))
     .met5_stop("Station catalogue has missing or repeated headers.")
   names(db) <- nm
-  db <- db[keys]
+  if (!"minutely" %in% nm) db$minutely <- "NO"
+  db <- db[c(keys,"minutely")]
+  db$minutely <- toupper(trimws(db$minutely))
   db[] <- lapply(db, trimws)
   if (anyNA(db) || any(!nzchar(db$name)) || any(!nzchar(db$county)) ||
       anyDuplicated(db$station) || any(!grepl("^[0-9]+$", db$station)))
@@ -354,7 +358,52 @@ OUTPUT_DIR   <- getwd()
   result
 }
 
+##........................................................................................
+## Read published monthly minute archives into a temporary measurement CSV
+##........................................................................................
+.met5_minutes <- function(path, station, timeline, start, end, a, b, timeout, tries) {
+  step <- if (timeline == "1min") 1L else 10L
+  limit <- if (step == 1L) 31L else 62L
+  if (is.null(start) || is.null(end) || as.numeric(end - start) >= limit)
+    .met5_stop("Supply both dates and choose at most ", limit, " calendar days.")
+  if (is.null(a)) a <- "00:00"
+  if (is.null(b)) b <- if (step == 1L) "23:59" else "23:50"
+  valid <- function(x) is.character(x) && length(x) == 1L && !is.na(x) &&
+    grepl("^([01][0-9]|2[0-3]):[0-5][0-9]$", x) && as.integer(substr(x, 4, 5)) %% step == 0
+  if (!valid(a) || !valid(b) || (start == end && a > b))
+    .met5_stop("Choose ordered HH:MM times aligned with the selected UTC interval.")
+  window <- as.POSIXct(paste(c(start, end), c(a, b)), format = "%Y-%m-%d %H:%M", tz = "UTC")
+  months <- seq(as.Date(format(start, "%Y-%m-01")), as.Date(format(end, "%Y-%m-01")), by = "month")
+  tags <- paste(station, format(months, "%Y_%m"), sep = "_")
+  urls <- paste0("https://clidata.met.ie/cli/climate_data/showdata.php?action=download&file=mindata/mindata_", tags, ".zip")
+  folder <- tempfile()
+  dir.create(folder)
+  on.exit(unlink(folder, recursive = TRUE))
+  schema <- NULL
+  for (i in seq_along(tags)) {
+    archive <- file.path(folder, paste0(tags[i], ".zip"))
+    .met5_fetch(urls[i], archive, timeout, tries)
+    name <- paste0("data_", timeline, "_", tags[i], ".csv")
+    if (!name %in% utils::unzip(archive, list = TRUE)$Name) .met5_stop("Unavailable archive member ", name)
+    utils::unzip(archive, files = name, exdir = folder)
+    x <- utils::read.csv(file.path(folder, name), colClasses = "character", na.strings = character(),
+                         check.names = FALSE, fill = FALSE, strip.white = TRUE)
+    nm <- names(x)
+    if (!nrow(x) || !identical(nm[1:7], c("stno","year","month","day","hour","minute","date")) ||
+        ncol(x) < 9 || ncol(x) %% 2 != 1 || any(x$stno != station)) .met5_stop("Invalid minute file ", name)
+    idx <- seq(9L, ncol(x), by = 2L)
+    if (!all(startsWith(nm[idx-1L], "i")) || any(startsWith(nm[idx], "i")) ||
+        (!is.null(schema) && !identical(nm, schema))) .met5_stop("Unexpected minute columns in ", name)
+    schema <- nm
+    for (j in idx) x[[j]][x[[j-1L]] == "4"] <- ""
+    utils::write.table(x[c(7L,idx)], file = path, append = i > 1L, sep = ",",
+                       quote = TRUE, row.names = FALSE, col.names = i == 1L, qmethod = "double")
+  }
+  list(url = paste(urls, collapse = " | "), window = window)
+}
+
 .met5_position <- function(x, timeline) {
+  if (timeline %in% c("1min","10min")) return(floor(as.numeric(x) / if (timeline == "1min") 60 else 600))
   switch(timeline,
     hourly = floor(as.numeric(x) / 3600),
     daily = as.numeric(x),
@@ -363,9 +412,10 @@ OUTPUT_DIR   <- getwd()
 
 .met5_quality <- function(times, values, invalid, timeline, bounds, coverage, bad_dates) {
   hourly <- timeline == "hourly"
-  period <- switch(timeline, hourly = "hours", daily = "days", monthly = "months")
+  period <- switch(timeline, "1min" = "1-minute intervals", "10min" = "10-minute intervals", hourly = "hours", daily = "days", monthly = "months")
   pos <- .met5_position(times, timeline)
   regular <- if (hourly) as.numeric(times) %% 3600 == 0 else rep(TRUE, length(pos))
+  if (timeline %in% c("1min","10min")) regular <- as.numeric(times) %% (if (timeline == "1min") 60 else 600) == 0
   expected <- diff(bounds) + 1
   lo <- max(bounds[1], coverage[1])
   hi <- min(bounds[2], coverage[2])
@@ -390,11 +440,12 @@ OUTPUT_DIR   <- getwd()
   result$Duplicate_rows <- c(sum(duplicated(times)), rep(NA_integer_, length(values)))
   result$Off_hour_rows <- c(sum(!regular), rep(NA_integer_, length(values)))
   result$Invalid_source_dates <- c(bad_dates, rep(NA_integer_, length(values)))
+  if (timeline %in% c("1min","10min")) names(result)[names(result) == "Off_hour_rows"] <- "Off_grid_rows"
   names(result) <- gsub("_", " ", names(result))
   result
 }
 
-.met5_process <- function(path, timeline, start_date, end_date, variables, quality_check) {
+.met5_process <- function(path, timeline, start_date, end_date, variables, quality_check, window = NULL) {
   input <- .met5_read(path, timeline)
   raw <- input$raw
   fields <- setdiff(names(raw), if (timeline == "monthly") c("year","month") else "date")
@@ -414,7 +465,7 @@ OUTPUT_DIR   <- getwd()
   bad <- sum(is.na(times))
   if (bad == length(times)) .met5_stop("No valid source timestamps.")
   if (bad) warning(bad, " source rows with invalid dates excluded.", call. = FALSE)
-  hourly <- timeline == "hourly"
+  hourly <- timeline == "hourly" || !is.null(window)
   monthly <- timeline == "monthly"
   full <- range(times, na.rm = TRUE)
   coverage <- .met5_position(full, timeline)
@@ -422,10 +473,11 @@ OUTPUT_DIR   <- getwd()
   if (is.null(start_date)) start_date <- min(as.Date(full[1], tz = "UTC"),
                                            if (is.null(end_date)) as.Date(full[1], tz = "UTC") else end_date)
   if (is.null(end_date)) end_date <- max(start_date, as.Date(full[2], tz = "UTC"))
-  bounds <- if (hourly) as.numeric(c(start_date, end_date)) * 24 + c(0,23) else
+  bounds <- if (!is.null(window)) .met5_position(window, timeline) else if (hourly) as.numeric(c(start_date, end_date)) * 24 + c(0,23) else
     .met5_position(c(start_date, end_date), timeline)
   pos <- .met5_position(times, timeline)
   keep <- which(pos >= bounds[1] & pos <= bounds[2])
+  if (!is.null(window)) keep <- which(times >= window[1] & times <= window[2])
   keep <- keep[order(times[keep], method = "radix")]
   if (!length(keep)) warning("No observations in the requested period.", call. = FALSE)
   times <- times[keep]
@@ -434,6 +486,10 @@ OUTPUT_DIR   <- getwd()
   if (hourly) {
     out <- data.frame(Timestamp = times, Date = dates,
                       Hour = as.integer(format(times, "%H", tz = "UTC")), Days = day_rank)
+    if (!is.null(window)) {
+      out$Minute <- as.integer(format(times, "%M", tz = "UTC"))
+      out <- out[c("Timestamp","Date","Hour","Minute","Days")]
+    }
   } else if (monthly) {
     mo <- as.integer(format(dates, "%m"))
     out <- data.frame(Date = dates, year = as.integer(format(dates, "%Y")), month = mo,
@@ -511,7 +567,7 @@ write_met_excel <- function(data, path) {
 ##........................................................................................
 
 download_met_data <- function(
-    timeline      = c("hourly", "daily", "monthly"),
+    timeline      = c("hourly", "daily", "monthly", "1min", "10min"),
     start_date    = NULL,
     end_date      = NULL,
     station       = "1775",
@@ -521,7 +577,9 @@ download_met_data <- function(
     verbose       = TRUE,
     variables     = NULL,
     quality_check = TRUE,
-    export_excel  = NULL
+    export_excel  = NULL,
+    start_time    = NULL,
+    end_time      = NULL
 ) {
   started <- Sys.time()
   timeline <- match.arg(timeline)
@@ -557,6 +615,7 @@ download_met_data <- function(
   st <- db[i, ]
   options <- c("hourly","daily","monthly")
   available <- options[unlist(st[options], use.names = FALSE) == "YES"]
+  if (isTRUE(st$minutely == "YES")) available <- c(available, "1min", "10min")
   if (!timeline %in% available)
     .met5_stop(st$name, " does not provide ", timeline, " data. Available: ",
                if (length(available)) paste(available, collapse = ", ") else "none")
@@ -568,16 +627,30 @@ download_met_data <- function(
                 prefix, station, ".csv")
   path <- tempfile(fileext = ".csv")
   on.exit(unlink(path))
-  .met5_fetch(url, path, timeout_sec, max_retries)
+  window <- NULL
+  if (timeline %in% c("1min","10min")) {
+    info <- .met5_minutes(path, station, timeline, start_date, end_date, start_time, end_time, timeout_sec, max_retries)
+    url <- info$url
+    window <- info$window
+  } else {
+    if (!is.null(start_time) || !is.null(end_time)) .met5_stop("Times apply only to 1min and 10min.")
+    .met5_fetch(url, path, timeout_sec, max_retries)
+  }
   downloaded <- Sys.time()
-  result <- .met5_process(path, timeline, start_date, end_date, variables, quality_check)
+  result <- .met5_process(path, timeline, start_date, end_date, variables, quality_check, window)
   meta <- c(list(station_id = station, station_name = st$name, county = st$county),
             attr(result, "metadata"),
             list(downloaded = downloaded, source = "Met Éireann Climate Database", download_url = url,
                  source_bytes = file.size(path), source_md5 = unname(tools::md5sum(path)),
                  httr2_version = as.character(utils::packageVersion("httr2")),
                  catalogue = attr(db, "origin"), catalogue_retrieved = if (is.null(attr(db, "retrieved"))) "Embedded" else attr(db, "retrieved"),
-                 function_version = "5.0.1", R_version = R.version.string))
+                 function_version = "5.1.0", R_version = R.version.string))
+  if (!is.null(window)) {
+    meta$start_utc <- format(window[1], tz = "UTC", usetz = TRUE)
+    meta$end_utc <- format(window[2], tz = "UTC", usetz = TRUE)
+    meta$interval_minutes <- if (timeline == "1min") 1L else 10L
+    meta$duplicate_and_irregular_observations <- "Monthly ZIPs. Source bounds cover retrieved months only. Size and MD5 describe the temporary combined CSV. Indicator 4 blanked. Estimates retained. Only on-grid observations count."
+  }
   attr(result, "metadata") <- c(meta, .met5_credit)
   if (!is.null(export_excel)) write_met_excel(result, export_excel)
   if (verbose) {
@@ -603,6 +676,55 @@ download_met_data <- function(
 ## 9. Field definitions and fallback catalogue snapshot ----
 ##........................................................................................
 .met5_dict <- list(
+  "speed" = c("Wind speed", "kt"),
+  "dir" = c("Wind direction", "degrees"),
+  "maxgust" = c("Maximum instantaneous wind speed", "kt"),
+  "dirmgust" = c("Direction at maximum gust", "degrees"),
+  "timemgust" = c("Time of maximum gust", "s"),
+  "minspeed" = c("Minimum instantaneous wind speed", "kt"),
+  "speedstdev" = c("Wind speed standard deviation", "kt"),
+  "drybulb" = c("Dry bulb temperature", "°C"),
+  "grasstemp" = c("Grass temperature", "°C"),
+  "t5cm" = c("Soil temperature at 5 cm", "°C"),
+  "t10cm" = c("Soil temperature at 10 cm", "°C"),
+  "t20cm" = c("Soil temperature at 20 cm", "°C"),
+  "t30cm" = c("Earth temperature at 30 cm", "°C"),
+  "t50cm" = c("Earth temperature at 50 cm", "°C"),
+  "t100cm" = c("Earth temperature at 100 cm", "°C"),
+  "relhum" = c("Relative humidity", "%"),
+  "soltot" = c("Solar radiation", "J/cm²"),
+  "maxdry" = c("Maximum dry bulb temperature", "°C"),
+  "mindry" = c("Minimum dry bulb temperature", "°C"),
+  "stdddry" = c("Standard deviation of dry bulb temperature", "°C"),
+  "maxgrass" = c("Maximum grass temperature", "°C"),
+  "mingrass" = c("Minimum grass temperature", "°C"),
+  "stdgrass" = c("Standard deviation of grass temperature", "°C"),
+  "maxsoil5" = c("Maximum soil temperature at 5 cm", "°C"),
+  "minsoil5" = c("Minimum soil temperature at 5 cm", "°C"),
+  "stdsoil5" = c("Standard deviation of soil temperature at 5 cm", "°C"),
+  "maxsoil10" = c("Maximum soil temperature at 10 cm", "°C"),
+  "minsoil10" = c("Minimum soil temperature at 10 cm", "°C"),
+  "stdsoil10" = c("Standard deviation of soil temperature at 10 cm", "°C"),
+  "maxsoil20" = c("Maximum soil temperature at 20 cm", "°C"),
+  "minsoil20" = c("Minimum soil temperature at 20 cm", "°C"),
+  "stdsoil20" = c("Standard deviation of soil temperature at 20 cm", "°C"),
+  "maxearth30" = c("Maximum earth temperature at 30 cm", "°C"),
+  "minearth30" = c("Minimum earth temperature at 30 cm", "°C"),
+  "stdearth30" = c("Standard deviation of earth temperature at 30 cm", "°C"),
+  "maxearth50" = c("Maximum earth temperature at 50 cm", "°C"),
+  "minearth50" = c("Minimum earth temperature at 50 cm", "°C"),
+  "stdearth50" = c("Standard deviation of earth temperature at 50 cm", "°C"),
+  "maxearth100" = c("Maximum earth temperature at 100 cm", "°C"),
+  "minearth100" = c("Minimum earth temperature at 100 cm", "°C"),
+  "stdearth100" = c("Standard deviation of earth temperature at 100 cm", "°C"),
+  "maxhum" = c("Maximum relative humidity", "%"),
+  "minhum" = c("Minimum relative humidity", "%"),
+  "stdhum" = c("Standard deviation of relative humidity", "%"),
+  "maxbaro" = c("Maximum CBL pressure", "hPa"),
+  "minbaro" = c("Minimum CBL pressure", "hPa"),
+  "stdbaro" = c("Standard deviation of CBL pressure", "hPa"),
+  "Minute" = c("Minute of hour in UTC", "0 to 59"),
+
   "rain" = c("Precipitation amount", "mm"),
   "temp" = c("Air temperature", "°C"),
   "wetb" = c("Wet bulb temperature", "°C"),
@@ -622,7 +744,7 @@ download_met_data <- function(
   "mintp" = c("Minimum air temperature", "°C"),
   "gmin" = c("Grass minimum temperature", "°C"),
   "soil" = c("Mean soil temperature at 10 cm depth", "°C"),
-  "cbl" = c("Mean CBL pressure", "hPa"),
+  "cbl" = c("CBL pressure", "hPa"),
   "hm" = c("Highest 10-minute mean wind speed", "kt"),
   "ddhm" = c("Wind direction at the highest 10-minute mean speed", "degrees"),
   "hg" = c("Highest wind gust", "kt"),
@@ -2856,5 +2978,5 @@ if (RUN_EXAMPLES && SAVE_EXCEL) {
   # Metdata_list <- readRDS(file.path(OUTPUT_DIR, "Met_weather.rds"))
 }
 
-if (!RUN_EXAMPLES) message("Version 5.0.1 loaded. Run an example in Section 10 or call download_met_data().")
+if (!RUN_EXAMPLES) message("Version 5.1.0 loaded. Run an example in Section 10 or call download_met_data().")
 
