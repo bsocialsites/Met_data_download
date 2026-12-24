@@ -104,8 +104,6 @@ For three ten-minute timestamps in the same interval, change `1min` to `10min` a
 
 **Try it with Johnstown Castle 2.** Search for station `1775` in County Wexford. Choose hourly data from 15 November 2024 to 5 April 2025 and select rainfall and air temperature. The period contains 3,408 expected UTC hours. Compare this with the **Data Quality** report to check for gaps or duplicates.
 
-For a historical example, select **Closed** and search for `326`, Aasleagh Hse. in County Mayo. Try daily rainfall for January 1941.
-
 ## Station directory
 
 The [23 December 2026 snapshot](https://github.com/bsocialsites/Met_data_download/blob/3ea60e75543732645b02ddf0ce213a17c9b4e2a1/Met%20Stations.csv) contains **2,088 unique station numbers**. Each frequency column counts stations with a listed file. A station can appear in several columns.
