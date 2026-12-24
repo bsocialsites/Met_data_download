@@ -1,9 +1,9 @@
 # Irish Climate Data | Met Éireann Historical Data Downloader
-![Version](https://img.shields.io/badge/Version-1.7.2-blue)
+![Version](https://img.shields.io/badge/Version-1.8.2-blue)
 ![Stations](https://img.shields.io/badge/Weather_Stations-2%2C088-green)
 ![Data Source](https://img.shields.io/badge/Data_Source-Met_Éireann-darkgreen)
-![R Script](https://img.shields.io/badge/R_Script-v5.0.1-276DC3)
-![Python Script](https://img.shields.io/badge/Python_Script-v5.0.1-3776AB)
+![R Script](https://img.shields.io/badge/R_Script-v5.1.0-276DC3)
+![Python Script](https://img.shields.io/badge/Python_Script-v5.1.0-3776AB)
 ![Platform](https://img.shields.io/badge/Platform-Google_Apps_Script-orange)
 [![Data Licence](https://img.shields.io/badge/Data_Licence-CC_BY_4.0-green)](https://clidata.met.ie/cli/climate_data/showdata.php?action=data&file=Data_Licence.pdf)
 
@@ -19,6 +19,57 @@ Weather observations are retrieved directly from Met Éireann for each request, 
 
 **[Open the Irish Climate Data web app](https://script.google.com/macros/s/AKfycbxye6dlcXVZhl37atks810iTVlX_9EfJ668yomMDsrFMpiO-5tIWLo06q8qhRnvmUyD/exec)** · [Browse the station directory](Met%20Stations.csv) · [Download the CSV](https://raw.githubusercontent.com/bsocialsites/Met_data_download/main/Met%20Stations.csv)
 
+## Finding available observations in v1.8.2
+
+In **Quick dates (UTC)**, choose one of the source-based periods to check the station's latest published data before submitting. Review the resulting dates and observation estimate. If the station file has no records for a custom period, **Use latest available dates** fills a suggested range without submitting another request.
+
+| Period ending at the latest source date | Eligible frequencies |
+|---|---|
+| Last 7 or 30 available days | 1-minute, 10-minute, hourly and daily |
+| Latest available calendar month | All five frequencies |
+| Latest 12 available months | Hourly, daily and monthly |
+
+These are calendar windows. Gaps remain visible and the final day or month can be partial. A minute lookup checks the latest listed archive. The actual request fetches each required month separately. The portal stores no weather observations between requests. A check uses a separate short rate limit.
+
+For a failed request, keep the reference and use Contact & Support if needed. The private request history stores the same sanitised message returned by the server, available date bounds when known, and any allowance adjustment. It excludes recipient addresses, session identifiers and administrator credentials. The normal cooldown still applies after a restored allowance.
+
+## Minute observations
+
+Select Johnstown Castle 2 (1775) and choose **1-minute** or **10-minute**. Both dates are required. The web form uses separate UTC hour and minute selectors. The 10-minute option offers only 00, 10, 20, 30, 40 and 50. Changing frequency resets both times to the full day. Use a completed calendar month. Met Éireann may publish a month after it ends. The application fetches a fresh ZIP for each month touched and reads the requested CSV. An unavailable archive stops the request to avoid returning an incomplete set of months.
+
+| Frequency | Calendar days per request | UTC times | Expected per complete day |
+|---|---:|---|---:|
+| 1-minute | 31 | 00:00 through 23:59 | 1,440 |
+| 10-minute | 62 | 00:00 through 23:50 in 10-minute steps | 144 |
+
+Both limits count calendar dates inclusively. Times set the endpoints of one continuous interval. Longer series can be requested in adjacent date ranges. The ten-minute file contains its own summary variables. Use `maxdry` for maximum dry bulb temperature and `mindry` for minimum. The one-minute file uses `drybulb` for dry bulb temperature.
+
+Each UTC timestamp counts at most once towards completeness. A numeric zero counts. Blank readings and measurements marked rejected (indicator 4) remain missing. Estimates are retained. The export omits the original indicators. For research that distinguishes estimated values from measured ones, retain the original archives. The source bounds in minute reports describe only the months retrieved. Script file sizes and MD5 values for minute data describe each script's normalised CSV and can differ between implementations.
+
+In the web app, minute Excel parts are limited to 250,000 observation cells to reduce memory use. Each part repeats the full-period quality report. The scripts write a single workbook per call.
+
+### Reproduce a 21-minute interval across two months
+
+Run after loading the R script or importing the Python function as shown below.
+
+```r
+minute_data <- download_met_data(
+  "1min", "2026-10-31", "2026-11-01", station = 1775,
+  start_time = "23:50", end_time = "00:10", variables = c("drybulb", "rain")
+)
+head(minute_data)
+```
+
+```python
+minute_data = download_met_data(
+    "1min", "2026-10-31", "2026-11-01", station=1775,
+    start_time="23:50", end_time="00:10", variables=["drybulb", "rain"]
+)
+print(minute_data.head())
+```
+
+For three ten-minute timestamps in the same interval, change `1min` to `10min` and select `maxdry` and `mindry`.
+
 ## Application Preview
 
 ![Irish Climate Data Web Application](Station_Map_Layout.png)
@@ -27,7 +78,7 @@ Weather observations are retrieved directly from Met Éireann for each request, 
 
 - **Interactive station map** for geographical station selection.
 - **2,088 weather stations**, including operational and closed stations.
-- **Hourly, daily and monthly** meteorological observations.
+- **1-minute, 10-minute, hourly, daily and monthly** meteorological observations.
 - **Custom variable selection** based on research requirements.
 - **Automated data cleaning** and standardisation.
 - **Data completeness assessment** for individual weather variables.
@@ -61,7 +112,7 @@ The [23 December 2026 snapshot](https://github.com/bsocialsites/Met_data_downloa
 | Closed | 1,491 | 0 | 6 | 1,477 | 1,409 |
 | **Total** | **2,088** | **20** | **31** | **2,074** | **1,940** |
 
-Minutely availability is included for reference. The web app and Version 5 scripts support hourly, daily and monthly downloads.
+The 20 stations marked Minutely offer the two minute options in the interface. Actual availability depends on the station, archive month and CSV member. A listing does not guarantee complete records.
 
 <details>
 <summary><strong>Station CSV column guide</strong></summary>
@@ -130,14 +181,14 @@ matches = stations.query("County == 'Wexford' and Status == 'Open' and Hourly ==
 print(matches[["Station Number", "Station Name", "Opening Year"]])
 ```
 
-## Download observations with the Version 5.0.1 scripts
+## Download observations with the Version 5.1.0 scripts
 
-The Version 5.0.1 scripts are available directly from this repository.
+The Version 5.1.0 scripts are available directly from this repository.
 
 | Language | Script | Version |
 |---|---|---|
-| R | [Download R Script](download_met_data_v5.R) | 5.0.1 |
-| Python | [Download Python Script](download_met_data.py) | 5.0.1 |
+| R | [Download R Script](download_met_data_v5.R) | 5.1.0 |
+| Python | [Download Python Script](download_met_data.py) | 5.1.0 |
 
 Download the appropriate script and save it in your working directory
 before running the examples below.
@@ -201,9 +252,9 @@ print(weather.attrs["metadata"])
 
 | Argument | R default | Python default | Purpose |
 |---|---|---|---|
-| `timeline` | `"hourly"` | `"hourly"` | Select hourly, daily or monthly observations. |
-| `start_date` | `NULL` | `None` | First date, in YYYY-MM-DD format. Omit to start at the beginning of the record. |
-| `end_date` | `NULL` | `None` | Last date. Omit to include the rest of the record. |
+| `timeline` | `"hourly"` | `"hourly"` | Choose `1min`, `10min`, `hourly`, `daily` or `monthly`. |
+| `start_date` | `NULL` | `None` | First date, in YYYY-MM-DD format. Required for minute data. Otherwise omit to start at the beginning of the record. |
+| `end_date` | `NULL` | `None` | Last date. Required for minute data. Otherwise omit to include the rest of the record. |
 | `station` | `"1775"` | `"1775"` | Supply a station number as digits or an integer. |
 | `timeout_sec` | `60` | `60` | Network timeout in seconds per attempt. |
 | `max_retries` | `3` | `3` | Maximum total attempts for retryable failures. |
@@ -211,11 +262,78 @@ print(weather.attrs["metadata"])
 | `verbose` | `TRUE` | `True` | Display progress and the completion summary. |
 | `variables` | `NULL` | `None` | Select measurement codes or leave unset for all available measurements. |
 | `quality_check` | `TRUE` | `True` | Calculate the data quality report. |
+| `start_time` | `NULL` | `None` | Minute data only. UTC HH:MM on the first date, default 00:00. |
+| `end_time` | `NULL` | `None` | Minute data only. UTC HH:MM on the final date, default 23:59 or 23:50. |
 | `export_excel` | `NULL` | `None` | Write a new Excel workbook in an existing folder. |
 
 ## Weather variable reference
 
 The fields below are common examples. Consult the **Variables** sheet for the exact columns in your download. Wind speeds are in knots (kt). Present and past weather codes are categories.
+
+<details>
+<summary><strong>1-minute weather variables</strong></summary>
+
+| Variable | Description | Unit |
+|---|---|---|
+| `speed` | Wind speed | kt |
+| `dir` | Wind direction | degrees |
+| `maxgust` | Maximum instantaneous wind speed | kt |
+| `dirmgust` | Direction at maximum gust | degrees |
+| `timemgust` | Time of maximum gust | s |
+| `minspeed` | Minimum instantaneous wind speed | kt |
+| `speedstdev` | Wind speed standard deviation | kt |
+| `drybulb` | Dry bulb temperature | °C |
+| `grasstemp` | Grass temperature | °C |
+| `t5cm` | Soil temperature at 5 cm | °C |
+| `t10cm` | Soil temperature at 10 cm | °C |
+| `t20cm` | Soil temperature at 20 cm | °C |
+| `t30cm` | Earth temperature at 30 cm | °C |
+| `t50cm` | Earth temperature at 50 cm | °C |
+| `t100cm` | Earth temperature at 100 cm | °C |
+| `relhum` | Relative humidity | % |
+| `cbl` | CBL pressure | hPa |
+| `soltot` | Solar radiation | J/cm² |
+| `rain` | Precipitation amount | mm |
+
+</details>
+
+<details>
+<summary><strong>10-minute weather variables</strong></summary>
+
+| Variable | Description | Unit |
+|---|---|---|
+| `maxdry` | Maximum dry bulb temperature | °C |
+| `mindry` | Minimum dry bulb temperature | °C |
+| `stdddry` | Standard deviation of dry bulb temperature | °C |
+| `maxgrass` | Maximum grass temperature | °C |
+| `mingrass` | Minimum grass temperature | °C |
+| `stdgrass` | Standard deviation of grass temperature | °C |
+| `maxsoil5` | Maximum soil temperature at 5 cm | °C |
+| `minsoil5` | Minimum soil temperature at 5 cm | °C |
+| `stdsoil5` | Standard deviation of soil temperature at 5 cm | °C |
+| `maxsoil10` | Maximum soil temperature at 10 cm | °C |
+| `minsoil10` | Minimum soil temperature at 10 cm | °C |
+| `stdsoil10` | Standard deviation of soil temperature at 10 cm | °C |
+| `maxsoil20` | Maximum soil temperature at 20 cm | °C |
+| `minsoil20` | Minimum soil temperature at 20 cm | °C |
+| `stdsoil20` | Standard deviation of soil temperature at 20 cm | °C |
+| `maxearth30` | Maximum earth temperature at 30 cm | °C |
+| `minearth30` | Minimum earth temperature at 30 cm | °C |
+| `stdearth30` | Standard deviation of earth temperature at 30 cm | °C |
+| `maxearth50` | Maximum earth temperature at 50 cm | °C |
+| `minearth50` | Minimum earth temperature at 50 cm | °C |
+| `stdearth50` | Standard deviation of earth temperature at 50 cm | °C |
+| `maxearth100` | Maximum earth temperature at 100 cm | °C |
+| `minearth100` | Minimum earth temperature at 100 cm | °C |
+| `stdearth100` | Standard deviation of earth temperature at 100 cm | °C |
+| `maxhum` | Maximum relative humidity | % |
+| `minhum` | Minimum relative humidity | % |
+| `stdhum` | Standard deviation of relative humidity | % |
+| `maxbaro` | Maximum CBL pressure | hPa |
+| `minbaro` | Minimum CBL pressure | hPa |
+| `stdbaro` | Standard deviation of CBL pressure | hPa |
+
+</details>
 
 <details>
 <summary><strong>Hourly weather variables</strong></summary>
