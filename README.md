@@ -1,5 +1,6 @@
 # Irish Climate Data | Met Éireann Historical Data Downloader
 ![Version](https://img.shields.io/badge/Version-1.8.6-blue)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25595877.svg)](https://doi.org/10.5281/zenodo.25595877)
 ![Stations](https://img.shields.io/badge/Weather_Stations-2%2C088-green)
 ![Data Source](https://img.shields.io/badge/Data_Source-Met_Éireann-darkgreen)
 ![R Script](https://img.shields.io/badge/R_Script-v5.1.0-276DC3)
