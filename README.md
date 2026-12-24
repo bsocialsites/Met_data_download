@@ -19,16 +19,6 @@ Weather observations are retrieved directly from Met Éireann for each request, 
 
 **[Open the Irish Climate Data web app](https://script.google.com/macros/s/AKfycbxye6dlcXVZhl37atks810iTVlX_9EfJ668yomMDsrFMpiO-5tIWLo06q8qhRnvmUyD/exec)** · [Browse the station directory](Met%20Stations.csv) · [Download the CSV](https://raw.githubusercontent.com/bsocialsites/Met_data_download/main/Met%20Stations.csv)
 
-## What changed in v1.8.6
-
-Administrator access is available from the top navigation. Verified administrators can open the dashboard independently of delivery, download directly or send files to the verified mailbox. Switching modes and refreshing the dashboard preserve the original ten-minute session deadline. Individual limits and cooldowns still apply to standard users. Shared limits apply to everyone.
-
-## Changes in v1.8.5
-
-The web app now follows the indicator exclusion rules in the R and Python scripts for hourly, daily and monthly files. It excludes columns starting with `ind` and the seven named indicators `igmin`, `imaxdy`, `imindy`, `irrd`, `iffhm`, `iddhm` and `iffhg`. The observation `gmin` remains available when the station supplies it. Unknown measurements still generate a private administrator notice.
-
-The administrator dashboard separates active warnings from recent history. It shows UTC timestamps and supports dismissal. Acknowledging a warning leaves the underlying request history intact.
-
 **Research use.** Completeness measures the presence of numeric observations. For analyses that distinguish estimates from measured values, retain the original Met Éireann files with their indicator columns.
 
 ## Finding available observations
