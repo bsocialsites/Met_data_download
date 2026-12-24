@@ -404,6 +404,19 @@ Each Excel workbook or CSV part carries the source, licence links, liability not
 ### Map Attribution 
 The interactive station map uses coastline data from [Natural Earth](https://www.naturalearthdata.com/).
 
+## How to cite
+
+If you use Irish Climate Data in your research, thesis, publication
+or other academic work, please cite the software as follows:
+
+> Macartan, B. P. (2026). *Irish Climate Data: A Research-Oriented Tool for the Extraction, Processing and Completeness Assessment of Historical Meteorological Observations in Ireland* (Version 1.8.6) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25595877
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25595877.svg)](https://doi.org/10.5281/zenodo.25595877)
+
+Please also acknowledge Met Éireann as the original provider
+of the meteorological observations.
+
+
 ## Developer
 [Dr. Benjamin Macartan](https://ie.linkedin.com/in/benjaminmacartan) · [GitHub](https://github.com/bsocialsites/Met_data_download)
 
