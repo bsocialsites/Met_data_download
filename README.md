@@ -109,7 +109,7 @@ Excel workbooks contain four worksheets in the order below. CSV exports contain 
 | **Data Quality** | Coverage, missing periods, duplicates, irregular timestamps and invalid measurements |
 | **Metadata** | Station details, requested and returned dates, source URL, download time and software version |
 
-The app retrieves observations directly from Met Éireann for each accepted request. It caches the station directory for up to six hours and coverage dates for up to 30 minutes. If GitHub is unavailable, the app displays a notice and uses its bundled station directory. It does not substitute stored weather observations.
+Weather observations are retrieved directly from Met Éireann for every request. Station information and data availability dates are temporarily cached to improve application performance.
 
 ### Interpreting dates and missing values
 
