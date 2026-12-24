@@ -37,43 +37,6 @@ If a check fails, enter a custom period or retry later. The availability check u
 
 For a failed request, keep the reference and use Contact & Support if needed. The private request history stores the same sanitised message returned by the server, available date bounds when known, and any allowance adjustment. It excludes recipient addresses, session identifiers and administrator credentials. The normal cooldown still applies after a restored allowance.
 
-## Minute observations
-
-Select Johnstown Castle 2 (1775) and choose **1-minute** or **10-minute**. Both dates are required. The web form uses separate UTC hour and minute selectors. The 10-minute option offers only 00, 10, 20, 30, 40 and 50. Changing frequency resets both times to the full day. Use a completed calendar month. Met Éireann may publish a month after it ends. The application fetches a fresh ZIP for each month touched and reads the requested CSV. An unavailable archive stops the request to avoid returning an incomplete set of months.
-
-| Frequency | Calendar days per request | UTC times | Expected per complete day |
-|---|---:|---|---:|
-| 1-minute | 31 | 00:00 through 23:59 | 1,440 |
-| 10-minute | 62 | 00:00 through 23:50 in 10-minute steps | 144 |
-
-Both limits count calendar dates inclusively. Times set the endpoints of one continuous interval. Longer series can be requested in adjacent date ranges. The ten-minute file contains its own summary variables. Use `maxdry` for maximum dry bulb temperature and `mindry` for minimum. The one-minute file uses `drybulb` for dry bulb temperature.
-
-Each UTC timestamp counts at most once towards completeness. A numeric zero counts. Blank readings and measurements marked rejected (indicator 4) remain missing. Estimates are retained. The export omits the original indicators. For research that distinguishes estimated values from measured ones, retain the original archives. The source bounds in minute reports describe only the months retrieved. Script file sizes and MD5 values for minute data describe each script's normalised CSV and can differ between implementations.
-
-In the web app, minute Excel parts are limited to 250,000 observation cells to reduce memory use. Each part repeats the full-period quality report. The scripts write a single workbook per call.
-
-### Reproduce a 21-minute interval across two months
-
-Run after loading the R script or importing the Python function as shown below.
-
-```r
-minute_data <- download_met_data(
-  "1min", "2026-10-31", "2026-11-01", station = 1775,
-  start_time = "23:50", end_time = "00:10", variables = c("drybulb", "rain")
-)
-head(minute_data)
-```
-
-```python
-minute_data = download_met_data(
-    "1min", "2026-10-31", "2026-11-01", station=1775,
-    start_time="23:50", end_time="00:10", variables=["drybulb", "rain"]
-)
-print(minute_data.head())
-```
-
-For three ten-minute timestamps in the same interval, change `1min` to `10min` and select `maxdry` and `mindry`.
-
 ## Application Preview
 
 ![Irish Climate Data Web Application](Station_Map_Layout.png)
