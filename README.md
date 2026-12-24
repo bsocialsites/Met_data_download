@@ -430,7 +430,6 @@ Weather observations and station metadata are obtained from
 - **Official licence document:** [Met Éireann Data Licence (PDF)](https://clidata.met.ie/cli/climate_data/showdata.php?action=data&file=Data_Licence.pdf)
 - **Liability:** Met Éireann assumes no responsibility for inaccuracies,
   omissions, data availability or losses resulting from the use of its data.
-- **Map Attribution:** The interactive station map uses coastline data from [Natural Earth](https://www.naturalearthdata.com/).
 - **Modifications:** The original meteorological data and station metadata
   have been processed, filtered, standardised and reformatted by Irish
   Climate Data. Additional derived fields, completeness assessments and
@@ -438,6 +437,8 @@ Weather observations and station metadata are obtained from
 
 Each Excel workbook or CSV part carries the source, licence links, liability notice and processing details in **Metadata**. 
 
+### Map Attribution 
+The interactive station map uses coastline data from [Natural Earth](https://www.naturalearthdata.com/).
 
 ## Developer
 [Dr. Benjamin Macartan](https://ie.linkedin.com/in/benjaminmacartan) · [GitHub](https://github.com/bsocialsites/Met_data_download)
