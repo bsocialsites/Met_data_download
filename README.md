@@ -31,11 +31,11 @@ The default window covers the **last 30 calendar days ending on the latest recor
 | Historical periods | Previous calendar year, last 5 or 10 complete years |
 | Research periods | Growing season, winter housing period, custom period |
 
-A seven-day period includes the latest date and the six preceding calendar dates. Missing days remain visible in the quality assessment. Monthly records do not support daily windows. Minute requests must fit the limits below. Current-year selection requires published records for the current year.
+A seven-day period includes the latest date and the six preceding calendar dates. Missing days remain visible in the quality assessment. Monthly records do not support daily windows. One-minute requests are limited to 31 calendar days, while ten-minute requests are limited to 62 calendar days. Current-year selection requires published records for the current year.
 
 If a check fails, enter a custom period or retry later. The availability check uses a separate rate limit and never submits a download. The page retains the coverage summary for the current selection. Each request retrieves fresh weather data from Met Éireann.
 
-For a failed request, keep the reference and use Contact & Support if needed. The private request history stores the same sanitised message returned by the server, available date bounds when known, and any allowance adjustment. It excludes recipient addresses, session identifiers and administrator credentials. The normal cooldown still applies after a restored allowance.
+If your request fails, retain the request reference and use Contact & Support to report the issue.
 
 ## Application Preview
 
