@@ -65,7 +65,7 @@ If your request fails, retain the request reference and use Contact & Support to
 3. Choose a frequency, select the weather variables and enter your dates. Leave **All available** selected to include every measurement in the source file.
 4. Choose **Excel** or **CSV**, then select **Direct download** or **Email delivery**. Direct downloads require no email address. Keep the tab open until the file is ready.
 
-**Try it with Johnstown Castle 2.** Search for station `1775` in County Wexford. Choose hourly data from 15 November 2024 to 5 April 2025 and select rainfall and air temperature. The period contains 3,408 expected UTC hours. Compare this with the **Data Quality** report to check for gaps or duplicates.
+**Example:** Select Johnstown Castle 2 (Station `1775`), choose hourly observations, specify your preferred date range and download rainfall and air temperature data.
 
 ## Station directory
 
