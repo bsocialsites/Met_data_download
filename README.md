@@ -185,7 +185,7 @@ attr(weather, "data_quality")
 attr(weather, "metadata")
 ```
 
-### Python and Spyder
+### Python
 
 Use Python 3.10 or later. Install the dependencies in the environment used by your Python interpreter.
 
