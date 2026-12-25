@@ -1,0 +1,4086 @@
+﻿station,frequency,daily_period_utc,gmin_period_utc,soil_statistic,sample_month,fields
+101,daily,09 TO 09 UTC,,,,rain
+102,daily,09 TO 09 UTC,,,,rain
+102,monthly,,,,,rain|gdf|rd|wd
+103,daily,09 TO 09 UTC,,,,rain
+103,monthly,,,,,rain|gdf|rd|wd
+104,daily,09 TO 09 UTC,,,,rain
+104,monthly,,,,,rain|gdf|rd|wd
+105,daily,09 TO 09 UTC,,,,rain
+105,monthly,,,,,rain|gdf|rd|wd
+106,daily,09 TO 09 UTC,,,,rain
+106,monthly,,,,,rain|gdf|rd|wd
+107,daily,09 TO 09 UTC,,,,rain
+107,monthly,,,,,rain|gdf|rd|wd
+108,daily,09 TO 09 UTC,,,,rain
+108,monthly,,,,,rain|gdf|rd|wd
+109,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+109,monthly,,,,,rain|gdf|rd|wd
+110,daily,09 TO 09 UTC,,,,rain
+110,monthly,,,,,rain|gdf|rd|wd
+111,monthly,,,,,rain|gdf|rd|wd
+112,daily,09 TO 09 UTC,,,,rain
+112,monthly,,,,,rain|gdf|rd|wd
+113,daily,09 TO 09 UTC,,,,rain
+113,monthly,,,,,rain|gdf|rd|wd
+114,daily,09 TO 09 UTC,,,,rain
+114,monthly,,,,,rain|gdf|rd|wd
+115,daily,09 TO 09 UTC,,,,rain
+115,monthly,,,,,rain|gdf|rd|wd
+116,daily,09 TO 09 UTC,,,,rain
+116,monthly,,,,,rain|gdf|rd|wd
+117,daily,09 TO 09 UTC,,,,rain
+117,monthly,,,,,rain|gdf|rd|wd
+118,daily,09 TO 09 UTC,,,,rain
+118,monthly,,,,,rain|gdf|rd|wd
+119,daily,09 TO 09 UTC,,,,rain
+120,daily,09 TO 09 UTC,,,,rain
+120,monthly,,,,,rain|gdf|rd|wd
+121,daily,09 TO 09 UTC,,,,rain
+121,monthly,,,,,rain|gdf|rd|wd
+122,daily,09 TO 09 UTC,,,,rain
+122,monthly,,,,,rain|gdf|rd|wd
+123,daily,09 TO 09 UTC,,,,rain
+124,daily,09 TO 09 UTC,,,,rain
+124,monthly,,,,,rain|gdf|rd|wd
+125,daily,09 TO 09 UTC,,,,rain
+125,monthly,,,,,rain|gdf|rd|wd
+126,daily,09 TO 09 UTC,,,,rain
+126,monthly,,,,,rain|gdf|rd|wd
+127,daily,09 TO 09 UTC,,,,rain
+127,monthly,,,,,rain|gdf|rd|wd
+128,daily,09 TO 09 UTC,,,,rain
+128,monthly,,,,,rain|gdf|rd|wd
+129,daily,09 TO 09 UTC,,,,rain
+129,monthly,,,,,rain|gdf|rd|wd
+130,daily,09 TO 09 UTC,,,,rain
+130,monthly,,,,,rain|gdf|rd|wd
+131,daily,09 TO 09 UTC,,,,rain
+132,daily,09 TO 09 UTC,,,,rain
+132,monthly,,,,,rain|gdf|rd|wd
+133,daily,09 TO 09 UTC,,,,rain
+133,monthly,,,,,rain|gdf|rd|wd
+134,daily,09 TO 09 UTC,,,,rain
+134,monthly,,,,,rain|gdf|rd|wd
+135,daily,09 TO 09 UTC,,,,rain
+135,monthly,,,,,rain|gdf|rd|wd
+136,daily,09 TO 09 UTC,,,,rain
+136,monthly,,,,,rain|gdf|rd|wd
+137,monthly,,,,,rain|gdf|rd|wd
+138,daily,09 TO 09 UTC,,,,rain
+138,monthly,,,,,rain|gdf|rd|wd
+139,daily,09 TO 09 UTC,,,,rain
+139,monthly,,,,,rain|gdf|rd|wd
+140,daily,09 TO 09 UTC,,,,rain
+140,monthly,,,,,rain|gdf|rd|wd
+141,daily,09 TO 09 UTC,,,,rain
+141,monthly,,,,,rain|gdf|rd|wd
+142,daily,09 TO 09 UTC,,,,rain
+142,monthly,,,,,rain|gdf|rd|wd
+143,daily,09 TO 09 UTC,,,,rain
+143,monthly,,,,,rain|gdf|rd|wd
+144,daily,09 TO 09 UTC,,,,rain
+144,monthly,,,,,rain|gdf|rd|wd
+145,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+145,monthly,,,,,rain|gdf|rd|wd
+150,monthly,,,,,rain|gdf|rd|wd
+175,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+175,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+175,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl
+175,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|soil
+175,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+185,daily,09 TO 09 UTC,,,,rain
+195,daily,09 TO 09 UTC,,,,rain
+196,daily,09 TO 09 UTC,,,,rain
+197,daily,09 TO 09 UTC,,,,rain
+198,daily,09 TO 09 UTC,,,,rain
+201,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+201,monthly,,,,,rain|gdf|rd|wd
+202,daily,09 TO 09 UTC,,,,rain
+202,monthly,,,,,rain|gdf|rd|wd
+203,daily,09 TO 09 UTC,,,,rain
+203,monthly,,,,,rain|gdf|rd|wd
+204,daily,09 TO 09 UTC,,,,rain
+204,monthly,,,,,rain|gdf|rd|wd
+205,daily,09 TO 09 UTC,,,,rain
+205,monthly,,,,,rain|gdf|rd|wd
+206,monthly,,,,,rain|gdf|rd|wd
+207,daily,09 TO 09 UTC,,,,rain
+207,monthly,,,,,rain|gdf|rd|wd
+208,daily,09 TO 09 UTC,,,,rain
+208,monthly,,,,,rain|gdf|rd|wd
+209,daily,09 TO 09 UTC,,,,rain
+209,monthly,,,,,rain|gdf|rd|wd
+210,daily,09 TO 09 UTC,,,,rain
+210,monthly,,,,,rain|gdf|rd|wd
+211,daily,09 TO 09 UTC,,,,rain
+211,monthly,,,,,rain|gdf|rd|wd
+212,monthly,,,,,rain|gdf|rd|wd
+213,daily,09 TO 09 UTC,,,,rain
+213,monthly,,,,,rain|gdf|rd|wd
+214,monthly,,,,,rain|gdf|rd|wd
+215,daily,09 TO 09 UTC,,,,rain
+215,monthly,,,,,rain|gdf|rd|wd
+216,daily,09 TO 09 UTC,,,,rain
+216,monthly,,,,,rain|gdf|rd|wd
+217,daily,09 TO 09 UTC,,,,rain
+217,monthly,,,,,rain|gdf|rd|wd
+218,daily,09 TO 09 UTC,,,,rain
+218,monthly,,,,,rain|gdf|rd|wd
+219,daily,09 TO 09 UTC,,,,rain
+219,monthly,,,,,rain|gdf|rd|wd
+220,daily,09 TO 09 UTC,,,,rain
+220,monthly,,,,,rain|gdf|rd|wd
+221,daily,09 TO 09 UTC,,,,rain
+221,monthly,,,,,rain|gdf|rd|wd
+222,daily,09 TO 09 UTC,,,,rain
+222,monthly,,,,,rain|gdf|rd|wd
+224,daily,09 TO 09 UTC,,,,rain
+224,monthly,,,,,rain|gdf|rd|wd
+225,daily,09 TO 09 UTC,,,,rain
+225,monthly,,,,,rain|gdf|rd|wd
+226,daily,09 TO 09 UTC,,,,rain
+226,monthly,,,,,rain|gdf|rd|wd
+227,daily,09 TO 09 UTC,,,,rain
+227,monthly,,,,,rain|gdf|rd|wd
+228,daily,09 TO 09 UTC,,,,rain
+228,monthly,,,,,rain|gdf|rd|wd
+229,daily,09 TO 09 UTC,,,,rain
+229,monthly,,,,,rain|gdf|rd|wd
+230,daily,09 TO 09 UTC,,,,rain
+230,monthly,,,,,rain|gdf|rd|wd
+231,daily,09 TO 09 UTC,,,,rain
+231,monthly,,,,,rain|gdf|rd|wd
+232,daily,09 TO 09 UTC,,,,rain
+232,monthly,,,,,rain|gdf|rd|wd
+233,daily,09 TO 09 UTC,,,,rain
+233,monthly,,,,,rain|gdf|rd|wd
+234,daily,09 TO 09 UTC,,,,rain
+234,monthly,,,,,rain|gdf|rd|wd
+235,daily,09 TO 09 UTC,,,,rain
+235,monthly,,,,,rain|gdf|rd|wd
+236,daily,09 TO 09 UTC,,,,rain
+236,monthly,,,,,rain|gdf|rd|wd
+237,daily,09 TO 09 UTC,,,,rain
+237,monthly,,,,,rain|gdf|rd|wd
+238,daily,09 TO 09 UTC,,,,rain
+238,monthly,,,,,rain|gdf|rd|wd
+239,daily,09 TO 09 UTC,,,,rain
+239,monthly,,,,,rain|gdf|rd|wd
+240,daily,09 TO 09 UTC,,,,rain
+240,monthly,,,,,rain|gdf|rd|wd
+241,daily,09 TO 09 UTC,,,,rain
+241,monthly,,,,,rain|gdf|rd|wd
+242,daily,09 TO 09 UTC,,,,rain
+242,monthly,,,,,rain|gdf|rd|wd
+243,daily,09 TO 09 UTC,,,,rain
+243,monthly,,,,,rain|gdf|rd|wd
+244,daily,09 TO 09 UTC,,,,rain
+244,monthly,,,,,rain|gdf|rd|wd
+245,daily,09 TO 09 UTC,,,,rain
+245,monthly,,,,,rain|gdf|rd|wd
+275,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+275,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+275,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+275,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+275,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+285,daily,09 TO 09 UTC,,,,rain
+301,daily,09 TO 09 UTC,,,,rain
+301,monthly,,,,,rain|gdf|rd|wd
+302,daily,09 TO 09 UTC,,,,rain
+302,monthly,,,,,rain|gdf|rd|wd
+303,daily,09 TO 09 UTC,,,,rain
+303,monthly,,,,,rain|gdf|rd|wd
+304,daily,09 TO 09 UTC,,,,rain
+304,monthly,,,,,rain|gdf|rd|wd
+306,daily,09 TO 09 UTC,,,,rain
+306,monthly,,,,,rain|gdf|rd|wd
+307,daily,09 TO 09 UTC,,,,rain
+307,monthly,,,,,rain|gdf|rd|wd
+308,daily,09 TO 09 UTC,,,,rain
+308,monthly,,,,,rain|gdf|rd|wd
+309,daily,09 TO 09 UTC,,,,rain
+309,monthly,,,,,rain|gdf|rd|wd
+310,daily,09 TO 09 UTC,,,,rain
+310,monthly,,,,,rain|gdf|rd|wd
+311,daily,09 TO 09 UTC,,,,rain
+312,daily,09 TO 09 UTC,,,,rain
+312,monthly,,,,,rain|gdf|rd|wd
+313,daily,09 TO 09 UTC,,,,rain
+313,monthly,,,,,rain|gdf|rd|wd
+314,daily,09 TO 09 UTC,,,,rain
+314,monthly,,,,,rain|gdf|rd|wd
+315,daily,09 TO 09 UTC,,,,rain
+315,monthly,,,,,rain|gdf|rd|wd
+316,daily,09 TO 09 UTC,,,,rain
+316,monthly,,,,,rain|gdf|rd|wd
+317,daily,09 TO 09 UTC,,,,rain
+317,monthly,,,,,rain|gdf|rd|wd
+318,daily,09 TO 09 UTC,,,,rain
+318,monthly,,,,,rain|gdf|rd|wd
+319,daily,09 TO 09 UTC,,,,rain
+319,monthly,,,,,rain|gdf|rd|wd
+320,daily,09 TO 09 UTC,,,,rain
+320,monthly,,,,,rain|gdf|rd|wd
+321,daily,09 TO 09 UTC,,,,rain
+321,monthly,,,,,rain|gdf|rd|wd
+322,daily,09 TO 09 UTC,,,,rain
+322,monthly,,,,,rain|gdf|rd|wd
+323,daily,09 TO 09 UTC,,,,rain
+323,monthly,,,,,rain|gdf|rd|wd
+324,daily,09 TO 09 UTC,,,,rain
+324,monthly,,,,,rain|gdf|rd|wd
+325,daily,09 TO 09 UTC,,,,rain
+325,monthly,,,,,rain|gdf|rd|wd
+326,daily,09 TO 09 UTC,,,,rain
+326,monthly,,,,,rain|gdf|rd|wd
+327,daily,09 TO 09 UTC,,,,rain
+327,monthly,,,,,rain|gdf|rd|wd
+328,daily,09 TO 09 UTC,,,,rain
+328,monthly,,,,,rain|gdf|rd|wd
+329,daily,09 TO 09 UTC,,,,rain
+329,monthly,,,,,rain|gdf|rd|wd
+330,daily,09 TO 09 UTC,,,,rain
+330,monthly,,,,,rain|gdf|rd|wd
+331,daily,09 TO 09 UTC,,,,rain
+331,monthly,,,,,rain|gdf|rd|wd
+332,daily,09 TO 09 UTC,,,,rain
+332,monthly,,,,,rain|gdf|rd|wd
+333,daily,09 TO 09 UTC,,,,rain
+333,monthly,,,,,rain|gdf|rd|wd
+334,daily,09 TO 09 UTC,,,,rain
+334,monthly,,,,,rain|gdf|rd|wd
+335,daily,09 TO 09 UTC,,,,rain
+335,monthly,,,,,rain|gdf|rd|wd
+336,daily,09 TO 09 UTC,,,,rain
+336,monthly,,,,,rain|gdf|rd|wd
+337,daily,09 TO 09 UTC,,,,rain
+337,monthly,,,,,rain|gdf|rd|wd
+338,daily,09 TO 09 UTC,,,,rain
+338,monthly,,,,,rain|gdf|rd|wd
+339,daily,09 TO 09 UTC,,,,rain
+339,monthly,,,,,rain|gdf|rd|wd
+340,daily,09 TO 09 UTC,,,,rain
+340,monthly,,,,,rain|gdf|rd|wd
+341,daily,09 TO 09 UTC,,,,rain
+341,monthly,,,,,rain|gdf|rd|wd
+342,daily,09 TO 09 UTC,,,,rain
+342,monthly,,,,,rain|gdf|rd|wd
+343,daily,09 TO 09 UTC,,,,rain
+343,monthly,,,,,rain|gdf|rd|wd
+344,daily,09 TO 09 UTC,,,,rain
+344,monthly,,,,,rain|gdf|rd|wd
+345,daily,09 TO 09 UTC,,,,rain
+345,monthly,,,,,rain|gdf|rd|wd
+375,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+375,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+375,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+375,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+375,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+401,daily,09 TO 09 UTC,,,,rain
+401,monthly,,,,,rain|gdf|rd|wd
+403,daily,09 TO 09 UTC,,,,rain
+403,monthly,,,,,rain|gdf|rd|wd
+404,daily,09 TO 09 UTC,,,,rain
+404,monthly,,,,,rain|gdf|rd|wd
+405,daily,09 TO 09 UTC,,,,rain
+406,daily,09 TO 09 UTC,,,,rain
+406,monthly,,,,,rain|gdf|rd|wd
+407,daily,09 TO 09 UTC,,,,rain
+407,monthly,,,,,rain|gdf|rd|wd
+408,daily,09 TO 09 UTC,,,,rain
+408,monthly,,,,,rain|gdf|rd|wd
+409,daily,09 TO 09 UTC,,,,rain
+409,monthly,,,,,rain|gdf|rd|wd
+410,daily,09 TO 09 UTC,,,,rain
+410,monthly,,,,,rain|gdf|rd|wd
+411,daily,09 TO 09 UTC,,,,rain
+411,monthly,,,,,rain|gdf|rd|wd
+412,daily,09 TO 09 UTC,,,,rain
+412,monthly,,,,,rain|gdf|rd|wd
+413,daily,09 TO 09 UTC,,,,rain
+413,monthly,,,,,rain|gdf|rd|wd
+414,daily,09 TO 09 UTC,,,,rain
+414,monthly,,,,,rain|gdf|rd|wd
+415,daily,09 TO 09 UTC,,,,rain
+415,monthly,,,,,rain|gdf|rd|wd
+416,daily,09 TO 09 UTC,,,,rain
+416,monthly,,,,,rain|gdf|rd|wd
+417,daily,09 TO 09 UTC,,,,rain
+417,monthly,,,,,rain|gdf|rd|wd
+418,daily,09 TO 09 UTC,,,,rain
+418,monthly,,,,,rain|gdf|rd|wd
+419,daily,09 TO 09 UTC,,,,rain
+420,daily,09 TO 09 UTC,,,,rain
+420,monthly,,,,,rain|gdf|rd|wd
+421,daily,09 TO 09 UTC,,,,rain
+421,monthly,,,,,rain|gdf|rd|wd
+422,daily,09 TO 09 UTC,,,,rain
+422,monthly,,,,,rain|gdf|rd|wd
+423,daily,09 TO 09 UTC,,,,rain
+423,monthly,,,,,rain|gdf|rd|wd
+424,daily,09 TO 09 UTC,,,,rain
+424,monthly,,,,,rain|gdf|rd|wd
+425,daily,09 TO 09 UTC,,,,rain
+425,monthly,,,,,rain|gdf|rd|wd
+426,daily,09 TO 09 UTC,,,,rain
+426,monthly,,,,,rain|gdf|rd|wd
+427,daily,09 TO 09 UTC,,,,rain
+427,monthly,,,,,rain|gdf|rd|wd
+428,daily,09 TO 09 UTC,,,,rain
+428,monthly,,,,,rain|gdf|rd|wd
+429,daily,09 TO 09 UTC,,,,rain
+429,monthly,,,,,rain|gdf|rd|wd
+430,daily,09 TO 09 UTC,,,,rain
+430,monthly,,,,,rain|gdf|rd|wd
+431,daily,09 TO 09 UTC,,,,rain
+431,monthly,,,,,rain|gdf|rd|wd
+432,daily,09 TO 09 UTC,,,,rain
+432,monthly,,,,,rain|gdf|rd|wd
+433,daily,09 TO 09 UTC,,,,rain
+433,monthly,,,,,rain|gdf|rd|wd
+434,daily,09 TO 09 UTC,,,,rain
+434,monthly,,,,,rain|gdf|rd|wd
+435,daily,09 TO 09 UTC,,,,rain
+435,monthly,,,,,rain|gdf|rd|wd
+436,daily,09 TO 09 UTC,,,,rain
+436,monthly,,,,,rain|gdf|rd|wd
+437,daily,09 TO 09 UTC,,,,rain
+437,monthly,,,,,rain|gdf|rd|wd
+438,daily,09 TO 09 UTC,,,,rain
+438,monthly,,,,,rain|gdf|rd|wd
+439,daily,09 TO 09 UTC,,,,rain
+439,monthly,,,,,rain|gdf|rd|wd
+440,daily,09 TO 09 UTC,,,,rain
+440,monthly,,,,,rain|gdf|rd|wd
+441,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+441,monthly,,,,,rain|gdf|rd|wd
+442,daily,09 TO 09 UTC,,,,rain
+442,monthly,,,,,rain|gdf|rd|wd
+443,daily,09 TO 09 UTC,,,,rain
+443,monthly,,,,,rain|gdf|rd|wd
+444,daily,09 TO 09 UTC,,,,rain
+444,monthly,,,,,rain|gdf|rd|wd
+445,daily,09 TO 09 UTC,,,,rain
+445,monthly,,,,,rain|gdf|rd|wd
+475,monthly,,,,,rain|gdf|rd|wd
+485,daily,09 TO 09 UTC,,,,rain
+501,daily,09 TO 09 UTC,,,,rain
+501,monthly,,,,,rain|gdf|rd|wd
+502,daily,09 TO 09 UTC,,,,rain
+502,monthly,,,,,rain|gdf|rd|wd
+503,daily,09 TO 09 UTC,,,,rain
+503,monthly,,,,,rain|gdf|rd|wd
+504,daily,09 TO 09 UTC,,,,rain
+504,monthly,,,,,rain|gdf|rd|wd
+505,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+505,monthly,,,,,rain|gdf|rd|wd
+506,daily,09 TO 09 UTC,,,,rain
+506,monthly,,,,,rain|gdf|rd|wd
+507,daily,09 TO 09 UTC,,,,rain
+507,monthly,,,,,rain|gdf|rd|wd
+508,daily,09 TO 09 UTC,,,,rain
+508,monthly,,,,,rain|gdf|rd|wd
+509,daily,09 TO 09 UTC,,,,rain
+509,monthly,,,,,rain|gdf|rd|wd
+510,daily,09 TO 09 UTC,,,,rain
+510,monthly,,,,,rain|gdf|rd|wd
+511,daily,09 TO 09 UTC,,,,rain
+511,monthly,,,,,rain|gdf|rd|wd
+512,daily,09 TO 09 UTC,,,,rain
+512,monthly,,,,,rain|gdf|rd|wd
+513,daily,09 TO 09 UTC,,,,rain
+513,monthly,,,,,rain|gdf|rd|wd
+514,daily,09 TO 09 UTC,,,,rain
+514,monthly,,,,,rain|gdf|rd|wd
+515,daily,09 TO 09 UTC,,,,rain
+515,monthly,,,,,rain|gdf|rd|wd
+516,daily,09 TO 09 UTC,,,,rain
+516,monthly,,,,,rain|gdf|rd|wd
+517,daily,09 TO 09 UTC,,,,rain
+517,monthly,,,,,rain|gdf|rd|wd
+518,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+518,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|sun|dos|soil|pe|evap|smd_wd|smd_md|smd_pd
+518,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+519,daily,09 TO 09 UTC,,,,rain
+519,monthly,,,,,rain|gdf|rd|wd
+520,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+520,monthly,,,,,rain|gdf|rd|wd
+521,daily,09 TO 09 UTC,,,,rain
+521,monthly,,,,,rain|gdf|rd|wd
+522,daily,09 TO 09 UTC,,,,rain
+522,monthly,,,,,rain|gdf|rd|wd
+523,daily,09 TO 09 UTC,,,,rain
+523,monthly,,,,,rain|gdf|rd|wd
+524,daily,09 TO 09 UTC,,,,rain
+524,monthly,,,,,rain|gdf|rd|wd
+525,daily,09 TO 09 UTC,,,,rain
+525,monthly,,,,,rain|gdf|rd|wd
+526,daily,09 TO 09 UTC,,,,rain
+526,monthly,,,,,rain|gdf|rd|wd
+527,daily,09 TO 09 UTC,,,,rain
+527,monthly,,,,,rain|gdf|rd|wd
+528,daily,09 TO 09 UTC,,,,rain
+528,monthly,,,,,rain|gdf|rd|wd
+529,daily,09 TO 09 UTC,,,,rain
+529,monthly,,,,,rain|gdf|rd|wd
+530,daily,09 TO 09 UTC,,,,rain
+530,monthly,,,,,rain|gdf|rd|wd
+531,daily,09 TO 09 UTC,,,,rain
+531,monthly,,,,,rain|gdf|rd|wd
+532,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+532,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|sun|dos|g_rad|soil|pe|evap|smd_wd|smd_md|smd_pd
+532,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+533,daily,09 TO 09 UTC,,,,rain
+533,monthly,,,,,rain|gdf|rd|wd
+534,daily,09 TO 09 UTC,,,,rain
+534,monthly,,,,,rain|gdf|rd|wd
+535,daily,09 TO 09 UTC,,,,rain
+535,monthly,,,,,rain|gdf|rd|wd
+536,daily,09 TO 09 UTC,,,,rain
+536,monthly,,,,,rain|gdf|rd|wd
+537,daily,09 TO 09 UTC,,,,rain
+537,monthly,,,,,rain|gdf|rd|wd
+538,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+538,monthly,,,,,rain|gdf|rd|wd
+539,daily,09 TO 09 UTC,,,,rain
+539,monthly,,,,,rain|gdf|rd|wd
+540,daily,09 TO 09 UTC,,,,rain
+540,monthly,,,,,rain|gdf|rd|wd
+541,daily,09 TO 09 UTC,,,,rain
+541,monthly,,,,,rain|gdf|rd|wd
+542,daily,09 TO 09 UTC,,,,rain
+542,monthly,,,,,rain|gdf|rd|wd
+543,daily,09 TO 09 UTC,,,,rain
+543,monthly,,,,,rain|gdf|rd|wd
+544,daily,09 TO 09 UTC,,,,rain
+544,monthly,,,,,rain|gdf|rd|wd
+575,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+575,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+575,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+575,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+575,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+585,daily,09 TO 09 UTC,,,,rain
+601,daily,09 TO 09 UTC,,,,rain
+601,monthly,,,,,rain|gdf|rd|wd
+602,daily,09 TO 09 UTC,,,,rain
+602,monthly,,,,,rain|gdf|rd|wd
+603,daily,09 TO 09 UTC,,,,rain
+603,monthly,,,,,rain|gdf|rd|wd
+604,daily,09 TO 09 UTC,,,,rain
+604,monthly,,,,,rain|gdf|rd|wd
+605,daily,09 TO 09 UTC,,,,rain
+605,monthly,,,,,rain|gdf|rd|wd
+606,daily,09 TO 09 UTC,,,,rain
+606,monthly,,,,,rain|gdf|rd|wd
+607,daily,09 TO 09 UTC,,,,rain
+607,monthly,,,,,rain|gdf|rd|wd
+608,daily,09 TO 09 UTC,,,,rain
+608,monthly,,,,,rain|gdf|rd|wd
+609,daily,09 TO 09 UTC,,,,rain
+609,monthly,,,,,rain|gdf|rd|wd
+610,daily,09 TO 09 UTC,,,,rain
+610,monthly,,,,,rain|gdf|rd|wd
+611,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+611,daily,00 TO 00 UTC,,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+611,monthly,,,,,rain|gdf|rd|wd
+612,daily,09 TO 09 UTC,,,,rain
+612,monthly,,,,,rain|gdf|rd|wd
+613,daily,09 TO 09 UTC,,,,rain
+613,monthly,,,,,rain|gdf|rd|wd
+614,daily,09 TO 09 UTC,,,,rain
+614,monthly,,,,,rain|gdf|rd|wd
+615,daily,09 TO 09 UTC,,,,rain
+615,monthly,,,,,rain|gdf|rd|wd
+616,daily,09 TO 09 UTC,,,,rain
+616,monthly,,,,,rain|gdf|rd|wd
+617,daily,09 TO 09 UTC,,,,rain
+617,monthly,,,,,rain|gdf|rd|wd
+618,daily,09 TO 09 UTC,,,,rain
+618,monthly,,,,,rain|gdf|rd|wd
+619,daily,09 TO 09 UTC,,,,rain
+620,daily,09 TO 09 UTC,,,,rain
+620,monthly,,,,,rain|gdf|rd|wd
+621,daily,09 TO 09 UTC,,,,rain
+621,monthly,,,,,rain|gdf|rd|wd
+622,daily,09 TO 09 UTC,,,,rain
+622,monthly,,,,,rain|gdf|rd|wd
+623,daily,09 TO 09 UTC,,,,rain
+623,monthly,,,,,rain|gdf|rd|wd
+624,daily,09 TO 09 UTC,,,,rain
+624,monthly,,,,,rain|gdf|rd|wd
+625,daily,09 TO 09 UTC,,,,rain
+625,monthly,,,,,rain|gdf|rd|wd
+626,daily,09 TO 09 UTC,,,,rain
+626,monthly,,,,,rain|gdf|rd|wd
+627,daily,09 TO 09 UTC,,,,rain
+627,monthly,,,,,rain|gdf|rd|wd
+628,daily,09 TO 09 UTC,,,,rain
+628,monthly,,,,,rain|gdf|rd|wd
+629,daily,09 TO 09 UTC,,,,rain
+629,monthly,,,,,rain|gdf|rd|wd
+630,daily,09 TO 09 UTC,,,,rain
+630,monthly,,,,,rain|gdf|rd|wd
+631,daily,09 TO 09 UTC,,,,rain
+631,monthly,,,,,rain|gdf|rd|wd
+632,daily,09 TO 09 UTC,,,,rain
+632,monthly,,,,,rain|gdf|rd|wd
+633,daily,09 TO 09 UTC,,,,rain
+633,monthly,,,,,rain|gdf|rd|wd
+634,daily,09 TO 09 UTC,,,,rain
+634,monthly,,,,,rain|gdf|rd|wd
+635,daily,09 TO 09 UTC,,,,rain
+635,monthly,,,,,rain|gdf|rd|wd
+636,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+636,monthly,,,,,rain|gdf|rd|wd
+637,daily,09 TO 09 UTC,,,,rain
+637,monthly,,,,,rain|gdf|rd|wd
+638,daily,09 TO 09 UTC,,,,rain
+638,monthly,,,,,rain|gdf|rd|wd
+639,daily,09 TO 09 UTC,,,,rain
+639,monthly,,,,,rain|gdf|rd|wd
+640,daily,09 TO 09 UTC,,,,rain
+640,monthly,,,,,rain|gdf|rd|wd
+641,daily,09 TO 09 UTC,,,,rain
+641,monthly,,,,,rain|gdf|rd|wd
+642,daily,09 TO 09 UTC,,,,rain
+642,monthly,,,,,rain|gdf|rd|wd
+643,daily,09 TO 09 UTC,,,,rain
+643,monthly,,,,,rain|gdf|rd|wd
+644,daily,09 TO 09 UTC,,,,rain
+644,monthly,,,,,rain|gdf|rd|wd
+645,daily,09 TO 09 UTC,,,,rain
+645,monthly,,,,,rain|gdf|rd|wd
+675,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+675,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+675,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+675,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+675,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+685,daily,09 TO 09 UTC,,,,rain
+701,daily,09 TO 09 UTC,,,,rain
+701,monthly,,,,,rain|gdf|rd|wd
+702,daily,09 TO 09 UTC,,,,rain
+702,monthly,,,,,rain|gdf|rd|wd
+703,daily,09 TO 09 UTC,,,,rain
+703,monthly,,,,,rain|gdf|rd|wd
+704,daily,09 TO 09 UTC,,,,rain
+704,monthly,,,,,rain|gdf|rd|wd
+705,daily,09 TO 09 UTC,,,,rain
+706,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+706,monthly,,,,,rain|gdf|rd|wd
+707,daily,09 TO 09 UTC,,,,rain
+707,monthly,,,,,rain|gdf|rd|wd
+708,daily,09 TO 09 UTC,,,,rain
+708,monthly,,,,,rain|gdf|rd|wd
+709,daily,09 TO 09 UTC,,,,rain
+709,monthly,,,,,rain|gdf|rd|wd
+710,daily,09 TO 09 UTC,,,,rain
+710,monthly,,,,,rain|gdf|rd|wd
+711,daily,09 TO 09 UTC,,,,rain
+711,monthly,,,,,rain|gdf|rd|wd
+712,daily,09 TO 09 UTC,,,,rain
+712,monthly,,,,,rain|gdf|rd|wd
+713,daily,09 TO 09 UTC,,,,rain
+713,monthly,,,,,rain|gdf|rd|wd
+714,daily,09 TO 09 UTC,,,,rain
+714,monthly,,,,,rain|gdf|rd|wd
+715,daily,09 TO 09 UTC,,,,rain
+715,monthly,,,,,rain|gdf|rd|wd
+716,daily,09 TO 09 UTC,,,,rain
+716,monthly,,,,,rain|gdf|rd|wd
+717,daily,09 TO 09 UTC,,,,rain
+717,monthly,,,,,rain|gdf|rd|wd
+718,daily,09 TO 09 UTC,,,,rain
+718,monthly,,,,,rain|gdf|rd|wd
+719,daily,09 TO 09 UTC,,,,rain
+719,monthly,,,,,rain|gdf|rd|wd
+720,daily,09 TO 09 UTC,,,,rain
+720,monthly,,,,,rain|gdf|rd|wd
+721,daily,09 TO 09 UTC,,,,rain
+721,monthly,,,,,rain|gdf|rd|wd
+722,daily,09 TO 09 UTC,,,,rain
+722,monthly,,,,,rain|gdf|rd|wd
+723,daily,09 TO 09 UTC,,,,rain
+723,monthly,,,,,rain|gdf|rd|wd
+724,daily,09 TO 09 UTC,,,,rain
+724,monthly,,,,,rain|gdf|rd|wd
+725,daily,09 TO 09 UTC,,,,rain
+725,monthly,,,,,rain|gdf|rd|wd
+726,daily,09 TO 09 UTC,,,,rain
+726,monthly,,,,,rain|gdf|rd|wd
+727,daily,09 TO 09 UTC,,,,rain
+727,monthly,,,,,rain|gdf|rd|wd
+728,daily,09 TO 09 UTC,,,,rain
+728,monthly,,,,,rain|gdf|rd|wd
+729,daily,09 TO 09 UTC,,,,rain
+729,monthly,,,,,rain|gdf|rd|wd
+730,daily,09 TO 09 UTC,,,,rain
+730,monthly,,,,,rain|gdf|rd|wd
+731,daily,09 TO 09 UTC,,,,rain
+731,monthly,,,,,rain|gdf|rd|wd
+732,daily,09 TO 09 UTC,,,,rain
+732,monthly,,,,,rain|gdf|rd|wd
+733,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+733,monthly,,,,,rain|gdf|rd|wd
+734,daily,09 TO 09 UTC,,,,rain
+734,monthly,,,,,rain|gdf|rd|wd
+735,daily,09 TO 09 UTC,,,,rain
+735,monthly,,,,,rain|gdf|rd|wd
+736,daily,09 TO 09 UTC,,,,rain
+736,monthly,,,,,rain|gdf|rd|wd
+737,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+737,monthly,,,,,rain|gdf|rd|wd
+738,daily,09 TO 09 UTC,,,,rain
+738,monthly,,,,,rain|gdf|rd|wd
+739,daily,09 TO 09 UTC,,,,rain
+739,monthly,,,,,rain|gdf|rd|wd
+740,daily,09 TO 09 UTC,,,,rain
+740,monthly,,,,,rain|gdf|rd|wd
+741,daily,09 TO 09 UTC,,,,rain
+741,monthly,,,,,rain|gdf|rd|wd
+742,daily,09 TO 09 UTC,,,,rain
+742,monthly,,,,,rain|gdf|rd|wd
+743,daily,09 TO 09 UTC,,,,rain
+743,monthly,,,,,rain|gdf|rd|wd
+744,daily,09 TO 09 UTC,,,,rain
+744,monthly,,,,,rain|gdf|rd|wd
+775,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+775,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+775,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+775,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+775,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+785,daily,09 TO 09 UTC,,,,rain
+801,daily,09 TO 09 UTC,,,,rain
+801,monthly,,,,,rain|gdf|rd|wd
+802,daily,09 TO 09 UTC,,,,rain
+802,monthly,,,,,rain|gdf|rd|wd
+803,daily,09 TO 09 UTC,,,,rain
+803,monthly,,,,,rain|gdf|rd|wd
+804,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+804,monthly,,,,,rain|gdf|rd|wd
+805,daily,09 TO 09 UTC,,,,rain
+805,monthly,,,,,rain|gdf|rd|wd
+806,daily,09 TO 09 UTC,,,,rain
+806,monthly,,,,,rain|gdf|rd|wd
+807,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+807,monthly,,,,,rain|gdf|rd|wd
+808,daily,09 TO 09 UTC,,,,rain
+808,monthly,,,,,rain|gdf|rd|wd
+809,daily,09 TO 09 UTC,,,,rain
+809,monthly,,,,,rain|gdf|rd|wd
+810,daily,09 TO 09 UTC,,,,rain
+810,monthly,,,,,rain|gdf|rd|wd
+811,daily,09 TO 09 UTC,,,,rain
+811,monthly,,,,,rain|gdf|rd|wd
+812,daily,09 TO 09 UTC,,,,rain
+812,monthly,,,,,rain|gdf|rd|wd
+813,daily,09 TO 09 UTC,,,,rain
+813,monthly,,,,,rain|gdf|rd|wd
+814,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+814,monthly,,,,,rain|gdf|rd|wd
+815,daily,09 TO 09 UTC,,,,rain
+815,monthly,,,,,rain|gdf|rd|wd
+816,daily,09 TO 09 UTC,,,,rain
+816,monthly,,,,,rain|gdf|rd|wd
+817,daily,09 TO 09 UTC,,,,rain
+817,monthly,,,,,rain|gdf|rd|wd
+818,daily,09 TO 09 UTC,,,,rain
+818,monthly,,,,,rain|gdf|rd|wd
+819,daily,09 TO 09 UTC,,,,rain
+819,monthly,,,,,rain|gdf|rd|wd
+820,daily,09 TO 09 UTC,,,,rain
+820,monthly,,,,,rain|gdf|rd|wd
+821,daily,09 TO 09 UTC,,,,rain
+821,monthly,,,,,rain|gdf|rd|wd
+822,daily,09 TO 09 UTC,,,,rain
+822,monthly,,,,,rain|gdf|rd|wd
+823,daily,09 TO 09 UTC,,,,rain
+823,monthly,,,,,rain|gdf|rd|wd
+824,daily,09 TO 09 UTC,,,,rain
+824,monthly,,,,,rain|gdf|rd|wd
+825,daily,09 TO 09 UTC,,,,rain
+825,monthly,,,,,rain|gdf|rd|wd
+826,daily,09 TO 09 UTC,,,,rain
+826,monthly,,,,,rain|gdf|rd|wd
+827,daily,09 TO 09 UTC,,,,rain
+827,monthly,,,,,rain|gdf|rd|wd
+828,daily,09 TO 09 UTC,,,,rain
+828,monthly,,,,,rain|gdf|rd|wd
+829,daily,09 TO 09 UTC,,,,rain
+829,monthly,,,,,rain|gdf|rd|wd
+830,daily,09 TO 09 UTC,,,,rain
+830,monthly,,,,,rain|gdf|rd|wd
+831,daily,09 TO 09 UTC,,,,rain
+831,monthly,,,,,rain|gdf|rd|wd
+832,daily,09 TO 09 UTC,,,,rain
+832,monthly,,,,,rain|gdf|rd|wd
+833,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+833,monthly,,,,,rain|gdf|rd|wd
+834,daily,09 TO 09 UTC,,,,rain
+834,monthly,,,,,rain|gdf|rd|wd
+835,daily,09 TO 09 UTC,,,,rain
+835,monthly,,,,,rain|gdf|rd|wd
+836,daily,09 TO 09 UTC,,,,rain
+836,monthly,,,,,rain|gdf|rd|wd
+837,daily,09 TO 09 UTC,,,,rain
+837,monthly,,,,,rain|gdf|rd|wd
+838,daily,09 TO 09 UTC,,,,rain
+838,monthly,,,,,rain|gdf|rd|wd
+839,daily,09 TO 09 UTC,,,,rain
+839,monthly,,,,,rain|gdf|rd|wd
+840,daily,09 TO 09 UTC,,,,rain
+840,monthly,,,,,rain|gdf|rd|wd
+841,daily,09 TO 09 UTC,,,,rain
+841,monthly,,,,,rain|gdf|rd|wd
+842,daily,09 TO 09 UTC,,,,rain
+842,monthly,,,,,rain|gdf|rd|wd
+843,daily,09 TO 09 UTC,,,,rain
+843,monthly,,,,,rain|gdf|rd|wd
+844,daily,09 TO 09 UTC,,,,rain
+844,monthly,,,,,rain|gdf|rd|wd
+875,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+875,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+875,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+875,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+875,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+885,daily,09 TO 09 UTC,,,,rain
+901,daily,09 TO 09 UTC,,,,rain
+901,monthly,,,,,rain|gdf|rd|wd
+902,daily,09 TO 09 UTC,,,,rain
+902,monthly,,,,,rain|gdf|rd|wd
+903,daily,09 TO 09 UTC,,,,rain
+903,monthly,,,,,rain|gdf|rd|wd
+904,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+904,monthly,,,,,rain|gdf|rd|wd
+905,daily,09 TO 09 UTC,,,,rain
+905,monthly,,,,,rain|gdf|rd|wd
+906,daily,09 TO 09 UTC,,,,rain
+906,monthly,,,,,rain|gdf|rd|wd
+907,daily,09 TO 09 UTC,,,,rain
+907,monthly,,,,,rain|gdf|rd|wd
+908,daily,09 TO 09 UTC,,,,rain
+908,monthly,,,,,rain|gdf|rd|wd
+909,monthly,,,,,rain|gdf|rd|wd
+910,daily,09 TO 09 UTC,,,,rain
+910,monthly,,,,,rain|gdf|rd|wd
+911,daily,09 TO 09 UTC,,,,rain
+911,monthly,,,,,rain|gdf|rd|wd
+912,daily,09 TO 09 UTC,,,,rain
+912,monthly,,,,,rain|gdf|rd|wd
+913,daily,09 TO 09 UTC,,,,rain
+913,monthly,,,,,rain|gdf|rd|wd
+914,daily,09 TO 09 UTC,,,,rain
+914,monthly,,,,,rain|gdf|rd|wd
+915,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+915,monthly,,,,,rain|gdf|rd|wd
+916,daily,09 TO 09 UTC,,,,rain
+916,monthly,,,,,rain|gdf|rd|wd
+917,daily,09 TO 09 UTC,,,,rain
+917,monthly,,,,,rain|gdf|rd|wd
+918,daily,09 TO 09 UTC,,,,rain
+918,monthly,,,,,rain|gdf|rd|wd
+919,daily,09 TO 09 UTC,,,,rain
+919,monthly,,,,,rain|gdf|rd|wd
+920,daily,09 TO 09 UTC,,,,rain
+920,monthly,,,,,rain|gdf|rd|wd
+921,daily,09 TO 09 UTC,,,,rain
+921,monthly,,,,,rain|gdf|rd|wd
+922,daily,09 TO 09 UTC,,,,rain
+922,monthly,,,,,rain|gdf|rd|wd
+924,daily,09 TO 09 UTC,,,,rain
+924,monthly,,,,,rain|gdf|rd|wd
+925,daily,09 TO 09 UTC,,,,rain
+925,monthly,,,,,rain|gdf|rd|wd
+926,daily,09 TO 09 UTC,,,,rain
+926,monthly,,,,,rain|gdf|rd|wd
+927,daily,09 TO 09 UTC,,,,rain
+927,monthly,,,,,rain|gdf|rd|wd
+928,daily,09 TO 09 UTC,,,,rain
+928,monthly,,,,,rain|gdf|rd|wd
+929,daily,09 TO 09 UTC,,,,rain
+929,monthly,,,,,rain|gdf|rd|wd
+930,daily,09 TO 09 UTC,,,,rain
+930,monthly,,,,,rain|gdf|rd|wd
+931,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+931,monthly,,,,,rain|gdf|rd|wd
+932,daily,09 TO 09 UTC,,,,rain
+932,monthly,,,,,rain|gdf|rd|wd
+933,daily,09 TO 09 UTC,,,,rain
+933,monthly,,,,,rain|gdf|rd|wd
+934,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+934,monthly,,,,,rain|gdf|rd|wd
+935,daily,09 TO 09 UTC,,,,rain
+935,monthly,,,,,rain|gdf|rd|wd
+936,daily,09 TO 09 UTC,,,,rain
+936,monthly,,,,,rain|gdf|rd|wd
+937,daily,09 TO 09 UTC,,,,rain
+937,monthly,,,,,rain|gdf|rd|wd
+938,daily,09 TO 09 UTC,,,,rain
+938,monthly,,,,,rain|gdf|rd|wd
+940,daily,09 TO 09 UTC,,,,rain
+940,monthly,,,,,rain|gdf|rd|wd
+941,daily,09 TO 09 UTC,,,,rain
+941,monthly,,,,,rain|gdf|rd|wd
+942,daily,09 TO 09 UTC,,,,rain
+942,monthly,,,,,rain|gdf|rd|wd
+943,daily,09 TO 09 UTC,,,,rain
+943,monthly,,,,,rain|gdf|rd|wd
+944,daily,09 TO 09 UTC,,,,rain
+944,monthly,,,,,rain|gdf|rd|wd
+1001,daily,09 TO 09 UTC,,,,rain
+1001,monthly,,,,,rain|gdf|rd|wd
+1002,daily,09 TO 09 UTC,,,,rain
+1002,monthly,,,,,rain|gdf|rd|wd
+1003,daily,09 TO 09 UTC,,,,rain
+1003,monthly,,,,,rain|gdf|rd|wd
+1005,daily,09 TO 09 UTC,,,,rain
+1005,monthly,,,,,rain|gdf|rd|wd
+1006,daily,09 TO 09 UTC,,,,rain
+1006,monthly,,,,,rain|gdf|rd|wd
+1007,daily,09 TO 09 UTC,,,,rain
+1007,monthly,,,,,rain|gdf|rd|wd
+1008,daily,09 TO 09 UTC,,,,rain
+1008,monthly,,,,,rain|gdf|rd|wd
+1009,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1009,monthly,,,,,rain|gdf|rd|wd
+1010,daily,09 TO 09 UTC,,,,rain
+1010,monthly,,,,,rain|gdf|rd|wd
+1011,daily,09 TO 09 UTC,,,,rain
+1011,monthly,,,,,rain|gdf|rd|wd
+1012,daily,09 TO 09 UTC,,,,rain
+1012,monthly,,,,,rain|gdf|rd|wd
+1013,daily,09 TO 09 UTC,,,,rain
+1013,monthly,,,,,rain|gdf|rd|wd
+1014,daily,09 TO 09 UTC,,,,rain
+1014,monthly,,,,,rain|gdf|rd|wd
+1015,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1015,monthly,,,,,rain|gdf|rd|wd
+1016,daily,09 TO 09 UTC,,,,rain
+1016,monthly,,,,,rain|gdf|rd|wd
+1017,daily,09 TO 09 UTC,,,,rain
+1017,monthly,,,,,rain|gdf|rd|wd
+1018,daily,09 TO 09 UTC,,,,rain
+1018,monthly,,,,,rain|gdf|rd|wd
+1020,daily,09 TO 09 UTC,,,,rain
+1020,monthly,,,,,rain|gdf|rd|wd
+1021,daily,09 TO 09 UTC,,,,rain
+1021,monthly,,,,,rain|gdf|rd|wd
+1022,monthly,,,,,rain|gdf|rd|wd
+1023,daily,09 TO 09 UTC,,,,rain
+1023,monthly,,,,,rain|gdf|rd|wd
+1024,daily,09 TO 09 UTC,,,,rain
+1024,monthly,,,,,rain|gdf|rd|wd
+1025,daily,09 TO 09 UTC,,,,rain
+1025,monthly,,,,,rain|gdf|rd|wd
+1026,daily,09 TO 09 UTC,,,,rain
+1026,monthly,,,,,rain|gdf|rd|wd
+1027,daily,09 TO 09 UTC,,,,rain
+1027,monthly,,,,,rain|gdf|rd|wd
+1028,daily,09 TO 09 UTC,,,,rain
+1028,monthly,,,,,rain|gdf|rd|wd
+1029,daily,09 TO 09 UTC,,,,rain
+1029,monthly,,,,,rain|gdf|rd|wd
+1030,daily,09 TO 09 UTC,,,,rain
+1030,monthly,,,,,rain|gdf|rd|wd
+1031,daily,09 TO 09 UTC,,,,rain
+1031,monthly,,,,,rain|gdf|rd|wd
+1032,daily,09 TO 09 UTC,,,,rain
+1032,monthly,,,,,rain|gdf|rd|wd
+1033,daily,09 TO 09 UTC,,,,rain
+1033,monthly,,,,,rain|gdf|rd|wd
+1035,daily,09 TO 09 UTC,,,,rain
+1035,monthly,,,,,rain|gdf|rd|wd
+1036,daily,09 TO 09 UTC,,,,rain
+1036,monthly,,,,,rain|gdf|rd|wd
+1037,daily,09 TO 09 UTC,,,,rain
+1037,monthly,,,,,rain|gdf|rd|wd
+1038,daily,09 TO 09 UTC,,,,rain
+1038,monthly,,,,,rain|gdf|rd|wd
+1040,daily,09 TO 09 UTC,,,,rain
+1040,monthly,,,,,rain|gdf|rd|wd
+1041,daily,09 TO 09 UTC,,,,rain
+1041,monthly,,,,,rain|gdf|rd|wd
+1042,daily,09 TO 09 UTC,,,,rain
+1042,monthly,,,,,rain|gdf|rd|wd
+1043,daily,09 TO 09 UTC,,,,rain
+1043,monthly,,,,,rain|gdf|rd|wd
+1044,daily,09 TO 09 UTC,,,,rain
+1044,monthly,,,,,rain|gdf|rd|wd
+1075,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+1075,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+1075,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+1075,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+1075,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+1085,daily,09 TO 09 UTC,,,,rain
+1101,daily,09 TO 09 UTC,,,,rain
+1101,monthly,,,,,rain|gdf|rd|wd
+1102,daily,09 TO 09 UTC,,,,rain
+1102,monthly,,,,,rain|gdf|rd|wd
+1103,daily,09 TO 09 UTC,,,,rain
+1103,monthly,,,,,rain|gdf|rd|wd
+1104,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1104,monthly,,,,,rain|gdf|rd|wd
+1105,daily,09 TO 09 UTC,,,,rain
+1105,monthly,,,,,rain|gdf|rd|wd
+1106,daily,09 TO 09 UTC,,,,rain
+1106,monthly,,,,,rain|gdf|rd|wd
+1107,daily,09 TO 09 UTC,,,,rain
+1107,monthly,,,,,rain|gdf|rd|wd
+1108,daily,09 TO 09 UTC,,,,rain
+1109,daily,09 TO 09 UTC,,,,rain
+1109,monthly,,,,,rain|gdf|rd|wd
+1110,daily,09 TO 09 UTC,,,,rain
+1110,monthly,,,,,rain|gdf|rd|wd
+1111,monthly,,,,,rain|gdf|rd|wd
+1112,daily,09 TO 09 UTC,,,,rain
+1112,monthly,,,,,rain|gdf|rd|wd
+1113,daily,09 TO 09 UTC,,,,rain
+1113,monthly,,,,,rain|gdf|rd|wd
+1114,daily,09 TO 09 UTC,,,,rain
+1114,monthly,,,,,rain|gdf|rd|wd
+1115,daily,09 TO 09 UTC,,,,rain
+1115,monthly,,,,,rain|gdf|rd|wd
+1116,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1116,monthly,,,,,rain|gdf|rd|wd
+1117,daily,09 TO 09 UTC,,,,rain
+1117,monthly,,,,,rain|gdf|rd|wd
+1118,daily,09 TO 09 UTC,,,,rain
+1118,monthly,,,,,rain|gdf|rd|wd
+1120,daily,09 TO 09 UTC,,,,rain
+1120,monthly,,,,,rain|gdf|rd|wd
+1121,daily,09 TO 09 UTC,,,,rain
+1121,monthly,,,,,rain|gdf|rd|wd
+1122,daily,09 TO 09 UTC,,,,rain
+1122,monthly,,,,,rain|gdf|rd|wd
+1123,daily,09 TO 09 UTC,,,,rain
+1123,monthly,,,,,rain|gdf|rd|wd
+1124,daily,09 TO 09 UTC,,,,rain
+1124,monthly,,,,,rain|gdf|rd|wd
+1125,daily,09 TO 09 UTC,,,,rain
+1125,monthly,,,,,rain|gdf|rd|wd
+1126,daily,09 TO 09 UTC,,,,rain
+1126,monthly,,,,,rain|gdf|rd|wd
+1127,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1127,monthly,,,,,rain|gdf|rd|wd
+1128,daily,09 TO 09 UTC,,,,rain
+1128,monthly,,,,,rain|gdf|rd|wd
+1129,daily,09 TO 09 UTC,,,,rain
+1129,monthly,,,,,rain|gdf|rd|wd
+1130,daily,09 TO 09 UTC,,,,rain
+1130,monthly,,,,,rain|gdf|rd|wd
+1131,daily,09 TO 09 UTC,,,,rain
+1131,monthly,,,,,rain|gdf|rd|wd
+1132,daily,09 TO 09 UTC,,,,rain
+1132,monthly,,,,,rain|gdf|rd|wd
+1133,daily,09 TO 09 UTC,,,,rain
+1133,monthly,,,,,rain|gdf|rd|wd
+1134,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1134,monthly,,,,,rain|gdf|rd|wd
+1135,daily,09 TO 09 UTC,,,,rain
+1135,monthly,,,,,rain|gdf|rd|wd
+1136,daily,09 TO 09 UTC,,,,rain
+1136,monthly,,,,,rain|gdf|rd|wd
+1137,daily,09 TO 09 UTC,,,,rain
+1137,monthly,,,,,rain|gdf|rd|wd
+1138,daily,09 TO 09 UTC,,,,rain
+1138,monthly,,,,,rain|gdf|rd|wd
+1140,daily,09 TO 09 UTC,,,,rain
+1140,monthly,,,,,rain|gdf|rd|wd
+1141,daily,09 TO 09 UTC,,,,rain
+1141,monthly,,,,,rain|gdf|rd|wd
+1142,daily,09 TO 09 UTC,,,,rain
+1142,monthly,,,,,rain|gdf|rd|wd
+1143,daily,09 TO 09 UTC,,,,rain
+1143,monthly,,,,,rain|gdf|rd|wd
+1144,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1144,monthly,,,,,rain|gdf|rd|wd
+1175,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+1175,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+1175,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+1175,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+1175,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+1185,daily,09 TO 09 UTC,,,,rain
+1201,daily,09 TO 09 UTC,,,,rain
+1201,monthly,,,,,rain|gdf|rd|wd
+1202,daily,09 TO 09 UTC,,,,rain
+1202,monthly,,,,,rain|gdf|rd|wd
+1203,daily,09 TO 09 UTC,,,,rain
+1203,monthly,,,,,rain|gdf|rd|wd
+1204,daily,09 TO 09 UTC,,,,rain
+1204,monthly,,,,,rain|gdf|rd|wd
+1205,daily,09 TO 09 UTC,,,,rain
+1205,monthly,,,,,rain|gdf|rd|wd
+1206,daily,09 TO 09 UTC,,,,rain
+1206,monthly,,,,,rain|gdf|rd|wd
+1207,daily,09 TO 09 UTC,,,,rain
+1207,monthly,,,,,rain|gdf|rd|wd
+1208,daily,09 TO 09 UTC,,,,rain
+1208,monthly,,,,,rain|gdf|rd|wd
+1209,daily,09 TO 09 UTC,,,,rain
+1210,daily,09 TO 09 UTC,,,,rain
+1210,monthly,,,,,rain|gdf|rd|wd
+1211,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1211,monthly,,,,,rain|gdf|rd|wd
+1212,daily,09 TO 09 UTC,,,,rain
+1212,monthly,,,,,rain|gdf|rd|wd
+1213,daily,09 TO 09 UTC,,,,rain
+1213,monthly,,,,,rain|gdf|rd|wd
+1214,daily,09 TO 09 UTC,,,,rain
+1214,monthly,,,,,rain|gdf|rd|wd
+1215,daily,09 TO 09 UTC,,,,rain
+1215,monthly,,,,,rain|gdf|rd|wd
+1216,daily,09 TO 09 UTC,,,,rain
+1216,monthly,,,,,rain|gdf|rd|wd
+1217,daily,09 TO 09 UTC,,,,rain
+1217,monthly,,,,,rain|gdf|rd|wd
+1218,daily,09 TO 09 UTC,,,,rain
+1218,monthly,,,,,rain|gdf|rd|wd
+1219,daily,09 TO 09 UTC,,,,rain
+1219,monthly,,,,,rain|gdf|rd|wd
+1220,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1220,monthly,,,,,rain|gdf|rd|wd
+1221,daily,09 TO 09 UTC,,,,rain
+1221,monthly,,,,,rain|gdf|rd|wd
+1222,daily,09 TO 09 UTC,,,,rain
+1222,monthly,,,,,rain|gdf|rd|wd
+1223,daily,09 TO 09 UTC,,,,rain
+1223,monthly,,,,,rain|gdf|rd|wd
+1224,daily,09 TO 09 UTC,,,,rain
+1224,monthly,,,,,rain|gdf|rd|wd
+1225,daily,09 TO 09 UTC,,,,rain
+1225,monthly,,,,,rain|gdf|rd|wd
+1226,daily,09 TO 09 UTC,,,,rain
+1226,monthly,,,,,rain|gdf|rd|wd
+1227,daily,09 TO 09 UTC,,,,rain
+1227,monthly,,,,,rain|gdf|rd|wd
+1228,daily,09 TO 09 UTC,,,,rain
+1228,monthly,,,,,rain|gdf|rd|wd
+1229,daily,09 TO 09 UTC,,,,rain
+1229,monthly,,,,,rain|gdf|rd|wd
+1230,daily,09 TO 09 UTC,,,,rain
+1230,monthly,,,,,rain|gdf|rd|wd
+1231,daily,09 TO 09 UTC,,,,rain
+1231,monthly,,,,,rain|gdf|rd|wd
+1232,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1232,monthly,,,,,rain|gdf|rd|wd
+1233,daily,09 TO 09 UTC,,,,rain
+1233,monthly,,,,,rain|gdf|rd|wd
+1234,daily,09 TO 09 UTC,,,,rain
+1234,monthly,,,,,rain|gdf|rd|wd
+1235,daily,09 TO 09 UTC,,,,rain
+1235,monthly,,,,,rain|gdf|rd|wd
+1236,daily,09 TO 09 UTC,,,,rain
+1236,monthly,,,,,rain|gdf|rd|wd
+1237,daily,09 TO 09 UTC,,,,rain
+1237,monthly,,,,,rain|gdf|rd|wd
+1238,daily,09 TO 09 UTC,,,,rain
+1238,monthly,,,,,rain|gdf|rd|wd
+1240,daily,09 TO 09 UTC,,,,rain
+1240,monthly,,,,,rain|gdf|rd|wd
+1241,daily,09 TO 09 UTC,,,,rain
+1241,monthly,,,,,rain|gdf|rd|wd
+1242,daily,09 TO 09 UTC,,,,rain
+1243,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1243,monthly,,,,,rain|gdf|rd|wd
+1244,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1244,monthly,,,,,rain|gdf|rd|wd
+1275,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+1275,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+1275,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl
+1275,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|soil
+1275,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+1285,daily,09 TO 09 UTC,,,,rain
+1301,daily,09 TO 09 UTC,,,,rain
+1301,monthly,,,,,rain|gdf|rd|wd
+1302,daily,09 TO 09 UTC,,,,rain
+1302,monthly,,,,,rain|gdf|rd|wd
+1303,daily,09 TO 09 UTC,,,,rain
+1303,monthly,,,,,rain|gdf|rd|wd
+1304,daily,09 TO 09 UTC,,,,rain
+1304,monthly,,,,,rain|gdf|rd|wd
+1305,daily,09 TO 09 UTC,,,,rain
+1305,monthly,,,,,rain|gdf|rd|wd
+1306,daily,09 TO 09 UTC,,,,rain
+1306,monthly,,,,,rain|gdf|rd|wd
+1307,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1307,monthly,,,,,rain|gdf|rd|wd
+1308,daily,09 TO 09 UTC,,,,rain
+1308,monthly,,,,,rain|gdf|rd|wd
+1309,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1309,monthly,,,,,rain|gdf|rd|wd
+1310,daily,09 TO 09 UTC,,,,rain
+1310,monthly,,,,,rain|gdf|rd|wd
+1311,daily,09 TO 09 UTC,,,,rain
+1311,monthly,,,,,rain|gdf|rd|wd
+1312,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1312,monthly,,,,,rain|gdf|rd|wd
+1313,daily,09 TO 09 UTC,,,,rain
+1313,monthly,,,,,rain|gdf|rd|wd
+1314,daily,09 TO 09 UTC,,,,rain
+1314,monthly,,,,,rain|gdf|rd|wd
+1315,daily,09 TO 09 UTC,,,,rain
+1315,monthly,,,,,rain|gdf|rd|wd
+1316,daily,09 TO 09 UTC,,,,rain
+1316,monthly,,,,,rain|gdf|rd|wd
+1317,daily,09 TO 09 UTC,,,,rain
+1317,monthly,,,,,rain|gdf|rd|wd
+1318,daily,09 TO 09 UTC,,,,rain
+1318,monthly,,,,,rain|gdf|rd|wd
+1319,daily,09 TO 09 UTC,,,,rain
+1319,monthly,,,,,rain|gdf|rd|wd
+1320,daily,09 TO 09 UTC,,,,rain
+1320,monthly,,,,,rain|gdf|rd|wd
+1321,daily,09 TO 09 UTC,,,,rain
+1321,monthly,,,,,rain|gdf|rd|wd
+1322,daily,09 TO 09 UTC,,,,rain
+1322,monthly,,,,,rain|gdf|rd|wd
+1323,daily,09 TO 09 UTC,,,,rain
+1323,monthly,,,,,rain|gdf|rd|wd
+1324,daily,09 TO 09 UTC,,,,rain
+1324,monthly,,,,,rain|gdf|rd|wd
+1325,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1325,monthly,,,,,rain|gdf|rd|wd
+1326,daily,09 TO 09 UTC,,,,rain
+1326,monthly,,,,,rain|gdf|rd|wd
+1327,daily,09 TO 09 UTC,,,,rain
+1327,monthly,,,,,rain|gdf|rd|wd
+1328,daily,09 TO 09 UTC,,,,rain
+1328,monthly,,,,,rain|gdf|rd|wd
+1329,daily,09 TO 09 UTC,,,,rain
+1329,monthly,,,,,rain|gdf|rd|wd
+1330,daily,09 TO 09 UTC,,,,rain
+1330,monthly,,,,,rain|gdf|rd|wd
+1331,daily,09 TO 09 UTC,,,,rain
+1331,monthly,,,,,rain|gdf|rd|wd
+1332,daily,09 TO 09 UTC,,,,rain
+1332,monthly,,,,,rain|gdf|rd|wd
+1333,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1333,monthly,,,,,rain|gdf|rd|wd
+1334,daily,09 TO 09 UTC,,,,rain
+1334,monthly,,,,,rain|gdf|rd|wd
+1335,daily,09 TO 09 UTC,,,,rain
+1335,monthly,,,,,rain|gdf|rd|wd
+1336,daily,09 TO 09 UTC,,,,rain
+1336,monthly,,,,,rain|gdf|rd|wd
+1337,daily,09 TO 09 UTC,,,,rain
+1337,monthly,,,,,rain|gdf|rd|wd
+1338,daily,09 TO 09 UTC,,,,rain
+1338,monthly,,,,,rain|gdf|rd|wd
+1340,daily,09 TO 09 UTC,,,,rain
+1340,monthly,,,,,rain|gdf|rd|wd
+1341,daily,09 TO 09 UTC,,,,rain
+1341,monthly,,,,,rain|gdf|rd|wd
+1342,daily,09 TO 09 UTC,,,,rain
+1342,monthly,,,,,rain|gdf|rd|wd
+1343,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1343,monthly,,,,,rain|gdf|rd|wd
+1344,daily,09 TO 09 UTC,,,,rain
+1344,monthly,,,,,rain|gdf|rd|wd
+1375,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+1375,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+1375,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+1375,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+1375,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+1385,daily,09 TO 09 UTC,,,,rain
+1401,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1401,monthly,,,,,rain|gdf|rd|wd
+1402,daily,09 TO 09 UTC,,,,rain
+1402,monthly,,,,,rain|gdf|rd|wd
+1403,daily,09 TO 09 UTC,,,,rain
+1403,monthly,,,,,rain|gdf|rd|wd
+1404,daily,09 TO 09 UTC,,,,rain
+1404,monthly,,,,,rain|gdf|rd|wd
+1405,daily,09 TO 09 UTC,,,,rain
+1405,monthly,,,,,rain|gdf|rd|wd
+1406,daily,09 TO 09 UTC,,,,rain
+1406,monthly,,,,,rain|gdf|rd|wd
+1407,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1407,monthly,,,,,rain|gdf|rd|wd
+1409,daily,09 TO 09 UTC,,,,rain
+1409,monthly,,,,,rain|gdf|rd|wd
+1410,daily,09 TO 09 UTC,,,,rain
+1410,monthly,,,,,rain|gdf|rd|wd
+1411,daily,09 TO 09 UTC,,,,rain
+1411,monthly,,,,,rain|gdf|rd|wd
+1412,monthly,,,,,rain|gdf|rd|wd
+1413,daily,09 TO 09 UTC,,,,rain
+1413,monthly,,,,,rain|gdf|rd|wd
+1414,daily,09 TO 09 UTC,,,,rain
+1414,monthly,,,,,rain|gdf|rd|wd
+1415,daily,09 TO 09 UTC,,,,rain
+1415,monthly,,,,,rain|gdf|rd|wd
+1416,daily,09 TO 09 UTC,,,,rain
+1416,monthly,,,,,rain|gdf|rd|wd
+1417,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1417,monthly,,,,,rain|gdf|rd|wd
+1418,daily,09 TO 09 UTC,,,,rain
+1418,monthly,,,,,rain|gdf|rd|wd
+1419,daily,09 TO 09 UTC,,,,rain
+1419,monthly,,,,,rain|gdf|rd|wd
+1420,daily,09 TO 09 UTC,,,,rain
+1420,monthly,,,,,rain|gdf|rd|wd
+1421,daily,09 TO 09 UTC,,,,rain
+1421,monthly,,,,,rain|gdf|rd|wd
+1422,daily,09 TO 09 UTC,,,,rain
+1422,monthly,,,,,rain|gdf|rd|wd
+1423,daily,09 TO 09 UTC,,,,rain
+1423,monthly,,,,,rain|gdf|rd|wd
+1424,daily,09 TO 09 UTC,,,,rain
+1424,monthly,,,,,rain|gdf|rd|wd
+1425,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1426,daily,09 TO 09 UTC,,,,rain
+1426,monthly,,,,,rain|gdf|rd|wd
+1427,daily,09 TO 09 UTC,,,,rain
+1427,monthly,,,,,rain|gdf|rd|wd
+1428,daily,09 TO 09 UTC,,,,rain
+1428,monthly,,,,,rain|gdf|rd|wd
+1429,daily,09 TO 09 UTC,,,,rain
+1429,monthly,,,,,rain|gdf|rd|wd
+1430,daily,09 TO 09 UTC,,,,rain
+1430,monthly,,,,,rain|gdf|rd|wd
+1431,daily,09 TO 09 UTC,,,,rain
+1431,monthly,,,,,rain|gdf|rd|wd
+1432,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1432,monthly,,,,,rain|gdf|rd|wd
+1433,daily,09 TO 09 UTC,,,,rain
+1433,monthly,,,,,rain|gdf|rd|wd
+1434,daily,09 TO 09 UTC,,,,rain
+1434,monthly,,,,,rain|gdf|rd|wd
+1435,daily,09 TO 09 UTC,,,,rain
+1435,monthly,,,,,rain|gdf|rd|wd
+1436,daily,09 TO 09 UTC,,,,rain
+1436,monthly,,,,,rain|gdf|rd|wd
+1437,daily,09 TO 09 UTC,,,,rain
+1437,monthly,,,,,rain|gdf|rd|wd
+1438,daily,09 TO 09 UTC,,,,rain
+1438,monthly,,,,,rain|gdf|rd|wd
+1440,daily,09 TO 09 UTC,,,,rain
+1440,monthly,,,,,rain|gdf|rd|wd
+1441,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1441,monthly,,,,,rain|gdf|rd|wd
+1442,daily,09 TO 09 UTC,,,,rain
+1442,monthly,,,,,rain|gdf|rd|wd
+1443,daily,09 TO 09 UTC,,,,rain
+1443,monthly,,,,,rain|gdf|rd|wd
+1444,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1444,monthly,,,,,rain|gdf|rd|wd
+1475,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+1475,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+1475,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+1475,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+1475,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+1485,daily,09 TO 09 UTC,,,,rain
+1501,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1501,monthly,,,,,rain|gdf|rd|wd
+1502,daily,09 TO 09 UTC,,,,rain
+1502,monthly,,,,,rain|gdf|rd|wd
+1503,daily,09 TO 09 UTC,,,,rain
+1503,monthly,,,,,rain|gdf|rd|wd
+1504,daily,09 TO 09 UTC,,,,rain
+1504,monthly,,,,,rain|gdf|rd|wd
+1505,daily,09 TO 09 UTC,,,,rain
+1505,monthly,,,,,rain|gdf|rd|wd
+1506,daily,09 TO 09 UTC,,,,rain
+1506,monthly,,,,,rain|gdf|rd|wd
+1507,daily,09 TO 09 UTC,,,,rain
+1507,monthly,,,,,rain|gdf|rd|wd
+1509,daily,09 TO 09 UTC,,,,rain
+1509,monthly,,,,,rain|gdf|rd|wd
+1510,daily,09 TO 09 UTC,,,,rain
+1510,monthly,,,,,rain|gdf|rd|wd
+1511,daily,09 TO 09 UTC,,,,rain
+1511,monthly,,,,,rain|gdf|rd|wd
+1512,daily,09 TO 09 UTC,,,,rain
+1512,monthly,,,,,rain|gdf|rd|wd
+1513,daily,09 TO 09 UTC,,,,rain
+1513,monthly,,,,,rain|gdf|rd|wd
+1514,daily,09 TO 09 UTC,,,,rain
+1514,monthly,,,,,rain|gdf|rd|wd
+1515,daily,09 TO 09 UTC,,,,rain
+1515,monthly,,,,,rain|gdf|rd|wd
+1516,daily,09 TO 09 UTC,,,,rain
+1516,monthly,,,,,rain|gdf|rd|wd
+1517,daily,09 TO 09 UTC,,,,rain
+1517,monthly,,,,,rain|gdf|rd|wd
+1518,daily,09 TO 09 UTC,,,,rain
+1518,monthly,,,,,rain|gdf|rd|wd
+1519,daily,09 TO 09 UTC,,,,rain
+1519,monthly,,,,,rain|gdf|rd|wd
+1520,daily,09 TO 09 UTC,,,,rain
+1520,monthly,,,,,rain|gdf|rd|wd
+1521,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1521,monthly,,,,,rain|gdf|rd|wd
+1522,daily,09 TO 09 UTC,,,,rain
+1522,monthly,,,,,rain|gdf|rd|wd
+1523,daily,09 TO 09 UTC,,,,rain
+1523,monthly,,,,,rain|gdf|rd|wd
+1524,daily,09 TO 09 UTC,,,,rain
+1524,monthly,,,,,rain|gdf|rd|wd
+1525,daily,09 TO 09 UTC,,,,rain
+1525,monthly,,,,,rain|gdf|rd|wd
+1526,daily,09 TO 09 UTC,,,,rain
+1526,monthly,,,,,rain|gdf|rd|wd
+1527,daily,09 TO 09 UTC,,,,rain
+1527,monthly,,,,,rain|gdf|rd|wd
+1528,daily,09 TO 09 UTC,,,,rain
+1528,monthly,,,,,rain|gdf|rd|wd
+1529,daily,09 TO 09 UTC,,,,rain
+1529,monthly,,,,,rain|gdf|rd|wd
+1530,daily,09 TO 09 UTC,,,,rain
+1530,monthly,,,,,rain|gdf|rd|wd
+1531,daily,09 TO 09 UTC,,,,rain
+1531,monthly,,,,,rain|gdf|rd|wd
+1532,daily,09 TO 09 UTC,,,,rain
+1532,monthly,,,,,rain|gdf|rd|wd
+1533,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1533,monthly,,,,,rain|gdf|rd|wd
+1534,daily,09 TO 09 UTC,,,,rain
+1534,monthly,,,,,rain|gdf|rd|wd
+1535,daily,09 TO 09 UTC,,,,rain
+1535,monthly,,,,,rain|gdf|rd|wd
+1536,daily,09 TO 09 UTC,,,,rain
+1536,monthly,,,,,rain|gdf|rd|wd
+1537,daily,09 TO 09 UTC,,,,rain
+1537,monthly,,,,,rain|gdf|rd|wd
+1538,daily,09 TO 09 UTC,,,,rain
+1538,monthly,,,,,rain|gdf|rd|wd
+1540,daily,09 TO 09 UTC,,,,rain
+1540,monthly,,,,,rain|gdf|rd|wd
+1541,daily,09 TO 09 UTC,,,,rain
+1541,monthly,,,,,rain|gdf|rd|wd
+1542,daily,09 TO 09 UTC,,,,rain
+1542,monthly,,,,,rain|gdf|rd|wd
+1543,daily,09 TO 09 UTC,,,,rain
+1543,monthly,,,,,rain|gdf|rd|wd
+1544,daily,09 TO 09 UTC,,,,rain
+1544,monthly,,,,,rain|gdf|rd|wd
+1575,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+1575,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+1575,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+1575,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|sun|glorad|soil|pe|evap|smd_wd|smd_md|smd_pd
+1575,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+1585,daily,09 TO 09 UTC,,,,rain
+1601,daily,09 TO 09 UTC,,,,rain
+1601,monthly,,,,,rain|gdf|rd|wd
+1602,daily,09 TO 09 UTC,,,,rain
+1602,monthly,,,,,rain|gdf|rd|wd
+1603,daily,09 TO 09 UTC,,,,rain
+1603,monthly,,,,,rain|gdf|rd|wd
+1604,daily,09 TO 09 UTC,,,,rain
+1604,monthly,,,,,rain|gdf|rd|wd
+1605,daily,09 TO 09 UTC,,,,rain
+1605,monthly,,,,,rain|gdf|rd|wd
+1606,daily,09 TO 09 UTC,,,,rain
+1606,monthly,,,,,rain|gdf|rd|wd
+1607,daily,09 TO 09 UTC,,,,rain
+1607,monthly,,,,,rain|gdf|rd|wd
+1609,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1609,monthly,,,,,rain|gdf|rd|wd
+1610,daily,09 TO 09 UTC,,,,rain
+1610,monthly,,,,,rain|gdf|rd|wd
+1611,daily,09 TO 09 UTC,,,,rain
+1611,monthly,,,,,rain|gdf|rd|wd
+1612,daily,09 TO 09 UTC,,,,rain
+1612,monthly,,,,,rain|gdf|rd|wd
+1613,daily,09 TO 09 UTC,,,,rain
+1613,monthly,,,,,rain|gdf|rd|wd
+1614,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1614,monthly,,,,,rain|gdf|rd|wd
+1615,daily,09 TO 09 UTC,,,,rain
+1615,monthly,,,,,rain|gdf|rd|wd
+1616,daily,09 TO 09 UTC,,,,rain
+1616,monthly,,,,,rain|gdf|rd|wd
+1617,daily,09 TO 09 UTC,,,,rain
+1617,monthly,,,,,rain|gdf|rd|wd
+1618,daily,09 TO 09 UTC,,,,rain
+1618,monthly,,,,,rain|gdf|rd|wd
+1619,daily,09 TO 09 UTC,,,,rain
+1619,monthly,,,,,rain|gdf|rd|wd
+1620,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1620,monthly,,,,,rain|gdf|rd|wd
+1621,daily,09 TO 09 UTC,,,,rain
+1621,monthly,,,,,rain|gdf|rd|wd
+1622,daily,09 TO 09 UTC,,,,rain
+1622,monthly,,,,,rain|gdf|rd|wd
+1623,daily,09 TO 09 UTC,,,,rain
+1623,monthly,,,,,rain|gdf|rd|wd
+1624,daily,09 TO 09 UTC,,,,rain
+1624,monthly,,,,,rain|gdf|rd|wd
+1625,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1625,monthly,,,,,rain|gdf|rd|wd
+1626,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1626,monthly,,,,,rain|gdf|rd|wd
+1627,daily,09 TO 09 UTC,,,,rain
+1627,monthly,,,,,rain|gdf|rd|wd
+1628,daily,09 TO 09 UTC,,,,rain
+1628,monthly,,,,,rain|gdf|rd|wd
+1629,daily,09 TO 09 UTC,,,,rain
+1629,monthly,,,,,rain|gdf|rd|wd
+1630,daily,09 TO 09 UTC,,,,rain
+1630,monthly,,,,,rain|gdf|rd|wd
+1631,daily,09 TO 09 UTC,,,,rain
+1631,monthly,,,,,rain|gdf|rd|wd
+1632,daily,09 TO 09 UTC,,,,rain
+1632,monthly,,,,,rain|gdf|rd|wd
+1633,daily,09 TO 09 UTC,,,,rain
+1633,monthly,,,,,rain|gdf|rd|wd
+1634,daily,09 TO 09 UTC,,,,rain
+1634,monthly,,,,,rain|gdf|rd|wd
+1635,daily,09 TO 09 UTC,,,,rain
+1635,monthly,,,,,rain|gdf|rd|wd
+1636,daily,09 TO 09 UTC,,,,rain
+1636,monthly,,,,,rain|gdf|rd|wd
+1637,daily,09 TO 09 UTC,,,,rain
+1637,monthly,,,,,rain|gdf|rd|wd
+1638,daily,09 TO 09 UTC,,,,rain
+1638,monthly,,,,,rain|gdf|rd|wd
+1640,daily,09 TO 09 UTC,,,,rain
+1640,monthly,,,,,rain|gdf|rd|wd
+1641,daily,09 TO 09 UTC,,,,rain
+1641,monthly,,,,,rain|gdf|rd|wd
+1642,daily,09 TO 09 UTC,,,,rain
+1642,monthly,,,,,rain|gdf|rd|wd
+1644,daily,09 TO 09 UTC,,,,rain
+1644,monthly,,,,,rain|gdf|rd|wd
+1685,daily,09 TO 09 UTC,,,,rain
+1685,monthly,,,,,rain|gdf|rd|wd
+1701,daily,09 TO 09 UTC,,,,rain
+1701,monthly,,,,,rain|gdf|rd|wd
+1702,daily,09 TO 09 UTC,,,,rain
+1702,monthly,,,,,rain|gdf|rd|wd
+1703,daily,09 TO 09 UTC,,,,rain
+1703,monthly,,,,,rain|gdf|rd|wd
+1704,daily,09 TO 09 UTC,,,,rain
+1704,monthly,,,,,rain|gdf|rd|wd
+1705,daily,09 TO 09 UTC,,,,rain
+1705,monthly,,,,,rain|gdf|rd|wd
+1706,daily,09 TO 09 UTC,,,,rain
+1706,monthly,,,,,rain|gdf|rd|wd
+1707,daily,09 TO 09 UTC,,,,rain
+1707,monthly,,,,,rain|gdf|rd|wd
+1709,daily,09 TO 09 UTC,,,,rain
+1709,monthly,,,,,rain|gdf|rd|wd
+1710,daily,09 TO 09 UTC,,,,rain
+1710,monthly,,,,,rain|gdf|rd|wd
+1711,daily,09 TO 09 UTC,,,,rain
+1711,monthly,,,,,rain|gdf|rd|wd
+1712,daily,09 TO 09 UTC,,,,rain
+1712,monthly,,,,,rain|gdf|rd|wd
+1713,daily,09 TO 09 UTC,,,,rain
+1713,monthly,,,,,rain|gdf|rd|wd
+1714,daily,09 TO 09 UTC,,,,rain
+1714,monthly,,,,,rain|gdf|rd|wd
+1715,daily,09 TO 09 UTC,,,,rain
+1715,monthly,,,,,rain|gdf|rd|wd
+1716,daily,09 TO 09 UTC,,,,rain
+1716,monthly,,,,,rain|gdf|rd|wd
+1717,daily,09 TO 09 UTC,,,,rain
+1717,monthly,,,,,rain|gdf|rd|wd
+1718,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1718,monthly,,,,,rain|gdf|rd|wd
+1719,daily,09 TO 09 UTC,,,,rain
+1719,monthly,,,,,rain|gdf|rd|wd
+1720,daily,09 TO 09 UTC,,,,rain
+1720,monthly,,,,,rain|gdf|rd|wd
+1721,daily,09 TO 09 UTC,,,,rain
+1721,monthly,,,,,rain|gdf|rd|wd
+1722,daily,09 TO 09 UTC,,,,rain
+1722,monthly,,,,,rain|gdf|rd|wd
+1723,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1723,monthly,,,,,rain|gdf|rd|wd
+1724,daily,09 TO 09 UTC,,,,rain
+1724,monthly,,,,,rain|gdf|rd|wd
+1725,daily,09 TO 09 UTC,,,,rain
+1725,monthly,,,,,rain|gdf|rd|wd
+1726,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1726,monthly,,,,,rain|gdf|rd|wd
+1727,daily,09 TO 09 UTC,,,,rain
+1727,monthly,,,,,rain|gdf|rd|wd
+1728,daily,09 TO 09 UTC,,,,rain
+1728,monthly,,,,,rain|gdf|rd|wd
+1729,daily,09 TO 09 UTC,,,,rain
+1729,monthly,,,,,rain|gdf|rd|wd
+1730,daily,09 TO 09 UTC,,,,rain
+1730,monthly,,,,,rain|gdf|rd|wd
+1731,daily,09 TO 09 UTC,,,,rain
+1731,monthly,,,,,rain|gdf|rd|wd
+1732,daily,09 TO 09 UTC,,,,rain
+1732,monthly,,,,,rain|gdf|rd|wd
+1733,daily,09 TO 09 UTC,,,,rain
+1733,monthly,,,,,rain|gdf|rd|wd
+1734,daily,09 TO 09 UTC,,,,rain
+1734,monthly,,,,,rain|gdf|rd|wd
+1735,daily,09 TO 09 UTC,,,,rain
+1735,monthly,,,,,rain|gdf|rd|wd
+1736,daily,09 TO 09 UTC,,,,rain
+1736,monthly,,,,,rain|gdf|rd|wd
+1737,daily,09 TO 09 UTC,,,,rain
+1737,monthly,,,,,rain|gdf|rd|wd
+1738,daily,09 TO 09 UTC,,,,rain
+1738,monthly,,,,,rain|gdf|rd|wd
+1740,daily,09 TO 09 UTC,,,,rain
+1740,monthly,,,,,rain|gdf|rd|wd
+1741,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1741,monthly,,,,,rain|gdf|rd|wd
+1742,daily,09 TO 09 UTC,,,,rain
+1742,monthly,,,,,rain|gdf|rd|wd
+1744,daily,09 TO 09 UTC,,,,rain
+1744,monthly,,,,,rain|gdf|rd|wd
+1775,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+1775,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+1775,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+1775,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+1775,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+1785,daily,09 TO 09 UTC,,,,rain
+1801,daily,09 TO 09 UTC,,,,rain
+1801,monthly,,,,,rain|gdf|rd|wd
+1802,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1802,monthly,,,,,rain|gdf|rd|wd
+1803,daily,09 TO 09 UTC,,,,rain
+1803,monthly,,,,,rain|gdf|rd|wd
+1804,daily,09 TO 09 UTC,,,,rain
+1804,monthly,,,,,rain|gdf|rd|wd
+1805,daily,09 TO 09 UTC,,,,rain
+1805,monthly,,,,,rain|gdf|rd|wd
+1806,daily,09 TO 09 UTC,,,,rain
+1806,monthly,,,,,rain|gdf|rd|wd
+1807,daily,09 TO 09 UTC,,,,rain
+1807,monthly,,,,,rain|gdf|rd|wd
+1809,daily,09 TO 09 UTC,,,,rain
+1809,monthly,,,,,rain|gdf|rd|wd
+1810,daily,09 TO 09 UTC,,,,rain
+1810,monthly,,,,,rain|gdf|rd|wd
+1811,daily,09 TO 09 UTC,,,,rain
+1811,monthly,,,,,rain|gdf|rd|wd
+1812,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1812,monthly,,,,,rain|gdf|rd|wd
+1813,daily,09 TO 09 UTC,,,,rain
+1813,monthly,,,,,rain|gdf|rd|wd
+1814,daily,09 TO 09 UTC,,,,rain
+1814,monthly,,,,,rain|gdf|rd|wd
+1815,daily,09 TO 09 UTC,,,,rain
+1815,monthly,,,,,rain|gdf|rd|wd
+1816,daily,09 TO 09 UTC,,,,rain
+1816,monthly,,,,,rain|gdf|rd|wd
+1817,daily,09 TO 09 UTC,,,,rain
+1817,monthly,,,,,rain|gdf|rd|wd
+1818,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1818,monthly,,,,,rain|gdf|rd|wd
+1819,daily,09 TO 09 UTC,,,,rain
+1819,monthly,,,,,rain|gdf|rd|wd
+1820,daily,09 TO 09 UTC,,,,rain
+1820,monthly,,,,,rain|gdf|rd|wd
+1821,daily,09 TO 09 UTC,,,,rain
+1821,monthly,,,,,rain|gdf|rd|wd
+1822,daily,09 TO 09 UTC,,,,rain
+1822,monthly,,,,,rain|gdf|rd|wd
+1823,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1823,monthly,,,,,rain|gdf|rd|wd
+1824,daily,09 TO 09 UTC,,,,rain
+1824,monthly,,,,,rain|gdf|rd|wd
+1825,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1825,monthly,,,,,rain|gdf|rd|wd
+1826,daily,09 TO 09 UTC,,,,rain
+1826,monthly,,,,,rain|gdf|rd|wd
+1827,daily,09 TO 09 UTC,,,,rain
+1827,monthly,,,,,rain|gdf|rd|wd
+1828,daily,09 TO 09 UTC,,,,rain
+1828,monthly,,,,,rain|gdf|rd|wd
+1829,daily,09 TO 09 UTC,,,,rain
+1829,monthly,,,,,rain|gdf|rd|wd
+1830,daily,09 TO 09 UTC,,,,rain
+1830,monthly,,,,,rain|gdf|rd|wd
+1831,daily,09 TO 09 UTC,,,,rain
+1831,monthly,,,,,rain|gdf|rd|wd
+1832,daily,09 TO 09 UTC,,,,rain
+1832,monthly,,,,,rain|gdf|rd|wd
+1833,daily,09 TO 09 UTC,,,,rain
+1834,daily,09 TO 09 UTC,,,,rain
+1834,monthly,,,,,rain|gdf|rd|wd
+1835,daily,09 TO 09 UTC,,,,rain
+1835,monthly,,,,,rain|gdf|rd|wd
+1836,daily,09 TO 09 UTC,,,,rain
+1836,monthly,,,,,rain|gdf|rd|wd
+1837,daily,09 TO 09 UTC,,,,rain
+1837,monthly,,,,,rain|gdf|rd|wd
+1838,daily,09 TO 09 UTC,,,,rain
+1838,monthly,,,,,rain|gdf|rd|wd
+1840,daily,09 TO 09 UTC,,,,rain
+1840,monthly,,,,,rain|gdf|rd|wd
+1841,daily,09 TO 09 UTC,,,,rain
+1841,monthly,,,,,rain|gdf|rd|wd
+1842,daily,09 TO 09 UTC,,,,rain
+1842,monthly,,,,,rain|gdf|rd|wd
+1844,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1844,monthly,,,,,rain|gdf|rd|wd
+1875,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+1875,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+1875,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+1875,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+1875,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+1885,daily,09 TO 09 UTC,,,,rain
+1885,monthly,,,,,rain|gdf|rd|wd
+1901,daily,09 TO 09 UTC,,,,rain
+1901,monthly,,,,,rain|gdf|rd|wd
+1902,daily,09 TO 09 UTC,,,,rain
+1902,monthly,,,,,rain|gdf|rd|wd
+1903,daily,09 TO 09 UTC,,,,rain
+1903,monthly,,,,,rain|gdf|rd|wd
+1904,daily,09 TO 09 UTC,,,,rain
+1904,monthly,,,,,rain|gdf|rd|wd
+1905,daily,09 TO 09 UTC,,,,rain
+1905,monthly,,,,,rain|gdf|rd|wd
+1906,daily,09 TO 09 UTC,,,,rain
+1906,monthly,,,,,rain|gdf|rd|wd
+1907,daily,09 TO 09 UTC,,,,rain
+1907,monthly,,,,,rain|gdf|rd|wd
+1909,daily,09 TO 09 UTC,,,,rain
+1909,monthly,,,,,rain|gdf|rd|wd
+1910,daily,09 TO 09 UTC,,,,rain
+1910,monthly,,,,,rain|gdf|rd|wd
+1911,daily,09 TO 09 UTC,,,,rain
+1911,monthly,,,,,rain|gdf|rd|wd
+1912,daily,09 TO 09 UTC,,,,rain
+1912,monthly,,,,,rain|gdf|rd|wd
+1913,daily,09 TO 09 UTC,,,,rain
+1913,monthly,,,,,rain|gdf|rd|wd
+1914,daily,09 TO 09 UTC,,,,rain
+1914,monthly,,,,,rain|gdf|rd|wd
+1915,daily,09 TO 09 UTC,,,,rain
+1915,monthly,,,,,rain|gdf|rd|wd
+1916,daily,09 TO 09 UTC,,,,rain
+1917,daily,09 TO 09 UTC,,,,rain
+1917,monthly,,,,,rain|gdf|rd|wd
+1918,daily,09 TO 09 UTC,,,,rain
+1918,monthly,,,,,rain|gdf|rd|wd
+1919,daily,09 TO 09 UTC,,,,rain
+1919,monthly,,,,,rain|gdf|rd|wd
+1920,daily,09 TO 09 UTC,,,,rain
+1920,monthly,,,,,rain|gdf|rd|wd
+1921,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1921,monthly,,,,,rain|gdf|rd|wd
+1922,daily,09 TO 09 UTC,,,,rain
+1922,monthly,,,,,rain|gdf|rd|wd
+1923,daily,09 TO 09 UTC,,,,rain
+1924,daily,09 TO 09 UTC,,,,rain
+1924,monthly,,,,,rain|gdf|rd|wd
+1925,daily,09 TO 09 UTC,,,,rain
+1925,monthly,,,,,rain|gdf|rd|wd
+1926,daily,09 TO 09 UTC,,,,rain
+1926,monthly,,,,,rain|gdf|rd|wd
+1927,daily,09 TO 09 UTC,,,,rain
+1927,monthly,,,,,rain|gdf|rd|wd
+1928,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1928,monthly,,,,,rain|gdf|rd|wd
+1929,daily,09 TO 09 UTC,,,,rain
+1929,monthly,,,,,rain|gdf|rd|wd
+1930,daily,09 TO 09 UTC,,,,rain
+1930,monthly,,,,,rain|gdf|rd|wd
+1931,daily,09 TO 09 UTC,,,,rain
+1931,monthly,,,,,rain|gdf|rd|wd
+1932,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+1933,daily,09 TO 09 UTC,,,,rain
+1934,daily,09 TO 09 UTC,,,,rain
+1934,monthly,,,,,rain|gdf|rd|wd
+1935,daily,09 TO 09 UTC,,,,rain
+1935,monthly,,,,,rain|gdf|rd|wd
+1936,daily,09 TO 09 UTC,,,,rain
+1936,monthly,,,,,rain|gdf|rd|wd
+1937,daily,09 TO 09 UTC,,,,rain
+1937,monthly,,,,,rain|gdf|rd|wd
+1938,daily,09 TO 09 UTC,,,,rain
+1938,monthly,,,,,rain|gdf|rd|wd
+1940,daily,09 TO 09 UTC,,,,rain
+1940,monthly,,,,,rain|gdf|rd|wd
+1941,daily,09 TO 09 UTC,,,,rain
+1941,monthly,,,,,rain|gdf|rd|wd
+1942,daily,09 TO 09 UTC,,,,rain
+1942,monthly,,,,,rain|gdf|rd|wd
+1944,daily,09 TO 09 UTC,,,,rain
+1944,monthly,,,,,rain|gdf|rd|wd
+1975,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+1975,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+1975,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+1975,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+1975,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+1985,daily,09 TO 09 UTC,,,,rain
+2001,daily,09 TO 09 UTC,,,,rain
+2001,monthly,,,,,rain|gdf|rd|wd
+2002,daily,09 TO 09 UTC,,,,rain
+2002,monthly,,,,,rain|gdf|rd|wd
+2003,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2003,monthly,,,,,rain|gdf|rd|wd
+2004,daily,09 TO 09 UTC,,,,rain
+2004,monthly,,,,,rain|gdf|rd|wd
+2005,daily,09 TO 09 UTC,,,,rain
+2005,monthly,,,,,rain|gdf|rd|wd
+2006,daily,09 TO 09 UTC,,,,rain
+2006,monthly,,,,,rain|gdf|rd|wd
+2007,daily,09 TO 09 UTC,,,,rain
+2007,monthly,,,,,rain|gdf|rd|wd
+2009,daily,09 TO 09 UTC,,,,rain
+2010,daily,09 TO 09 UTC,,,,rain
+2010,monthly,,,,,rain|gdf|rd|wd
+2011,daily,09 TO 09 UTC,,,,rain
+2011,monthly,,,,,rain|gdf|rd|wd
+2012,daily,09 TO 09 UTC,,,,rain
+2012,monthly,,,,,rain|gdf|rd|wd
+2013,daily,09 TO 09 UTC,,,,rain
+2013,monthly,,,,,rain|gdf|rd|wd
+2014,daily,09 TO 09 UTC,,,,rain
+2014,monthly,,,,,rain|gdf|rd|wd
+2015,daily,09 TO 09 UTC,,,,rain
+2015,monthly,,,,,rain|gdf|rd|wd
+2016,daily,09 TO 09 UTC,,,,rain
+2016,monthly,,,,,rain|gdf|rd|wd
+2017,daily,09 TO 09 UTC,,,,rain
+2017,monthly,,,,,rain|gdf|rd|wd
+2018,daily,09 TO 09 UTC,,,,rain
+2018,monthly,,,,,rain|gdf|rd|wd
+2019,daily,09 TO 09 UTC,,,,rain
+2019,monthly,,,,,rain|gdf|rd|wd
+2020,daily,09 TO 09 UTC,,,,rain
+2020,monthly,,,,,rain|gdf|rd|wd
+2021,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+2021,daily,00 TO 00 UTC,,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+2021,monthly,,,,,rain|gdf|rd|wd
+2022,daily,09 TO 09 UTC,,,,rain
+2022,monthly,,,,,rain|gdf|rd|wd
+2023,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2023,monthly,,,,,rain|gdf|rd|wd
+2024,daily,09 TO 09 UTC,,,,rain
+2024,monthly,,,,,rain|gdf|rd|wd
+2025,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2025,monthly,,,,,rain|gdf|rd|wd
+2026,daily,09 TO 09 UTC,,,,rain
+2026,monthly,,,,,rain|gdf|rd|wd
+2027,daily,09 TO 09 UTC,,,,rain
+2027,monthly,,,,,rain|gdf|rd|wd
+2028,daily,09 TO 09 UTC,,,,rain
+2028,monthly,,,,,rain|gdf|rd|wd
+2029,daily,09 TO 09 UTC,,,,rain
+2029,monthly,,,,,rain|gdf|rd|wd
+2030,daily,09 TO 09 UTC,,,,rain
+2030,monthly,,,,,rain|gdf|rd|wd
+2031,daily,09 TO 09 UTC,,,,rain
+2031,monthly,,,,,rain|gdf|rd|wd
+2033,daily,09 TO 09 UTC,,,,rain
+2034,daily,09 TO 09 UTC,,,,rain
+2034,monthly,,,,,rain|gdf|rd|wd
+2035,daily,09 TO 09 UTC,,,,rain
+2035,monthly,,,,,rain|gdf|rd|wd
+2036,daily,09 TO 09 UTC,,,,rain
+2036,monthly,,,,,rain|gdf|rd|wd
+2037,daily,09 TO 09 UTC,,,,rain
+2037,monthly,,,,,rain|gdf|rd|wd
+2038,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2038,monthly,,,,,rain|gdf|rd|wd
+2040,daily,09 TO 09 UTC,,,,rain
+2040,monthly,,,,,rain|gdf|rd|wd
+2041,daily,09 TO 09 UTC,,,,rain
+2041,monthly,,,,,rain|gdf|rd|wd
+2042,daily,09 TO 09 UTC,,,,rain
+2042,monthly,,,,,rain|gdf|rd|wd
+2075,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+2075,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+2075,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+2075,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+2075,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+2085,daily,09 TO 09 UTC,,,,rain
+2101,daily,09 TO 09 UTC,,,,rain
+2101,monthly,,,,,rain|gdf|rd|wd
+2102,daily,09 TO 09 UTC,,,,rain
+2102,monthly,,,,,rain|gdf|rd|wd
+2103,daily,09 TO 09 UTC,,,,rain
+2104,daily,09 TO 09 UTC,,,,rain
+2104,monthly,,,,,rain|gdf|rd|wd
+2105,daily,09 TO 09 UTC,,,,rain
+2105,monthly,,,,,rain|gdf|rd|wd
+2106,daily,09 TO 09 UTC,,,,rain
+2106,monthly,,,,,rain|gdf|rd|wd
+2107,daily,09 TO 09 UTC,,,,rain
+2107,monthly,,,,,rain|gdf|rd|wd
+2109,daily,09 TO 09 UTC,,,,rain
+2109,monthly,,,,,rain|gdf|rd|wd
+2110,daily,09 TO 09 UTC,,,,rain
+2110,monthly,,,,,rain|gdf|rd|wd
+2111,daily,09 TO 09 UTC,,,,rain
+2111,monthly,,,,,rain|gdf|rd|wd
+2112,daily,09 TO 09 UTC,,,,rain
+2112,monthly,,,,,rain|gdf|rd|wd
+2113,daily,09 TO 09 UTC,,,,rain
+2113,monthly,,,,,rain|gdf|rd|wd
+2114,daily,09 TO 09 UTC,,,,rain
+2114,monthly,,,,,rain|gdf|rd|wd
+2115,daily,09 TO 09 UTC,,,,rain
+2115,monthly,,,,,rain|gdf|rd|wd
+2117,daily,09 TO 09 UTC,,,,rain
+2117,monthly,,,,,rain|gdf|rd|wd
+2118,daily,09 TO 09 UTC,,,,rain
+2118,monthly,,,,,rain|gdf|rd|wd
+2119,daily,09 TO 09 UTC,,,,rain
+2119,monthly,,,,,rain|gdf|rd|wd
+2120,daily,09 TO 09 UTC,,,,rain
+2121,daily,09 TO 09 UTC,,,,rain
+2121,monthly,,,,,rain|gdf|rd|wd
+2122,daily,09 TO 09 UTC,,,,rain
+2122,monthly,,,,,rain|gdf|rd|wd
+2123,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2123,monthly,,,,,rain|gdf|rd|wd
+2124,daily,09 TO 09 UTC,,,,rain
+2124,monthly,,,,,rain|gdf|rd|wd
+2125,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2126,daily,09 TO 09 UTC,,,,rain
+2126,monthly,,,,,rain|gdf|rd|wd
+2127,daily,09 TO 09 UTC,,,,rain
+2127,monthly,,,,,rain|gdf|rd|wd
+2128,daily,09 TO 09 UTC,,,,rain
+2128,monthly,,,,,rain|gdf|rd|wd
+2129,daily,09 TO 09 UTC,,,,rain
+2129,monthly,,,,,rain|gdf|rd|wd
+2130,daily,09 TO 09 UTC,,,,rain
+2130,monthly,,,,,rain|gdf|rd|wd
+2131,daily,09 TO 09 UTC,,,,rain
+2131,monthly,,,,,rain|gdf|rd|wd
+2132,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2134,daily,09 TO 09 UTC,,,,rain
+2134,monthly,,,,,rain|gdf|rd|wd
+2135,daily,09 TO 09 UTC,,,,rain
+2135,monthly,,,,,rain|gdf|rd|wd
+2136,daily,09 TO 09 UTC,,,,rain
+2136,monthly,,,,,rain|gdf|rd|wd
+2137,daily,09 TO 09 UTC,,,,rain
+2137,monthly,,,,,rain|gdf|rd|wd
+2138,daily,09 TO 09 UTC,,,,rain
+2138,monthly,,,,,rain|gdf|rd|wd
+2140,daily,09 TO 09 UTC,,,,rain
+2140,monthly,,,,,rain|gdf|rd|wd
+2141,daily,09 TO 09 UTC,,,,rain
+2141,monthly,,,,,rain|gdf|rd|wd
+2142,daily,09 TO 09 UTC,,,,rain
+2142,monthly,,,,,rain|gdf|rd|wd
+2144,daily,09 TO 09 UTC,,,,rain
+2144,monthly,,,,,rain|gdf|rd|wd
+2175,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+2175,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+2175,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir
+2175,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+2175,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+2185,daily,09 TO 09 UTC,,,,rain
+2201,daily,09 TO 09 UTC,,,,rain
+2201,monthly,,,,,rain|gdf|rd|wd
+2202,daily,09 TO 09 UTC,,,,rain
+2202,monthly,,,,,rain|gdf|rd|wd
+2203,daily,09 TO 09 UTC,,,,rain
+2203,monthly,,,,,rain|gdf|rd|wd
+2204,daily,09 TO 09 UTC,,,,rain
+2204,monthly,,,,,rain|gdf|rd|wd
+2205,daily,09 TO 09 UTC,,,,rain
+2205,monthly,,,,,rain|gdf|rd|wd
+2206,daily,09 TO 09 UTC,,,,rain
+2206,monthly,,,,,rain|gdf|rd|wd
+2207,daily,09 TO 09 UTC,,,,rain
+2207,monthly,,,,,rain|gdf|rd|wd
+2209,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2209,monthly,,,,,rain|gdf|rd|wd
+2210,daily,09 TO 09 UTC,,,,rain
+2210,monthly,,,,,rain|gdf|rd|wd
+2211,daily,09 TO 09 UTC,,,,rain
+2211,monthly,,,,,rain|gdf|rd|wd
+2212,daily,09 TO 09 UTC,,,,rain
+2212,monthly,,,,,rain|gdf|rd|wd
+2213,daily,09 TO 09 UTC,,,,rain
+2213,monthly,,,,,rain|gdf|rd|wd
+2214,daily,09 TO 09 UTC,,,,rain
+2214,monthly,,,,,rain|gdf|rd|wd
+2215,daily,09 TO 09 UTC,,,,rain
+2215,monthly,,,,,rain|gdf|rd|wd
+2217,daily,09 TO 09 UTC,,,,rain
+2217,monthly,,,,,rain|gdf|rd|wd
+2218,daily,09 TO 09 UTC,,,,rain
+2218,monthly,,,,,rain|gdf|rd|wd
+2219,daily,09 TO 09 UTC,,,,rain
+2219,monthly,,,,,rain|gdf|rd|wd
+2220,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2220,monthly,,,,,rain|gdf|rd|wd
+2221,daily,09 TO 09 UTC,,,,rain
+2222,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2222,monthly,,,,,rain|gdf|rd|wd
+2223,daily,09 TO 09 UTC,,,,rain
+2223,monthly,,,,,rain|gdf|rd|wd
+2224,daily,09 TO 09 UTC,,,,rain
+2224,monthly,,,,,rain|gdf|rd|wd
+2225,daily,09 TO 09 UTC,,,,rain
+2225,monthly,,,,,rain|gdf|rd|wd
+2226,daily,09 TO 09 UTC,,,,rain
+2226,monthly,,,,,rain|gdf|rd|wd
+2227,daily,09 TO 09 UTC,,,,rain
+2227,monthly,,,,,rain|gdf|rd|wd
+2228,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2228,monthly,,,,,rain|gdf|rd|wd
+2229,daily,09 TO 09 UTC,,,,rain
+2229,monthly,,,,,rain|gdf|rd|wd
+2230,daily,09 TO 09 UTC,,,,rain
+2230,monthly,,,,,rain|gdf|rd|wd
+2231,daily,09 TO 09 UTC,,,,rain
+2231,monthly,,,,,rain|gdf|rd|wd
+2232,daily,09 TO 09 UTC,,,,rain
+2232,monthly,,,,,rain|gdf|rd|wd
+2234,daily,09 TO 09 UTC,,,,rain
+2234,monthly,,,,,rain|gdf|rd|wd
+2235,daily,09 TO 09 UTC,,,,rain
+2235,monthly,,,,,rain|gdf|rd|wd
+2236,daily,09 TO 09 UTC,,,,rain
+2236,monthly,,,,,rain|gdf|rd|wd
+2237,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2237,monthly,,,,,rain|gdf|rd|wd
+2238,daily,09 TO 09 UTC,,,,rain
+2238,monthly,,,,,rain|gdf|rd|wd
+2240,daily,09 TO 09 UTC,,,,rain
+2240,monthly,,,,,rain|gdf|rd|wd
+2241,daily,09 TO 09 UTC,,,,rain
+2241,monthly,,,,,rain|gdf|rd|wd
+2242,daily,09 TO 09 UTC,,,,rain
+2242,monthly,,,,,rain|gdf|rd|wd
+2244,daily,09 TO 09 UTC,,,,rain
+2275,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+2275,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+2275,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+2275,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|sun|glorad|soil|pe|evap|smd_wd|smd_md|smd_pd
+2275,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+2276,daily,09 TO 09 UTC,,,,rain
+2285,daily,09 TO 09 UTC,,,,rain
+2301,daily,09 TO 09 UTC,,,,rain
+2302,daily,09 TO 09 UTC,,,,rain
+2302,monthly,,,,,rain|gdf|rd|wd
+2304,daily,09 TO 09 UTC,,,,rain
+2304,monthly,,,,,rain|gdf|rd|wd
+2305,daily,09 TO 09 UTC,,,,rain
+2305,monthly,,,,,rain|gdf|rd|wd
+2306,daily,09 TO 09 UTC,,,,rain
+2306,monthly,,,,,rain|gdf|rd|wd
+2307,daily,09 TO 09 UTC,,,,rain
+2307,monthly,,,,,rain|gdf|rd|wd
+2309,daily,09 TO 09 UTC,,,,rain
+2309,monthly,,,,,rain|gdf|rd|wd
+2310,daily,09 TO 09 UTC,,,,rain
+2310,monthly,,,,,rain|gdf|rd|wd
+2311,daily,09 TO 09 UTC,,,,rain
+2311,monthly,,,,,rain|gdf|rd|wd
+2312,daily,09 TO 09 UTC,,,,rain
+2312,monthly,,,,,rain|gdf|rd|wd
+2313,daily,09 TO 09 UTC,,,,rain
+2313,monthly,,,,,rain|gdf|rd|wd
+2314,daily,09 TO 09 UTC,,,,rain
+2314,monthly,,,,,rain|gdf|rd|wd
+2315,daily,09 TO 09 UTC,,,,rain
+2315,monthly,,,,,rain|gdf|rd|wd
+2317,daily,09 TO 09 UTC,,,,rain
+2318,daily,09 TO 09 UTC,,,,rain
+2318,monthly,,,,,rain|gdf|rd|wd
+2319,daily,09 TO 09 UTC,,,,rain
+2319,monthly,,,,,rain|gdf|rd|wd
+2320,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2320,monthly,,,,,rain|gdf|rd|wd
+2321,daily,09 TO 09 UTC,,,,rain
+2321,monthly,,,,,rain|gdf|rd|wd
+2322,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2322,monthly,,,,,rain|gdf|rd|wd
+2323,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2323,monthly,,,,,rain|gdf|rd|wd
+2324,daily,09 TO 09 UTC,,,,rain
+2324,monthly,,,,,rain|gdf|rd|wd
+2325,daily,09 TO 09 UTC,,,,rain
+2325,monthly,,,,,rain|gdf|rd|wd
+2326,daily,09 TO 09 UTC,,,,rain
+2326,monthly,,,,,rain|gdf|rd|wd
+2327,daily,09 TO 09 UTC,,,,rain
+2327,monthly,,,,,rain|gdf|rd|wd
+2328,daily,09 TO 09 UTC,,,,rain
+2328,monthly,,,,,rain|gdf|rd|wd
+2329,daily,09 TO 09 UTC,,,,rain
+2329,monthly,,,,,rain|gdf|rd|wd
+2331,daily,09 TO 09 UTC,,,,rain
+2331,monthly,,,,,rain|gdf|rd|wd
+2332,daily,09 TO 09 UTC,,,,rain
+2332,monthly,,,,,rain|gdf|rd|wd
+2334,daily,09 TO 09 UTC,,,,rain
+2334,monthly,,,,,rain|gdf|rd|wd
+2335,daily,09 TO 09 UTC,,,,rain
+2335,monthly,,,,,rain|gdf|rd|wd
+2336,daily,09 TO 09 UTC,,,,rain
+2336,monthly,,,,,rain|gdf|rd|wd
+2337,daily,09 TO 09 UTC,,,,rain
+2337,monthly,,,,,rain|gdf|rd|wd
+2338,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2338,monthly,,,,,rain|gdf|rd|wd
+2340,daily,09 TO 09 UTC,,,,rain
+2340,monthly,,,,,rain|gdf|rd|wd
+2341,daily,09 TO 09 UTC,,,,rain
+2341,monthly,,,,,rain|gdf|rd|wd
+2342,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2342,monthly,,,,,rain|gdf|rd|wd
+2375,1min,,,,2026-11,speed|dir|maxgust|dirmgust|timemgust|minspeed|speedstdev|drybulb|grasstemp|t5cm|t10cm|t20cm|t30cm|t50cm|t100cm|relhum|cbl|soltot|rain
+2375,10min,,,,2026-11,maxdry|mindry|stdddry|maxgrass|mingrass|stdgrass|maxsoil5|minsoil5|stdsoil5|maxsoil10|minsoil10|stdsoil10|maxsoil20|minsoil20|stdsoil20|maxearth30|minearth30|stdearth30|maxearth50|minearth50|stdearth50|maxearth100|minearth100|stdearth100|maxhum|minhum|stdhum|maxbaro|minbaro|stdbaro
+2375,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+2375,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|sun|glorad|soil|pe|evap|smd_wd|smd_md|smd_pd
+2375,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+2385,daily,09 TO 09 UTC,,,,rain
+2401,daily,09 TO 09 UTC,,,,rain
+2401,monthly,,,,,rain|gdf|rd|wd
+2402,daily,09 TO 09 UTC,,,,rain
+2402,monthly,,,,,rain|gdf|rd|wd
+2404,daily,09 TO 09 UTC,,,,rain
+2404,monthly,,,,,rain|gdf|rd|wd
+2405,daily,09 TO 09 UTC,,,,rain
+2405,monthly,,,,,rain|gdf|rd|wd
+2406,daily,09 TO 09 UTC,,,,rain
+2406,monthly,,,,,rain|gdf|rd|wd
+2410,daily,09 TO 09 UTC,,,,rain
+2410,monthly,,,,,rain|gdf|rd|wd
+2411,daily,09 TO 09 UTC,,,,rain
+2411,monthly,,,,,rain|gdf|rd|wd
+2412,daily,09 TO 09 UTC,,,,rain
+2412,monthly,,,,,rain|gdf|rd|wd
+2413,daily,09 TO 09 UTC,,,,rain
+2413,monthly,,,,,rain|gdf|rd|wd
+2414,daily,09 TO 09 UTC,,,,rain
+2414,monthly,,,,,rain|gdf|rd|wd
+2415,daily,09 TO 09 UTC,,,,rain
+2415,monthly,,,,,rain|gdf|rd|wd
+2418,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2418,monthly,,,,,rain|gdf|rd|wd
+2419,daily,09 TO 09 UTC,,,,rain
+2419,monthly,,,,,rain|gdf|rd|wd
+2420,daily,09 TO 09 UTC,,,,rain
+2420,monthly,,,,,rain|gdf|rd|wd
+2421,daily,09 TO 09 UTC,,,,rain
+2421,monthly,,,,,rain|gdf|rd|wd
+2422,daily,09 TO 09 UTC,,,,rain
+2422,monthly,,,,,rain|gdf|rd|wd
+2423,daily,09 TO 09 UTC,,,,rain
+2423,monthly,,,,,rain|gdf|rd|wd
+2424,daily,09 TO 09 UTC,,,,rain
+2424,monthly,,,,,rain|gdf|rd|wd
+2425,daily,09 TO 09 UTC,,,,rain
+2425,monthly,,,,,rain|gdf|rd|wd
+2426,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2426,monthly,,,,,rain|gdf|rd|wd
+2427,daily,09 TO 09 UTC,,,,rain
+2427,monthly,,,,,rain|gdf|rd|wd
+2428,daily,09 TO 09 UTC,,,,rain
+2428,monthly,,,,,rain|gdf|rd|wd
+2429,daily,09 TO 09 UTC,,,,rain
+2429,monthly,,,,,rain|gdf|rd|wd
+2431,daily,09 TO 09 UTC,,,,rain
+2431,monthly,,,,,rain|gdf|rd|wd
+2432,daily,09 TO 09 UTC,,,,rain
+2432,monthly,,,,,rain|gdf|rd|wd
+2434,daily,09 TO 09 UTC,,,,rain
+2434,monthly,,,,,rain|gdf|rd|wd
+2435,daily,09 TO 09 UTC,,,,rain
+2435,monthly,,,,,rain|gdf|rd|wd
+2436,daily,09 TO 09 UTC,,,,rain
+2436,monthly,,,,,rain|gdf|rd|wd
+2437,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+2437,daily,00 TO 00 UTC,,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+2438,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2438,monthly,,,,,rain|gdf|rd|wd
+2440,daily,09 TO 09 UTC,,,,rain
+2440,monthly,,,,,rain|gdf|rd|wd
+2441,daily,09 TO 09 UTC,,,,rain
+2441,monthly,,,,,rain|gdf|rd|wd
+2485,daily,09 TO 09 UTC,,,,rain
+2485,monthly,,,,,rain|gdf|rd|wd
+2501,daily,09 TO 09 UTC,,,,rain
+2501,monthly,,,,,rain|gdf|rd|wd
+2502,daily,09 TO 09 UTC,,,,rain
+2502,monthly,,,,,rain|gdf|rd|wd
+2504,daily,09 TO 09 UTC,,,,rain
+2504,monthly,,,,,rain|gdf|rd|wd
+2505,daily,09 TO 09 UTC,,,,rain
+2505,monthly,,,,,rain|gdf|rd|wd
+2506,daily,09 TO 09 UTC,,,,rain
+2506,monthly,,,,,rain|gdf|rd|wd
+2510,daily,09 TO 09 UTC,,,,rain
+2510,monthly,,,,,rain|gdf|rd|wd
+2511,daily,09 TO 09 UTC,,,,rain
+2511,monthly,,,,,rain|gdf|rd|wd
+2512,daily,09 TO 09 UTC,,,,rain
+2512,monthly,,,,,rain|gdf|rd|wd
+2513,daily,09 TO 09 UTC,,,,rain
+2513,monthly,,,,,rain|gdf|rd|wd
+2514,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2514,monthly,,,,,rain|gdf|rd|wd
+2515,daily,09 TO 09 UTC,,,,rain
+2515,monthly,,,,,rain|gdf|rd|wd
+2518,daily,09 TO 09 UTC,,,,rain
+2518,monthly,,,,,rain|gdf|rd|wd
+2519,daily,09 TO 09 UTC,,,,rain
+2519,monthly,,,,,rain|gdf|rd|wd
+2520,daily,09 TO 09 UTC,,,,rain
+2520,monthly,,,,,rain|gdf|rd|wd
+2521,daily,09 TO 09 UTC,,,,rain
+2521,monthly,,,,,rain|gdf|rd|wd
+2522,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2522,monthly,,,,,rain|gdf|rd|wd
+2523,daily,09 TO 09 UTC,,,,rain
+2523,monthly,,,,,rain|gdf|rd|wd
+2524,daily,09 TO 09 UTC,,,,rain
+2524,monthly,,,,,rain|gdf|rd|wd
+2526,daily,09 TO 09 UTC,,,,rain
+2526,monthly,,,,,rain|gdf|rd|wd
+2527,daily,09 TO 09 UTC,,,,rain
+2527,monthly,,,,,rain|gdf|rd|wd
+2528,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2528,monthly,,,,,rain|gdf|rd|wd
+2529,daily,09 TO 09 UTC,,,,rain
+2529,monthly,,,,,rain|gdf|rd|wd
+2531,daily,09 TO 09 UTC,,,,rain
+2531,monthly,,,,,rain|gdf|rd|wd
+2532,daily,09 TO 09 UTC,,,,rain
+2532,monthly,,,,,rain|gdf|rd|wd
+2534,daily,09 TO 09 UTC,,,,rain
+2534,monthly,,,,,rain|gdf|rd|wd
+2535,daily,09 TO 09 UTC,,,,rain
+2535,monthly,,,,,rain|gdf|rd|wd
+2536,daily,09 TO 09 UTC,,,,rain
+2536,monthly,,,,,rain|gdf|rd|wd
+2537,daily,09 TO 09 UTC,,,,rain
+2537,monthly,,,,,rain|gdf|rd|wd
+2538,daily,09 TO 09 UTC,,,,rain
+2538,monthly,,,,,rain|gdf|rd|wd
+2540,daily,09 TO 09 UTC,,,,rain
+2540,monthly,,,,,rain|gdf|rd|wd
+2541,daily,09 TO 09 UTC,,,,rain
+2541,monthly,,,,,rain|gdf|rd|wd
+2585,daily,09 TO 09 UTC,,,,rain
+2585,monthly,,,,,rain|gdf|rd|wd
+2601,daily,09 TO 09 UTC,,,,rain
+2601,monthly,,,,,rain|gdf|rd|wd
+2602,daily,09 TO 09 UTC,,,,rain
+2602,monthly,,,,,rain|gdf|rd|wd
+2604,daily,09 TO 09 UTC,,,,rain
+2604,monthly,,,,,rain|gdf|rd|wd
+2605,daily,09 TO 09 UTC,,,,rain
+2605,monthly,,,,,rain|gdf|rd|wd
+2606,daily,09 TO 09 UTC,,,,rain
+2606,monthly,,,,,rain|gdf|rd|wd
+2610,daily,09 TO 09 UTC,,,,rain
+2610,monthly,,,,,rain|gdf|rd|wd
+2611,daily,09 TO 09 UTC,,,,rain
+2611,monthly,,,,,rain|gdf|rd|wd
+2612,daily,09 TO 09 UTC,,,,rain
+2612,monthly,,,,,rain|gdf|rd|wd
+2613,daily,09 TO 09 UTC,,,,rain
+2613,monthly,,,,,rain|gdf|rd|wd
+2614,daily,09 TO 09 UTC,,,,rain
+2614,monthly,,,,,rain|gdf|rd|wd
+2615,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+2615,daily,00 TO 00 UTC,,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+2615,monthly,,,,,rain|gdf|rd|wd
+2618,daily,09 TO 09 UTC,,,,rain
+2618,monthly,,,,,rain|gdf|rd|wd
+2619,daily,09 TO 09 UTC,,,,rain
+2619,monthly,,,,,rain|gdf|rd|wd
+2620,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2620,monthly,,,,,rain|gdf|rd|wd
+2621,daily,09 TO 09 UTC,,,,rain
+2621,monthly,,,,,rain|gdf|rd|wd
+2622,daily,09 TO 09 UTC,,,,rain
+2622,monthly,,,,,rain|gdf|rd|wd
+2623,daily,09 TO 09 UTC,,,,rain
+2623,monthly,,,,,rain|gdf|rd|wd
+2624,daily,09 TO 09 UTC,,,,rain
+2624,monthly,,,,,rain|gdf|rd|wd
+2626,daily,09 TO 09 UTC,,,,rain
+2626,monthly,,,,,rain|gdf|rd|wd
+2627,daily,09 TO 09 UTC,,,,rain
+2627,monthly,,,,,rain|gdf|rd|wd
+2628,daily,09 TO 09 UTC,,,,rain
+2628,monthly,,,,,rain|gdf|rd|wd
+2629,daily,09 TO 09 UTC,,,,rain
+2629,monthly,,,,,rain|gdf|rd|wd
+2631,daily,09 TO 09 UTC,,,,rain
+2631,monthly,,,,,rain|gdf|rd|wd
+2632,daily,09 TO 09 UTC,,,,rain
+2632,monthly,,,,,rain|gdf|rd|wd
+2634,daily,09 TO 09 UTC,,,,rain
+2634,monthly,,,,,rain|gdf|rd|wd
+2635,daily,09 TO 09 UTC,,,,rain
+2635,monthly,,,,,rain|gdf|rd|wd
+2636,daily,09 TO 09 UTC,,,,rain
+2637,daily,09 TO 09 UTC,,,,rain
+2637,monthly,,,,,rain|gdf|rd|wd
+2638,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2638,monthly,,,,,rain|gdf|rd|wd
+2640,daily,09 TO 09 UTC,,,,rain
+2640,monthly,,,,,rain|gdf|rd|wd
+2641,daily,09 TO 09 UTC,,,,rain
+2641,monthly,,,,,rain|gdf|rd|wd
+2685,daily,09 TO 09 UTC,,,,rain
+2685,monthly,,,,,rain|gdf|rd|wd
+2702,daily,09 TO 09 UTC,,,,rain
+2702,monthly,,,,,rain|gdf|rd|wd
+2704,daily,09 TO 09 UTC,,,,rain
+2704,monthly,,,,,rain|gdf|rd|wd
+2705,daily,09 TO 09 UTC,,,,rain
+2705,monthly,,,,,rain|gdf|rd|wd
+2706,daily,09 TO 09 UTC,,,,rain
+2706,monthly,,,,,rain|gdf|rd|wd
+2710,daily,09 TO 09 UTC,,,,rain
+2710,monthly,,,,,rain|gdf|rd|wd
+2711,daily,09 TO 09 UTC,,,,rain
+2711,monthly,,,,,rain|gdf|rd|wd
+2712,daily,09 TO 09 UTC,,,,rain
+2712,monthly,,,,,rain|gdf|rd|wd
+2713,daily,09 TO 09 UTC,,,,rain
+2713,monthly,,,,,rain|gdf|rd|wd
+2714,daily,09 TO 09 UTC,,,,rain
+2714,monthly,,,,,rain|gdf|rd|wd
+2715,daily,09 TO 09 UTC,,,,rain
+2715,monthly,,,,,rain|gdf|rd|wd
+2719,daily,09 TO 09 UTC,,,,rain
+2719,monthly,,,,,rain|gdf|rd|wd
+2720,daily,09 TO 09 UTC,,,,rain
+2720,monthly,,,,,rain|gdf|rd|wd
+2721,daily,09 TO 09 UTC,,,,rain
+2721,monthly,,,,,rain|gdf|rd|wd
+2722,daily,09 TO 09 UTC,,,,rain
+2722,monthly,,,,,rain|gdf|rd|wd
+2723,daily,09 TO 09 UTC,,,,rain
+2723,monthly,,,,,rain|gdf|rd|wd
+2724,daily,09 TO 09 UTC,,,,rain
+2724,monthly,,,,,rain|gdf|rd|wd
+2726,daily,09 TO 09 UTC,,,,rain
+2726,monthly,,,,,rain|gdf|rd|wd
+2728,daily,09 TO 09 UTC,,,,rain
+2728,monthly,,,,,rain|gdf|rd|wd
+2729,daily,09 TO 09 UTC,,,,rain
+2729,monthly,,,,,rain|gdf|rd|wd
+2731,daily,09 TO 09 UTC,,,,rain
+2731,monthly,,,,,rain|gdf|rd|wd
+2732,daily,09 TO 09 UTC,,,,rain
+2734,daily,09 TO 09 UTC,,,,rain
+2734,monthly,,,,,rain|gdf|rd|wd
+2735,daily,09 TO 09 UTC,,,,rain
+2735,monthly,,,,,rain|gdf|rd|wd
+2736,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2736,monthly,,,,,rain|gdf|rd|wd
+2737,daily,09 TO 09 UTC,,,,rain
+2737,monthly,,,,,rain|gdf|rd|wd
+2738,daily,09 TO 09 UTC,,,,rain
+2738,monthly,,,,,rain|gdf|rd|wd
+2740,daily,09 TO 09 UTC,,,,rain
+2740,monthly,,,,,rain|gdf|rd|wd
+2785,daily,09 TO 09 UTC,,,,rain
+2785,monthly,,,,,rain|gdf|rd|wd
+2802,daily,09 TO 09 UTC,,,,rain
+2802,monthly,,,,,rain|gdf|rd|wd
+2804,daily,09 TO 09 UTC,,,,rain
+2804,monthly,,,,,rain|gdf|rd|wd
+2805,daily,09 TO 09 UTC,,,,rain
+2805,monthly,,,,,rain|gdf|rd|wd
+2806,daily,09 TO 09 UTC,,,,rain
+2806,monthly,,,,,rain|gdf|rd|wd
+2810,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2810,monthly,,,,,rain|gdf|rd|wd
+2811,daily,09 TO 09 UTC,,,,rain
+2811,monthly,,,,,rain|gdf|rd|wd
+2812,daily,09 TO 09 UTC,,,,rain
+2812,monthly,,,,,rain|gdf|rd|wd
+2813,daily,09 TO 09 UTC,,,,rain
+2813,monthly,,,,,rain|gdf|rd|wd
+2814,daily,09 TO 09 UTC,,,,rain
+2814,monthly,,,,,rain|gdf|rd|wd
+2815,daily,09 TO 09 UTC,,,,rain
+2815,monthly,,,,,rain|gdf|rd|wd
+2819,daily,09 TO 09 UTC,,,,rain
+2819,monthly,,,,,rain|gdf|rd|wd
+2820,daily,09 TO 09 UTC,,,,rain
+2820,monthly,,,,,rain|gdf|rd|wd
+2821,daily,09 TO 09 UTC,,,,rain
+2821,monthly,,,,,rain|gdf|rd|wd
+2822,daily,09 TO 09 UTC,,,,rain
+2822,monthly,,,,,rain|gdf|rd|wd
+2823,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2823,monthly,,,,,rain|gdf|rd|wd
+2824,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2824,monthly,,,,,rain|gdf|rd|wd
+2826,daily,09 TO 09 UTC,,,,rain
+2826,monthly,,,,,rain|gdf|rd|wd
+2827,daily,09 TO 09 UTC,,,,rain
+2827,monthly,,,,,rain|gdf|rd|wd
+2828,daily,09 TO 09 UTC,,,,rain
+2828,monthly,,,,,rain|gdf|rd|wd
+2829,daily,09 TO 09 UTC,,,,rain
+2829,monthly,,,,,rain|gdf|rd|wd
+2831,daily,09 TO 09 UTC,,,,rain
+2831,monthly,,,,,rain|gdf|rd|wd
+2832,daily,09 TO 09 UTC,,,,rain
+2834,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2834,monthly,,,,,rain|gdf|rd|wd
+2835,daily,09 TO 09 UTC,,,,rain
+2835,monthly,,,,,rain|gdf|rd|wd
+2836,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2836,monthly,,,,,rain|gdf|rd|wd
+2837,daily,09 TO 09 UTC,,,,rain
+2837,monthly,,,,,rain|gdf|rd|wd
+2838,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2838,monthly,,,,,rain|gdf|rd|wd
+2840,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2840,monthly,,,,,rain|gdf|rd|wd
+2885,daily,09 TO 09 UTC,,,,rain
+2885,monthly,,,,,rain|gdf|rd|wd
+2902,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2902,monthly,,,,,rain|gdf|rd|wd
+2904,daily,09 TO 09 UTC,,,,rain
+2904,monthly,,,,,rain|gdf|rd|wd
+2905,daily,09 TO 09 UTC,,,,rain
+2905,monthly,,,,,rain|gdf|rd|wd
+2906,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2906,monthly,,,,,rain|gdf|rd|wd
+2910,daily,09 TO 09 UTC,,,,rain
+2910,monthly,,,,,rain|gdf|rd|wd
+2911,daily,09 TO 09 UTC,,,,rain
+2911,monthly,,,,,rain|gdf|rd|wd
+2912,daily,09 TO 09 UTC,,,,rain
+2912,monthly,,,,,rain|gdf|rd|wd
+2913,daily,09 TO 09 UTC,,,,rain
+2913,monthly,,,,,rain|gdf|rd|wd
+2914,daily,09 TO 09 UTC,,,,rain
+2914,monthly,,,,,rain|gdf|rd|wd
+2915,daily,09 TO 09 UTC,,,,rain
+2915,monthly,,,,,rain|gdf|rd|wd
+2919,daily,09 TO 09 UTC,,,,rain
+2919,monthly,,,,,rain|gdf|rd|wd
+2920,daily,09 TO 09 UTC,,,,rain
+2920,monthly,,,,,rain|gdf|rd|wd
+2921,daily,09 TO 09 UTC,,,,rain
+2921,monthly,,,,,rain|gdf|rd|wd
+2923,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2923,monthly,,,,,rain|gdf|rd|wd
+2924,daily,09 TO 09 UTC,,,,rain
+2924,monthly,,,,,rain|gdf|rd|wd
+2926,daily,09 TO 09 UTC,,,,rain
+2927,daily,09 TO 09 UTC,,,,rain
+2927,monthly,,,,,rain|gdf|rd|wd
+2928,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2928,monthly,,,,,rain|gdf|rd|wd
+2929,daily,09 TO 09 UTC,,,,rain
+2929,monthly,,,,,rain|gdf|rd|wd
+2931,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2931,monthly,,,,,rain|gdf|rd|wd
+2935,daily,09 TO 09 UTC,,,,rain
+2935,monthly,,,,,rain|gdf|rd|wd
+2936,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+2936,monthly,,,,,rain|gdf|rd|wd
+2937,daily,09 TO 09 UTC,,,,rain
+2937,monthly,,,,,rain|gdf|rd|wd
+2938,daily,09 TO 09 UTC,,,,rain
+2938,monthly,,,,,rain|gdf|rd|wd
+2940,daily,09 TO 09 UTC,,,,rain
+2940,monthly,,,,,rain|gdf|rd|wd
+2985,daily,09 TO 09 UTC,,,,rain
+2985,monthly,,,,,rain|gdf|rd|wd
+3002,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3002,monthly,,,,,rain|gdf|rd|wd
+3004,daily,09 TO 09 UTC,,,,rain
+3004,monthly,,,,,rain|gdf|rd|wd
+3005,daily,09 TO 09 UTC,,,,rain
+3005,monthly,,,,,rain|gdf|rd|wd
+3006,daily,09 TO 09 UTC,,,,rain
+3006,monthly,,,,,rain|gdf|rd|wd
+3010,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3010,monthly,,,,,rain|gdf|rd|wd
+3011,daily,09 TO 09 UTC,,,,rain
+3011,monthly,,,,,rain|gdf|rd|wd
+3012,daily,09 TO 09 UTC,,,,rain
+3012,monthly,,,,,rain|gdf|rd|wd
+3013,daily,09 TO 09 UTC,,,,rain
+3013,monthly,,,,,rain|gdf|rd|wd
+3014,daily,09 TO 09 UTC,,,,rain
+3014,monthly,,,,,rain|gdf|rd|wd
+3015,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3015,monthly,,,,,rain|gdf|rd|wd
+3019,daily,09 TO 09 UTC,,,,rain
+3019,monthly,,,,,rain|gdf|rd|wd
+3021,daily,09 TO 09 UTC,,,,rain
+3021,monthly,,,,,rain|gdf|rd|wd
+3022,daily,09 TO 09 UTC,,,,rain
+3022,monthly,,,,,rain|gdf|rd|wd
+3023,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3023,monthly,,,,,rain|gdf|rd|wd
+3024,daily,09 TO 09 UTC,,,,rain
+3024,monthly,,,,,rain|gdf|rd|wd
+3027,daily,09 TO 09 UTC,,,,rain
+3027,monthly,,,,,rain|gdf|rd|wd
+3028,daily,09 TO 09 UTC,,,,rain
+3029,daily,09 TO 09 UTC,,,,rain
+3029,monthly,,,,,rain|gdf|rd|wd
+3031,daily,09 TO 09 UTC,,,,rain
+3031,monthly,,,,,rain|gdf|rd|wd
+3035,daily,09 TO 09 UTC,,,,rain
+3035,monthly,,,,,rain|gdf|rd|wd
+3036,daily,09 TO 09 UTC,,,,rain
+3036,monthly,,,,,rain|gdf|rd|wd
+3037,daily,09 TO 09 UTC,,,,rain
+3037,monthly,,,,,rain|gdf|rd|wd
+3038,daily,09 TO 09 UTC,,,,rain
+3038,monthly,,,,,rain|gdf|rd|wd
+3040,daily,09 TO 09 UTC,,,,rain
+3040,monthly,,,,,rain|gdf|rd|wd
+3085,daily,09 TO 09 UTC,,,,rain
+3085,monthly,,,,,rain|gdf|rd|wd
+3102,daily,09 TO 09 UTC,,,,rain
+3102,monthly,,,,,rain|gdf|rd|wd
+3104,daily,09 TO 09 UTC,,,,rain
+3104,monthly,,,,,rain|gdf|rd|wd
+3105,daily,09 TO 09 UTC,,,,rain
+3105,monthly,,,,,rain|gdf|rd|wd
+3106,daily,09 TO 09 UTC,,,,rain
+3106,monthly,,,,,rain|gdf|rd|wd
+3110,daily,09 TO 09 UTC,,,,rain
+3110,monthly,,,,,rain|gdf|rd|wd
+3111,daily,09 TO 09 UTC,,,,rain
+3111,monthly,,,,,rain|gdf|rd|wd
+3112,daily,09 TO 09 UTC,,,,rain
+3112,monthly,,,,,rain|gdf|rd|wd
+3113,daily,09 TO 09 UTC,,,,rain
+3113,monthly,,,,,rain|gdf|rd|wd
+3114,daily,09 TO 09 UTC,,,,rain
+3114,monthly,,,,,rain|gdf|rd|wd
+3115,daily,09 TO 09 UTC,,,,rain
+3115,monthly,,,,,rain|gdf|rd|wd
+3119,daily,09 TO 09 UTC,,,,rain
+3119,monthly,,,,,rain|gdf|rd|wd
+3122,daily,09 TO 09 UTC,,,,rain
+3122,monthly,,,,,rain|gdf|rd|wd
+3123,daily,09 TO 09 UTC,,,,rain
+3123,monthly,,,,,rain|gdf|rd|wd
+3124,daily,09 TO 09 UTC,,,,rain
+3124,monthly,,,,,rain|gdf|rd|wd
+3127,daily,09 TO 09 UTC,,,,rain
+3127,monthly,,,,,rain|gdf|rd|wd
+3129,daily,09 TO 09 UTC,,,,rain
+3129,monthly,,,,,rain|gdf|rd|wd
+3131,daily,09 TO 09 UTC,,,,rain
+3131,monthly,,,,,rain|gdf|rd|wd
+3135,daily,09 TO 09 UTC,,,,rain
+3135,monthly,,,,,rain|gdf|rd|wd
+3136,daily,09 TO 09 UTC,,,,rain
+3136,monthly,,,,,rain|gdf|rd|wd
+3137,daily,09 TO 09 UTC,,,,rain
+3137,monthly,,,,,rain|gdf|rd|wd
+3138,daily,09 TO 09 UTC,,,,rain
+3138,monthly,,,,,rain|gdf|rd|wd
+3140,daily,09 TO 09 UTC,,,,rain
+3140,monthly,,,,,rain|gdf|rd|wd
+3185,daily,09 TO 09 UTC,,,,rain
+3185,monthly,,,,,rain|gdf|rd|wd
+3202,daily,09 TO 09 UTC,,,,rain
+3202,monthly,,,,,rain|gdf|rd|wd
+3204,daily,09 TO 09 UTC,,,,rain
+3204,monthly,,,,,rain|gdf|rd|wd
+3205,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3205,monthly,,,,,rain|gdf|rd|wd
+3206,daily,09 TO 09 UTC,,,,rain
+3206,monthly,,,,,rain|gdf|rd|wd
+3210,daily,09 TO 09 UTC,,,,rain
+3210,monthly,,,,,rain|gdf|rd|wd
+3211,daily,09 TO 09 UTC,,,,rain
+3211,monthly,,,,,rain|gdf|rd|wd
+3212,daily,09 TO 09 UTC,,,,rain
+3212,monthly,,,,,rain|gdf|rd|wd
+3213,monthly,,,,,rain|gdf|rd|wd
+3214,daily,09 TO 09 UTC,,,,rain
+3214,monthly,,,,,rain|gdf|rd|wd
+3215,daily,09 TO 09 UTC,,,,rain
+3215,monthly,,,,,rain|gdf|rd|wd
+3219,daily,09 TO 09 UTC,,,,rain
+3219,monthly,,,,,rain|gdf|rd|wd
+3222,daily,09 TO 09 UTC,,,,rain
+3222,monthly,,,,,rain|gdf|rd|wd
+3223,daily,09 TO 09 UTC,,,,rain
+3223,monthly,,,,,rain|gdf|rd|wd
+3224,daily,09 TO 09 UTC,,,,rain
+3224,monthly,,,,,rain|gdf|rd|wd
+3227,daily,09 TO 09 UTC,,,,rain
+3227,monthly,,,,,rain|gdf|rd|wd
+3229,daily,09 TO 09 UTC,,,,rain
+3229,monthly,,,,,rain|gdf|rd|wd
+3231,daily,09 TO 09 UTC,,,,rain
+3231,monthly,,,,,rain|gdf|rd|wd
+3235,daily,09 TO 09 UTC,,,,rain
+3235,monthly,,,,,rain|gdf|rd|wd
+3236,daily,09 TO 09 UTC,,,,rain
+3236,monthly,,,,,rain|gdf|rd|wd
+3237,daily,09 TO 09 UTC,,,,rain
+3237,monthly,,,,,rain|gdf|rd|wd
+3238,daily,09 TO 09 UTC,,,,rain
+3238,monthly,,,,,rain|gdf|rd|wd
+3240,daily,09 TO 09 UTC,,,,rain
+3240,monthly,,,,,rain|gdf|rd|wd
+3285,daily,09 TO 09 UTC,,,,rain
+3285,monthly,,,,,rain|gdf|rd|wd
+3302,daily,09 TO 09 UTC,,,,rain
+3302,monthly,,,,,rain|gdf|rd|wd
+3304,daily,09 TO 09 UTC,,,,rain
+3304,monthly,,,,,rain|gdf|rd|wd
+3305,daily,09 TO 09 UTC,,,,rain
+3305,monthly,,,,,rain|gdf|rd|wd
+3306,daily,09 TO 09 UTC,,,,rain
+3306,monthly,,,,,rain|gdf|rd|wd
+3310,daily,09 TO 09 UTC,,,,rain
+3310,monthly,,,,,rain|gdf|rd|wd
+3311,daily,09 TO 09 UTC,,,,rain
+3311,monthly,,,,,rain|gdf|rd|wd
+3312,daily,09 TO 09 UTC,,,,rain
+3312,monthly,,,,,rain|gdf|rd|wd
+3313,daily,09 TO 09 UTC,,,,rain
+3313,monthly,,,,,rain|gdf|rd|wd
+3314,daily,09 TO 09 UTC,,,,rain
+3314,monthly,,,,,rain|gdf|rd|wd
+3315,daily,09 TO 09 UTC,,,,rain
+3315,monthly,,,,,rain|gdf|rd|wd
+3319,daily,09 TO 09 UTC,,,,rain
+3319,monthly,,,,,rain|gdf|rd|wd
+3322,daily,09 TO 09 UTC,,,,rain
+3322,monthly,,,,,rain|gdf|rd|wd
+3323,daily,09 TO 09 UTC,,,,rain
+3323,monthly,,,,,rain|gdf|rd|wd
+3324,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3327,daily,09 TO 09 UTC,,,,rain
+3327,monthly,,,,,rain|gdf|rd|wd
+3329,daily,09 TO 09 UTC,,,,rain
+3329,monthly,,,,,rain|gdf|rd|wd
+3331,daily,09 TO 09 UTC,,,,rain
+3331,monthly,,,,,rain|gdf|rd|wd
+3335,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3335,monthly,,,,,rain|gdf|rd|wd
+3336,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3336,monthly,,,,,rain|gdf|rd|wd
+3337,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3337,monthly,,,,,rain|gdf|rd|wd
+3338,daily,09 TO 09 UTC,,,,rain
+3338,monthly,,,,,rain|gdf|rd|wd
+3385,daily,09 TO 09 UTC,,,,rain
+3385,monthly,,,,,rain|gdf|rd|wd
+3402,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3402,monthly,,,,,rain|gdf|rd|wd
+3404,daily,09 TO 09 UTC,,,,rain
+3404,monthly,,,,,rain|gdf|rd|wd
+3405,daily,09 TO 09 UTC,,,,rain
+3405,monthly,,,,,rain|gdf|rd|wd
+3406,daily,09 TO 09 UTC,,,,rain
+3406,monthly,,,,,rain|gdf|rd|wd
+3410,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3410,monthly,,,,,rain|gdf|rd|wd
+3411,daily,09 TO 09 UTC,,,,rain
+3411,monthly,,,,,rain|gdf|rd|wd
+3412,daily,09 TO 09 UTC,,,,rain
+3412,monthly,,,,,rain|gdf|rd|wd
+3413,daily,09 TO 09 UTC,,,,rain
+3413,monthly,,,,,rain|gdf|rd|wd
+3414,daily,09 TO 09 UTC,,,,rain
+3414,monthly,,,,,rain|gdf|rd|wd
+3415,daily,09 TO 09 UTC,,,,rain
+3415,monthly,,,,,rain|gdf|rd|wd
+3419,daily,09 TO 09 UTC,,,,rain
+3419,monthly,,,,,rain|gdf|rd|wd
+3422,daily,09 TO 09 UTC,,,,rain
+3422,monthly,,,,,rain|gdf|rd|wd
+3423,daily,09 TO 09 UTC,,,,rain
+3423,monthly,,,,,rain|gdf|rd|wd
+3424,daily,09 TO 09 UTC,,,,rain
+3424,monthly,,,,,rain|gdf|rd|wd
+3427,daily,09 TO 09 UTC,,,,rain
+3427,monthly,,,,,rain|gdf|rd|wd
+3429,daily,09 TO 09 UTC,,,,rain
+3429,monthly,,,,,rain|gdf|rd|wd
+3431,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3431,monthly,,,,,rain|gdf|rd|wd
+3435,daily,09 TO 09 UTC,,,,rain
+3435,monthly,,,,,rain|gdf|rd|wd
+3436,daily,09 TO 09 UTC,,,,rain
+3436,monthly,,,,,rain|gdf|rd|wd
+3437,daily,09 TO 09 UTC,,,,rain
+3437,monthly,,,,,rain|gdf|rd|wd
+3438,daily,09 TO 09 UTC,,,,rain
+3438,monthly,,,,,rain|gdf|rd|wd
+3485,daily,09 TO 09 UTC,,,,rain
+3485,monthly,,,,,rain|gdf|rd|wd
+3502,daily,09 TO 09 UTC,,,,rain
+3502,monthly,,,,,rain|gdf|rd|wd
+3504,daily,09 TO 09 UTC,,,,rain
+3504,monthly,,,,,rain|gdf|rd|wd
+3505,daily,09 TO 09 UTC,,,,rain
+3505,monthly,,,,,rain|gdf|rd|wd
+3506,daily,09 TO 09 UTC,,,,rain
+3506,monthly,,,,,rain|gdf|rd|wd
+3511,daily,09 TO 09 UTC,,,,rain
+3511,monthly,,,,,rain|gdf|rd|wd
+3512,daily,09 TO 09 UTC,,,,rain
+3512,monthly,,,,,rain|gdf|rd|wd
+3513,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3513,monthly,,,,,rain|gdf|rd|wd
+3514,daily,09 TO 09 UTC,,,,rain
+3514,monthly,,,,,rain|gdf|rd|wd
+3515,monthly,,,,,rain|gdf|rd|wd
+3519,daily,09 TO 09 UTC,,,,rain
+3519,monthly,,,,,rain|gdf|rd|wd
+3522,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3522,monthly,,,,,rain|gdf|rd|wd
+3523,daily,09 TO 09 UTC,,,,rain
+3523,monthly,,,,,rain|gdf|rd|wd
+3524,daily,09 TO 09 UTC,,,,rain
+3524,monthly,,,,,rain|gdf|rd|wd
+3527,daily,09 TO 09 UTC,,,,rain
+3527,monthly,,,,,rain|gdf|rd|wd
+3529,daily,09 TO 09 UTC,,,,rain
+3529,monthly,,,,,rain|gdf|rd|wd
+3531,daily,09 TO 09 UTC,,,,rain
+3531,monthly,,,,,rain|gdf|rd|wd
+3535,daily,09 TO 09 UTC,,,,rain
+3535,monthly,,,,,rain|gdf|rd|wd
+3536,daily,09 TO 09 UTC,,,,rain
+3536,monthly,,,,,rain|gdf|rd|wd
+3537,daily,09 TO 09 UTC,,,,rain
+3537,monthly,,,,,rain|gdf|rd|wd
+3538,daily,09 TO 09 UTC,,,,rain
+3538,monthly,,,,,rain|gdf|rd|wd
+3585,daily,09 TO 09 UTC,,,,rain
+3585,monthly,,,,,rain|gdf|rd|wd
+3602,daily,09 TO 09 UTC,,,,rain
+3602,monthly,,,,,rain|gdf|rd|wd
+3604,daily,09 TO 09 UTC,,,,rain
+3604,monthly,,,,,rain|gdf|rd|wd
+3605,daily,09 TO 09 UTC,,,,rain
+3605,monthly,,,,,rain|gdf|rd|wd
+3606,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3606,monthly,,,,,rain|gdf|rd|wd
+3611,daily,09 TO 09 UTC,,,,rain
+3611,monthly,,,,,rain|gdf|rd|wd
+3612,daily,09 TO 09 UTC,,,,rain
+3612,monthly,,,,,rain|gdf|rd|wd
+3613,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+3613,daily,00 TO 00 UTC,,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+3613,monthly,,,,,rain|gdf|rd|wd
+3614,daily,09 TO 09 UTC,,,,rain
+3614,monthly,,,,,rain|gdf|rd|wd
+3615,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3615,monthly,,,,,rain|gdf|rd|wd
+3619,daily,09 TO 09 UTC,,,,rain
+3619,monthly,,,,,rain|gdf|rd|wd
+3622,daily,09 TO 09 UTC,,,,rain
+3623,daily,09 TO 09 UTC,,,,rain
+3623,monthly,,,,,rain|gdf|rd|wd
+3624,daily,09 TO 09 UTC,,,,rain
+3624,monthly,,,,,rain|gdf|rd|wd
+3627,daily,09 TO 09 UTC,,,,rain
+3627,monthly,,,,,rain|gdf|rd|wd
+3629,daily,09 TO 09 UTC,,,,rain
+3629,monthly,,,,,rain|gdf|rd|wd
+3631,daily,09 TO 09 UTC,,,,rain
+3631,monthly,,,,,rain|gdf|rd|wd
+3635,daily,09 TO 09 UTC,,,,rain
+3635,monthly,,,,,rain|gdf|rd|wd
+3636,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3636,monthly,,,,,rain|gdf|rd|wd
+3637,daily,09 TO 09 UTC,,,,rain
+3637,monthly,,,,,rain|gdf|rd|wd
+3638,daily,09 TO 09 UTC,,,,rain
+3638,monthly,,,,,rain|gdf|rd|wd
+3685,daily,09 TO 09 UTC,,,,rain
+3685,monthly,,,,,rain|gdf|rd|wd
+3702,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3702,monthly,,,,,rain|gdf|rd|wd
+3704,daily,09 TO 09 UTC,,,,rain
+3704,monthly,,,,,rain|gdf|rd|wd
+3705,daily,09 TO 09 UTC,,,,rain
+3705,monthly,,,,,rain|gdf|rd|wd
+3706,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3706,monthly,,,,,rain|gdf|rd|wd
+3711,daily,09 TO 09 UTC,,,,rain
+3711,monthly,,,,,rain|gdf|rd|wd
+3712,daily,09 TO 09 UTC,,,,rain
+3712,monthly,,,,,rain|gdf|rd|wd
+3713,daily,09 TO 09 UTC,,,,rain
+3713,monthly,,,,,rain|gdf|rd|wd
+3714,daily,09 TO 09 UTC,,,,rain
+3714,monthly,,,,,rain|gdf|rd|wd
+3715,daily,09 TO 09 UTC,,,,rain
+3715,monthly,,,,,rain|gdf|rd|wd
+3719,daily,09 TO 09 UTC,,,,rain
+3719,monthly,,,,,rain|gdf|rd|wd
+3723,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+3723,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|sun|dos|soil|pe|evap|smd_wd|smd_md|smd_pd
+3723,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+3724,daily,09 TO 09 UTC,,,,rain
+3724,monthly,,,,,rain|gdf|rd|wd
+3727,daily,09 TO 09 UTC,,,,rain
+3727,monthly,,,,,rain|gdf|rd|wd
+3729,daily,09 TO 09 UTC,,,,rain
+3729,monthly,,,,,rain|gdf|rd|wd
+3731,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3731,monthly,,,,,rain|gdf|rd|wd
+3735,daily,09 TO 09 UTC,,,,rain
+3735,monthly,,,,,rain|gdf|rd|wd
+3736,daily,09 TO 09 UTC,,,,rain
+3736,monthly,,,,,rain|gdf|rd|wd
+3737,daily,09 TO 09 UTC,,,,rain
+3737,monthly,,,,,rain|gdf|rd|wd
+3738,daily,09 TO 09 UTC,,,,rain
+3738,monthly,,,,,rain|gdf|rd|wd
+3785,daily,09 TO 09 UTC,,,,rain
+3785,monthly,,,,,rain|gdf|rd|wd
+3802,daily,09 TO 09 UTC,,,,rain
+3802,monthly,,,,,rain|gdf|rd|wd
+3804,daily,09 TO 09 UTC,,,,rain
+3804,monthly,,,,,rain|gdf|rd|wd
+3805,daily,09 TO 09 UTC,,,,rain
+3805,monthly,,,,,rain|gdf|rd|wd
+3806,daily,09 TO 09 UTC,,,,rain
+3806,monthly,,,,,rain|gdf|rd|wd
+3811,daily,09 TO 09 UTC,,,,rain
+3811,monthly,,,,,rain|gdf|rd|wd
+3812,daily,09 TO 09 UTC,,,,rain
+3812,monthly,,,,,rain|gdf|rd|wd
+3813,daily,09 TO 09 UTC,,,,rain
+3813,monthly,,,,,rain|gdf|rd|wd
+3814,daily,09 TO 09 UTC,,,,rain
+3814,monthly,,,,,rain|gdf|rd|wd
+3815,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3815,monthly,,,,,rain|gdf|rd|wd
+3819,daily,09 TO 09 UTC,,,,rain
+3819,monthly,,,,,rain|gdf|rd|wd
+3823,daily,09 TO 09 UTC,,,,rain
+3823,monthly,,,,,rain|gdf|rd|wd
+3824,daily,09 TO 09 UTC,,,,rain
+3824,monthly,,,,,rain|gdf|rd|wd
+3827,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3827,monthly,,,,,rain|gdf|rd|wd
+3829,daily,09 TO 09 UTC,,,,rain
+3829,monthly,,,,,rain|gdf|rd|wd
+3831,daily,09 TO 09 UTC,,,,rain
+3831,monthly,,,,,rain|gdf|rd|wd
+3835,daily,09 TO 09 UTC,,,,rain
+3835,monthly,,,,,rain|gdf|rd|wd
+3836,daily,09 TO 09 UTC,,,,rain
+3837,daily,09 TO 09 UTC,,,,rain
+3837,monthly,,,,,rain|gdf|rd|wd
+3838,daily,09 TO 09 UTC,,,,rain
+3838,monthly,,,,,rain|gdf|rd|wd
+3885,daily,09 TO 09 UTC,,,,rain
+3902,daily,09 TO 09 UTC,,,,rain
+3902,monthly,,,,,rain|gdf|rd|wd
+3904,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+3904,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|sun|dos|soil|pe|evap|smd_wd|smd_md|smd_pd
+3904,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+3905,daily,09 TO 09 UTC,,,,rain
+3905,monthly,,,,,rain|gdf|rd|wd
+3906,daily,09 TO 09 UTC,,,,rain
+3906,monthly,,,,,rain|gdf|rd|wd
+3911,daily,09 TO 09 UTC,,,,rain
+3911,monthly,,,,,rain|gdf|rd|wd
+3912,daily,09 TO 09 UTC,,,,rain
+3912,monthly,,,,,rain|gdf|rd|wd
+3913,daily,09 TO 09 UTC,,,,rain
+3913,monthly,,,,,rain|gdf|rd|wd
+3914,daily,09 TO 09 UTC,,,,rain
+3914,monthly,,,,,rain|gdf|rd|wd
+3915,daily,09 TO 09 UTC,,,,rain
+3915,monthly,,,,,rain|gdf|rd|wd
+3919,daily,09 TO 09 UTC,,,,rain
+3919,monthly,,,,,rain|gdf|rd|wd
+3923,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3923,monthly,,,,,rain|gdf|rd|wd
+3924,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3924,monthly,,,,,rain|gdf|rd|wd
+3927,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+3927,monthly,,,,,rain|gdf|rd|wd
+3929,daily,09 TO 09 UTC,,,,rain
+3929,monthly,,,,,rain|gdf|rd|wd
+3931,daily,09 TO 09 UTC,,,,rain
+3931,monthly,,,,,rain|gdf|rd|wd
+3935,daily,09 TO 09 UTC,,,,rain
+3935,monthly,,,,,rain|gdf|rd|wd
+3936,daily,09 TO 09 UTC,,,,rain
+3936,monthly,,,,,rain|gdf|rd|wd
+3937,daily,09 TO 09 UTC,,,,rain
+3937,monthly,,,,,rain|gdf|rd|wd
+3985,daily,09 TO 09 UTC,,,,rain
+4002,daily,09 TO 09 UTC,,,,rain
+4002,monthly,,,,,rain|gdf|rd|wd
+4004,daily,09 TO 09 UTC,,,,rain
+4004,monthly,,,,,rain|gdf|rd|wd
+4005,daily,09 TO 09 UTC,,,,rain
+4005,monthly,,,,,rain|gdf|rd|wd
+4006,daily,09 TO 09 UTC,,,,rain
+4006,monthly,,,,,rain|gdf|rd|wd
+4011,daily,09 TO 09 UTC,,,,rain
+4011,monthly,,,,,rain|gdf|rd|wd
+4012,daily,09 TO 09 UTC,,,,rain
+4012,monthly,,,,,rain|gdf|rd|wd
+4013,daily,09 TO 09 UTC,,,,rain
+4013,monthly,,,,,rain|gdf|rd|wd
+4014,daily,09 TO 09 UTC,,,,rain
+4014,monthly,,,,,rain|gdf|rd|wd
+4015,daily,09 TO 09 UTC,,,,rain
+4015,monthly,,,,,rain|gdf|rd|wd
+4019,daily,09 TO 09 UTC,,,,rain
+4019,monthly,,,,,rain|gdf|rd|wd
+4023,daily,09 TO 09 UTC,,,,rain
+4023,monthly,,,,,rain|gdf|rd|wd
+4024,daily,09 TO 09 UTC,,,,rain
+4024,monthly,,,,,rain|gdf|rd|wd
+4027,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4027,monthly,,,,,rain|gdf|rd|wd
+4029,daily,09 TO 09 UTC,,,,rain
+4029,monthly,,,,,rain|gdf|rd|wd
+4031,daily,09 TO 09 UTC,,,,rain
+4031,monthly,,,,,rain|gdf|rd|wd
+4035,daily,09 TO 09 UTC,,,,rain
+4035,monthly,,,,,rain|gdf|rd|wd
+4036,daily,09 TO 09 UTC,,,,rain
+4036,monthly,,,,,rain|gdf|rd|wd
+4037,daily,09 TO 09 UTC,,,,rain
+4037,monthly,,,,,rain|gdf|rd|wd
+4085,daily,09 TO 09 UTC,,,,rain
+4102,daily,09 TO 09 UTC,,,,rain
+4102,monthly,,,,,rain|gdf|rd|wd
+4104,daily,09 TO 09 UTC,,,,rain
+4104,monthly,,,,,rain|gdf|rd|wd
+4105,daily,09 TO 09 UTC,,,,rain
+4105,monthly,,,,,rain|gdf|rd|wd
+4106,daily,09 TO 09 UTC,,,,rain
+4106,monthly,,,,,rain|gdf|rd|wd
+4111,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4111,monthly,,,,,rain|gdf|rd|wd
+4112,daily,09 TO 09 UTC,,,,rain
+4112,monthly,,,,,rain|gdf|rd|wd
+4113,daily,09 TO 09 UTC,,,,rain
+4113,monthly,,,,,rain|gdf|rd|wd
+4114,daily,09 TO 09 UTC,,,,rain
+4114,monthly,,,,,rain|gdf|rd|wd
+4115,daily,09 TO 09 UTC,,,,rain
+4115,monthly,,,,,rain|gdf|rd|wd
+4119,daily,09 TO 09 UTC,,,,rain
+4119,monthly,,,,,rain|gdf|rd|wd
+4123,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4123,monthly,,,,,rain|gdf|rd|wd
+4124,daily,09 TO 09 UTC,,,,rain
+4129,daily,09 TO 09 UTC,,,,rain
+4129,monthly,,,,,rain|gdf|rd|wd
+4131,daily,09 TO 09 UTC,,,,rain
+4131,monthly,,,,,rain|gdf|rd|wd
+4135,daily,09 TO 09 UTC,,,,rain
+4135,monthly,,,,,rain|gdf|rd|wd
+4136,daily,09 TO 09 UTC,,,,rain
+4136,monthly,,,,,rain|gdf|rd|wd
+4137,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4137,monthly,,,,,rain|gdf|rd|wd
+4185,daily,09 TO 09 UTC,,,,rain
+4202,daily,09 TO 09 UTC,,,,rain
+4202,monthly,,,,,rain|gdf|rd|wd
+4204,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4204,monthly,,,,,rain|gdf|rd|wd
+4205,daily,09 TO 09 UTC,,,,rain
+4205,monthly,,,,,rain|gdf|rd|wd
+4206,daily,09 TO 09 UTC,,,,rain
+4206,monthly,,,,,rain|gdf|rd|wd
+4211,daily,09 TO 09 UTC,,,,rain
+4211,monthly,,,,,rain|gdf|rd|wd
+4212,daily,09 TO 09 UTC,,,,rain
+4212,monthly,,,,,rain|gdf|rd|wd
+4213,daily,09 TO 09 UTC,,,,rain
+4213,monthly,,,,,rain|gdf|rd|wd
+4214,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4214,monthly,,,,,rain|gdf|rd|wd
+4215,daily,09 TO 09 UTC,,,,rain
+4215,monthly,,,,,rain|gdf|rd|wd
+4219,daily,09 TO 09 UTC,,,,rain
+4219,monthly,,,,,rain|gdf|rd|wd
+4223,daily,09 TO 09 UTC,,,,rain
+4223,monthly,,,,,rain|gdf|rd|wd
+4224,daily,09 TO 09 UTC,,,,rain
+4227,daily,09 TO 09 UTC,,,,rain
+4227,monthly,,,,,rain|gdf|rd|wd
+4229,daily,09 TO 09 UTC,,,,rain
+4229,monthly,,,,,rain|gdf|rd|wd
+4231,daily,09 TO 09 UTC,,,,rain
+4235,daily,09 TO 09 UTC,,,,rain
+4235,monthly,,,,,rain|gdf|rd|wd
+4236,daily,09 TO 09 UTC,,,,rain
+4236,monthly,,,,,rain|gdf|rd|wd
+4237,daily,09 TO 09 UTC,,,,rain
+4237,monthly,,,,,rain|gdf|rd|wd
+4285,daily,09 TO 09 UTC,,,,rain
+4285,monthly,,,,,rain|gdf|rd|wd
+4302,daily,09 TO 09 UTC,,,,rain
+4302,monthly,,,,,rain|gdf|rd|wd
+4304,daily,09 TO 09 UTC,,,,rain
+4304,monthly,,,,,rain|gdf|rd|wd
+4305,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4305,monthly,,,,,rain|gdf|rd|wd
+4306,daily,09 TO 09 UTC,,,,rain
+4306,monthly,,,,,rain|gdf|rd|wd
+4311,daily,09 TO 09 UTC,,,,rain
+4311,monthly,,,,,rain|gdf|rd|wd
+4312,daily,09 TO 09 UTC,,,,rain
+4312,monthly,,,,,rain|gdf|rd|wd
+4313,daily,09 TO 09 UTC,,,,rain
+4313,monthly,,,,,rain|gdf|rd|wd
+4314,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4314,monthly,,,,,rain|gdf|rd|wd
+4315,daily,09 TO 09 UTC,,,,rain
+4315,monthly,,,,,rain|gdf|rd|wd
+4319,daily,09 TO 09 UTC,,,,rain
+4319,monthly,,,,,rain|gdf|rd|wd
+4323,daily,09 TO 09 UTC,,,,rain
+4323,monthly,,,,,rain|gdf|rd|wd
+4324,daily,09 TO 09 UTC,,,,rain
+4327,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4327,monthly,,,,,rain|gdf|rd|wd
+4329,daily,09 TO 09 UTC,,,,rain
+4329,monthly,,,,,rain|gdf|rd|wd
+4331,daily,09 TO 09 UTC,,,,rain
+4331,monthly,,,,,rain|gdf|rd|wd
+4335,daily,09 TO 09 UTC,,,,rain
+4335,monthly,,,,,rain|gdf|rd|wd
+4337,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4337,monthly,,,,,rain|gdf|rd|wd
+4385,daily,09 TO 09 UTC,,,,rain
+4385,monthly,,,,,rain|gdf|rd|wd
+4402,daily,09 TO 09 UTC,,,,rain
+4402,monthly,,,,,rain|gdf|rd|wd
+4404,daily,09 TO 09 UTC,,,,rain
+4404,monthly,,,,,rain|gdf|rd|wd
+4405,daily,09 TO 09 UTC,,,,rain
+4405,monthly,,,,,rain|gdf|rd|wd
+4406,daily,09 TO 09 UTC,,,,rain
+4406,monthly,,,,,rain|gdf|rd|wd
+4411,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4411,monthly,,,,,rain|gdf|rd|wd
+4412,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4412,monthly,,,,,rain|gdf|rd|wd
+4413,daily,09 TO 09 UTC,,,,rain
+4413,monthly,,,,,rain|gdf|rd|wd
+4414,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4414,monthly,,,,,rain|gdf|rd|wd
+4415,daily,09 TO 09 UTC,,,,rain
+4415,monthly,,,,,rain|gdf|rd|wd
+4419,daily,09 TO 09 UTC,,,,rain
+4419,monthly,,,,,rain|gdf|rd|wd
+4423,daily,09 TO 09 UTC,,,,rain
+4423,monthly,,,,,rain|gdf|rd|wd
+4424,daily,09 TO 09 UTC,,,,rain
+4427,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4427,monthly,,,,,rain|gdf|rd|wd
+4429,daily,09 TO 09 UTC,,,,rain
+4429,monthly,,,,,rain|gdf|rd|wd
+4431,daily,09 TO 09 UTC,,,,rain
+4431,monthly,,,,,rain|gdf|rd|wd
+4435,daily,09 TO 09 UTC,,,,rain
+4435,monthly,,,,,rain|gdf|rd|wd
+4437,daily,09 TO 09 UTC,,,,rain
+4437,monthly,,,,,rain|gdf|rd|wd
+4485,daily,09 TO 09 UTC,,,,rain
+4485,monthly,,,,,rain|gdf|rd|wd
+4502,daily,09 TO 09 UTC,,,,rain
+4502,monthly,,,,,rain|gdf|rd|wd
+4504,daily,09 TO 09 UTC,,,,rain
+4504,monthly,,,,,rain|gdf|rd|wd
+4505,daily,09 TO 09 UTC,,,,rain
+4505,monthly,,,,,rain|gdf|rd|wd
+4506,daily,09 TO 09 UTC,,,,rain
+4506,monthly,,,,,rain|gdf|rd|wd
+4511,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4511,monthly,,,,,rain|gdf|rd|wd
+4512,daily,09 TO 09 UTC,,,,rain
+4512,monthly,,,,,rain|gdf|rd|wd
+4513,daily,09 TO 09 UTC,,,,rain
+4513,monthly,,,,,rain|gdf|rd|wd
+4514,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4515,daily,09 TO 09 UTC,,,,rain
+4515,monthly,,,,,rain|gdf|rd|wd
+4519,daily,09 TO 09 UTC,,,,rain
+4519,monthly,,,,,rain|gdf|rd|wd
+4523,daily,09 TO 09 UTC,,,,rain
+4523,monthly,,,,,rain|gdf|rd|wd
+4527,daily,09 TO 09 UTC,,,,rain
+4527,monthly,,,,,rain|gdf|rd|wd
+4529,daily,09 TO 09 UTC,,,,rain
+4529,monthly,,,,,rain|gdf|rd|wd
+4531,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4531,monthly,,,,,rain|gdf|rd|wd
+4535,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4535,monthly,,,,,rain|gdf|rd|wd
+4537,daily,09 TO 09 UTC,,,,rain
+4537,monthly,,,,,rain|gdf|rd|wd
+4585,daily,09 TO 09 UTC,,,,rain
+4585,monthly,,,,,rain|gdf|rd|wd
+4602,daily,09 TO 09 UTC,,,,rain
+4602,monthly,,,,,rain|gdf|rd|wd
+4604,daily,09 TO 09 UTC,,,,rain
+4604,monthly,,,,,rain|gdf|rd|wd
+4605,daily,09 TO 09 UTC,,,,rain
+4605,monthly,,,,,rain|gdf|rd|wd
+4606,daily,09 TO 09 UTC,,,,rain
+4606,monthly,,,,,rain|gdf|rd|wd
+4611,daily,09 TO 09 UTC,,,,rain
+4611,monthly,,,,,rain|gdf|rd|wd
+4612,daily,09 TO 09 UTC,,,,rain
+4612,monthly,,,,,rain|gdf|rd|wd
+4613,daily,09 TO 09 UTC,,,,rain
+4613,monthly,,,,,rain|gdf|rd|wd
+4614,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4614,monthly,,,,,rain|gdf|rd|wd
+4615,daily,09 TO 09 UTC,,,,rain
+4615,monthly,,,,,rain|gdf|rd|wd
+4619,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4619,monthly,,,,,rain|gdf|rd|wd
+4623,daily,09 TO 09 UTC,,,,rain
+4623,monthly,,,,,rain|gdf|rd|wd
+4627,daily,09 TO 09 UTC,,,,rain
+4627,monthly,,,,,rain|gdf|rd|wd
+4629,daily,09 TO 09 UTC,,,,rain
+4629,monthly,,,,,rain|gdf|rd|wd
+4631,daily,09 TO 09 UTC,,,,rain
+4631,monthly,,,,,rain|gdf|rd|wd
+4635,daily,09 TO 09 UTC,,,,rain
+4635,monthly,,,,,rain|gdf|rd|wd
+4637,daily,09 TO 09 UTC,,,,rain
+4637,monthly,,,,,rain|gdf|rd|wd
+4685,daily,09 TO 09 UTC,,,,rain
+4685,monthly,,,,,rain|gdf|rd|wd
+4702,daily,09 TO 09 UTC,,,,rain
+4702,monthly,,,,,rain|gdf|rd|wd
+4704,daily,09 TO 09 UTC,,,,rain
+4704,monthly,,,,,rain|gdf|rd|wd
+4705,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4705,monthly,,,,,rain|gdf|rd|wd
+4706,daily,09 TO 09 UTC,,,,rain
+4706,monthly,,,,,rain|gdf|rd|wd
+4711,daily,09 TO 09 UTC,,,,rain
+4711,monthly,,,,,rain|gdf|rd|wd
+4712,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4712,monthly,,,,,rain|gdf|rd|wd
+4713,daily,09 TO 09 UTC,,,,rain
+4713,monthly,,,,,rain|gdf|rd|wd
+4714,daily,09 TO 09 UTC,,,,rain
+4714,monthly,,,,,rain|gdf|rd|wd
+4715,daily,09 TO 09 UTC,,,,rain
+4715,monthly,,,,,rain|gdf|rd|wd
+4719,daily,09 TO 09 UTC,,,,rain
+4719,monthly,,,,,rain|gdf|rd|wd
+4723,daily,09 TO 09 UTC,,,,rain
+4723,monthly,,,,,rain|gdf|rd|wd
+4727,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4727,monthly,,,,,rain|gdf|rd|wd
+4729,daily,09 TO 09 UTC,,,,rain
+4729,monthly,,,,,rain|gdf|rd|wd
+4731,daily,09 TO 09 UTC,,,,rain
+4731,monthly,,,,,rain|gdf|rd|wd
+4735,daily,09 TO 09 UTC,,,,rain
+4737,daily,09 TO 09 UTC,,,,rain
+4737,monthly,,,,,rain|gdf|rd|wd
+4785,daily,09 TO 09 UTC,,,,rain
+4785,monthly,,,,,rain|gdf|rd|wd
+4802,daily,09 TO 09 UTC,,,,rain
+4802,monthly,,,,,rain|gdf|rd|wd
+4804,daily,09 TO 09 UTC,,,,rain
+4804,monthly,,,,,rain|gdf|rd|wd
+4805,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4806,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4806,monthly,,,,,rain|gdf|rd|wd
+4811,daily,09 TO 09 UTC,,,,rain
+4811,monthly,,,,,rain|gdf|rd|wd
+4812,daily,09 TO 09 UTC,,,,rain
+4812,monthly,,,,,rain|gdf|rd|wd
+4813,daily,09 TO 09 UTC,,,,rain
+4813,monthly,,,,,rain|gdf|rd|wd
+4814,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4814,monthly,,,,,rain|gdf|rd|wd
+4815,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4815,monthly,,,,,rain|gdf|rd|wd
+4819,daily,09 TO 09 UTC,,,,rain
+4819,monthly,,,,,rain|gdf|rd|wd
+4823,daily,09 TO 09 UTC,,,,rain
+4823,monthly,,,,,rain|gdf|rd|wd
+4827,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4827,monthly,,,,,rain|gdf|rd|wd
+4829,daily,09 TO 09 UTC,,,,rain
+4829,monthly,,,,,rain|gdf|rd|wd
+4831,daily,09 TO 09 UTC,,,,rain
+4831,monthly,,,,,rain|gdf|rd|wd
+4835,daily,09 TO 09 UTC,,,,rain
+4835,monthly,,,,,rain|gdf|rd|wd
+4837,daily,09 TO 09 UTC,,,,rain
+4837,monthly,,,,,rain|gdf|rd|wd
+4885,daily,09 TO 09 UTC,,,,rain
+4885,monthly,,,,,rain|gdf|rd|wd
+4902,daily,09 TO 09 UTC,,,,rain
+4902,monthly,,,,,rain|gdf|rd|wd
+4904,daily,09 TO 09 UTC,,,,rain
+4904,monthly,,,,,rain|gdf|rd|wd
+4905,daily,09 TO 09 UTC,,,,rain
+4905,monthly,,,,,rain|gdf|rd|wd
+4906,daily,09 TO 09 UTC,,,,rain
+4906,monthly,,,,,rain|gdf|rd|wd
+4911,daily,09 TO 09 UTC,,,,rain
+4911,monthly,,,,,rain|gdf|rd|wd
+4912,daily,09 TO 09 UTC,,,,rain
+4912,monthly,,,,,rain|gdf|rd|wd
+4913,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4914,daily,09 TO 09 UTC,,,,rain
+4914,monthly,,,,,rain|gdf|rd|wd
+4915,daily,09 TO 09 UTC,,,,rain
+4915,monthly,,,,,rain|gdf|rd|wd
+4919,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+4919,daily,00 TO 00 UTC,,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|soil|pe|evap|smd_wd|smd_md|smd_pd|glorad
+4923,daily,09 TO 09 UTC,,,,rain
+4923,monthly,,,,,rain|gdf|rd|wd
+4927,daily,09 TO 09 UTC,,,,rain
+4927,monthly,,,,,rain|gdf|rd|wd
+4929,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+4929,monthly,,,,,rain|gdf|rd|wd
+4931,daily,09 TO 09 UTC,,,,rain
+4931,monthly,,,,,rain|gdf|rd|wd
+4935,hourly,,,,,rain|temp|wetb|dewpt|vappr|rhum|msl|wdsp|wddir|ww|w|sun|vis|clht|clamt
+4935,daily,00 TO 00 UTC,09:01 previous day to 09:00 UTC,mean,,maxtp|mintp|gmin|rain|cbl|wdsp|hm|ddhm|hg|sun|dos|soil|pe|evap|smd_wd|smd_md|smd_pd
+4935,monthly,,,,,meant|maxtp|mintp|mnmax|mnmin|rain|gmin|wdsp|maxgt|sun
+4937,daily,09 TO 09 UTC,,,,rain
+4937,monthly,,,,,rain|gdf|rd|wd
+4985,daily,09 TO 09 UTC,,,,rain
+4985,monthly,,,,,rain|gdf|rd|wd
+5002,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5002,monthly,,,,,rain|gdf|rd|wd
+5004,daily,09 TO 09 UTC,,,,rain
+5004,monthly,,,,,rain|gdf|rd|wd
+5005,daily,09 TO 09 UTC,,,,rain
+5006,daily,09 TO 09 UTC,,,,rain
+5011,daily,09 TO 09 UTC,,,,rain
+5011,monthly,,,,,rain|gdf|rd|wd
+5012,daily,09 TO 09 UTC,,,,rain
+5012,monthly,,,,,rain|gdf|rd|wd
+5013,daily,09 TO 09 UTC,,,,rain
+5013,monthly,,,,,rain|gdf|rd|wd
+5014,daily,09 TO 09 UTC,,,,rain
+5014,monthly,,,,,rain|gdf|rd|wd
+5015,daily,09 TO 09 UTC,,,,rain
+5015,monthly,,,,,rain|gdf|rd|wd
+5019,daily,09 TO 09 UTC,,,,rain
+5019,monthly,,,,,rain|gdf|rd|wd
+5023,daily,09 TO 09 UTC,,,,rain
+5023,monthly,,,,,rain|gdf|rd|wd
+5027,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5027,monthly,,,,,rain|gdf|rd|wd
+5029,daily,09 TO 09 UTC,,,,rain
+5029,monthly,,,,,rain|gdf|rd|wd
+5031,daily,09 TO 09 UTC,,,,rain
+5031,monthly,,,,,rain|gdf|rd|wd
+5035,daily,09 TO 09 UTC,,,,rain
+5035,monthly,,,,,rain|gdf|rd|wd
+5037,daily,09 TO 09 UTC,,,,rain
+5037,monthly,,,,,rain|gdf|rd|wd
+5085,daily,09 TO 09 UTC,,,,rain
+5085,monthly,,,,,rain|gdf|rd|wd
+5102,daily,09 TO 09 UTC,,,,rain
+5102,monthly,,,,,rain|gdf|rd|wd
+5104,daily,09 TO 09 UTC,,,,rain
+5104,monthly,,,,,rain|gdf|rd|wd
+5105,daily,09 TO 09 UTC,,,,rain
+5105,monthly,,,,,rain|gdf|rd|wd
+5106,daily,09 TO 09 UTC,,,,rain
+5106,monthly,,,,,rain|gdf|rd|wd
+5111,daily,09 TO 09 UTC,,,,rain
+5111,monthly,,,,,rain|gdf|rd|wd
+5112,daily,09 TO 09 UTC,,,,rain
+5112,monthly,,,,,rain|gdf|rd|wd
+5113,daily,09 TO 09 UTC,,,,rain
+5113,monthly,,,,,rain|gdf|rd|wd
+5114,daily,09 TO 09 UTC,,,,rain
+5114,monthly,,,,,rain|gdf|rd|wd
+5115,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5115,monthly,,,,,rain|gdf|rd|wd
+5119,daily,09 TO 09 UTC,,,,rain
+5119,monthly,,,,,rain|gdf|rd|wd
+5123,daily,09 TO 09 UTC,,,,rain
+5123,monthly,,,,,rain|gdf|rd|wd
+5127,daily,09 TO 09 UTC,,,,rain
+5127,monthly,,,,,rain|gdf|rd|wd
+5129,daily,09 TO 09 UTC,,,,rain
+5129,monthly,,,,,rain|gdf|rd|wd
+5131,daily,09 TO 09 UTC,,,,rain
+5131,monthly,,,,,rain|gdf|rd|wd
+5135,daily,09 TO 09 UTC,,,,rain
+5135,monthly,,,,,rain|gdf|rd|wd
+5137,daily,09 TO 09 UTC,,,,rain
+5137,monthly,,,,,rain|gdf|rd|wd
+5185,daily,09 TO 09 UTC,,,,rain
+5185,monthly,,,,,rain|gdf|rd|wd
+5202,daily,09 TO 09 UTC,,,,rain
+5204,daily,09 TO 09 UTC,,,,rain
+5204,monthly,,,,,rain|gdf|rd|wd
+5205,daily,09 TO 09 UTC,,,,rain
+5206,daily,09 TO 09 UTC,,,,rain
+5206,monthly,,,,,rain|gdf|rd|wd
+5211,daily,09 TO 09 UTC,,,,rain
+5211,monthly,,,,,rain|gdf|rd|wd
+5212,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5212,monthly,,,,,rain|gdf|rd|wd
+5213,daily,09 TO 09 UTC,,,,rain
+5213,monthly,,,,,rain|gdf|rd|wd
+5214,daily,09 TO 09 UTC,,,,rain
+5214,monthly,,,,,rain|gdf|rd|wd
+5215,daily,09 TO 09 UTC,,,,rain
+5215,monthly,,,,,rain|gdf|rd|wd
+5219,daily,09 TO 09 UTC,,,,rain
+5219,monthly,,,,,rain|gdf|rd|wd
+5223,daily,09 TO 09 UTC,,,,rain
+5223,monthly,,,,,rain|gdf|rd|wd
+5227,daily,09 TO 09 UTC,,,,rain
+5227,monthly,,,,,rain|gdf|rd|wd
+5229,daily,09 TO 09 UTC,,,,rain
+5229,monthly,,,,,rain|gdf|rd|wd
+5231,daily,09 TO 09 UTC,,,,rain
+5231,monthly,,,,,rain|gdf|rd|wd
+5235,daily,09 TO 09 UTC,,,,rain
+5235,monthly,,,,,rain|gdf|rd|wd
+5285,daily,09 TO 09 UTC,,,,rain
+5285,monthly,,,,,rain|gdf|rd|wd
+5302,daily,09 TO 09 UTC,,,,rain
+5302,monthly,,,,,rain|gdf|rd|wd
+5304,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5304,monthly,,,,,rain|gdf|rd|wd
+5305,daily,09 TO 09 UTC,,,,rain
+5305,monthly,,,,,rain|gdf|rd|wd
+5306,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5306,monthly,,,,,rain|gdf|rd|wd
+5311,daily,09 TO 09 UTC,,,,rain
+5311,monthly,,,,,rain|gdf|rd|wd
+5312,daily,09 TO 09 UTC,,,,rain
+5312,monthly,,,,,rain|gdf|rd|wd
+5313,daily,09 TO 09 UTC,,,,rain
+5313,monthly,,,,,rain|gdf|rd|wd
+5314,daily,09 TO 09 UTC,,,,rain
+5314,monthly,,,,,rain|gdf|rd|wd
+5315,daily,09 TO 09 UTC,,,,rain
+5315,monthly,,,,,rain|gdf|rd|wd
+5319,daily,09 TO 09 UTC,,,,rain
+5319,monthly,,,,,rain|gdf|rd|wd
+5323,daily,09 TO 09 UTC,,,,rain
+5323,monthly,,,,,rain|gdf|rd|wd
+5327,daily,09 TO 09 UTC,,,,rain
+5327,monthly,,,,,rain|gdf|rd|wd
+5329,daily,09 TO 09 UTC,,,,rain
+5329,monthly,,,,,rain|gdf|rd|wd
+5331,daily,09 TO 09 UTC,,,,rain
+5335,daily,09 TO 09 UTC,,,,rain
+5335,monthly,,,,,rain|gdf|rd|wd
+5337,daily,09 TO 09 UTC,,,,rain
+5337,monthly,,,,,rain|gdf|rd|wd
+5385,daily,09 TO 09 UTC,,,,rain
+5385,monthly,,,,,rain|gdf|rd|wd
+5402,daily,09 TO 09 UTC,,,,rain
+5402,monthly,,,,,rain|gdf|rd|wd
+5404,daily,09 TO 09 UTC,,,,rain
+5404,monthly,,,,,rain|gdf|rd|wd
+5405,daily,09 TO 09 UTC,,,,rain
+5405,monthly,,,,,rain|gdf|rd|wd
+5406,daily,09 TO 09 UTC,,,,rain
+5406,monthly,,,,,rain|gdf|rd|wd
+5411,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5411,monthly,,,,,rain|gdf|rd|wd
+5412,daily,09 TO 09 UTC,,,,rain
+5412,monthly,,,,,rain|gdf|rd|wd
+5413,daily,09 TO 09 UTC,,,,rain
+5414,daily,09 TO 09 UTC,,,,rain
+5414,monthly,,,,,rain|gdf|rd|wd
+5415,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5415,monthly,,,,,rain|gdf|rd|wd
+5419,daily,09 TO 09 UTC,,,,rain
+5419,monthly,,,,,rain|gdf|rd|wd
+5423,daily,09 TO 09 UTC,,,,rain
+5423,monthly,,,,,rain|gdf|rd|wd
+5427,daily,09 TO 09 UTC,,,,rain
+5427,monthly,,,,,rain|gdf|rd|wd
+5429,daily,09 TO 09 UTC,,,,rain
+5429,monthly,,,,,rain|gdf|rd|wd
+5431,daily,09 TO 09 UTC,,,,rain
+5431,monthly,,,,,rain|gdf|rd|wd
+5435,daily,09 TO 09 UTC,,,,rain
+5435,monthly,,,,,rain|gdf|rd|wd
+5437,daily,09 TO 09 UTC,,,,rain
+5437,monthly,,,,,rain|gdf|rd|wd
+5485,daily,09 TO 09 UTC,,,,rain
+5485,monthly,,,,,rain|gdf|rd|wd
+5502,daily,09 TO 09 UTC,,,,rain
+5502,monthly,,,,,rain|gdf|rd|wd
+5504,daily,09 TO 09 UTC,,,,rain
+5504,monthly,,,,,rain|gdf|rd|wd
+5506,daily,09 TO 09 UTC,,,,rain
+5506,monthly,,,,,rain|gdf|rd|wd
+5511,daily,09 TO 09 UTC,,,,rain
+5511,monthly,,,,,rain|gdf|rd|wd
+5512,daily,09 TO 09 UTC,,,,rain
+5512,monthly,,,,,rain|gdf|rd|wd
+5513,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5513,monthly,,,,,rain|gdf|rd|wd
+5514,daily,09 TO 09 UTC,,,,rain
+5514,monthly,,,,,rain|gdf|rd|wd
+5515,daily,09 TO 09 UTC,,,,rain
+5515,monthly,,,,,rain|gdf|rd|wd
+5519,daily,09 TO 09 UTC,,,,rain
+5519,monthly,,,,,rain|gdf|rd|wd
+5523,daily,09 TO 09 UTC,,,,rain
+5523,monthly,,,,,rain|gdf|rd|wd
+5527,daily,09 TO 09 UTC,,,,rain
+5527,monthly,,,,,rain|gdf|rd|wd
+5529,daily,09 TO 09 UTC,,,,rain
+5529,monthly,,,,,rain|gdf|rd|wd
+5531,daily,09 TO 09 UTC,,,,rain
+5535,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5535,monthly,,,,,rain|gdf|rd|wd
+5537,daily,09 TO 09 UTC,,,,rain
+5537,monthly,,,,,rain|gdf|rd|wd
+5585,daily,09 TO 09 UTC,,,,rain
+5585,monthly,,,,,rain|gdf|rd|wd
+5602,daily,09 TO 09 UTC,,,,rain
+5602,monthly,,,,,rain|gdf|rd|wd
+5604,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5604,monthly,,,,,rain|gdf|rd|wd
+5606,daily,09 TO 09 UTC,,,,rain
+5606,monthly,,,,,rain|gdf|rd|wd
+5611,daily,09 TO 09 UTC,,,,rain
+5611,monthly,,,,,rain|gdf|rd|wd
+5612,daily,09 TO 09 UTC,,,,rain
+5612,monthly,,,,,rain|gdf|rd|wd
+5613,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5613,monthly,,,,,rain|gdf|rd|wd
+5614,daily,09 TO 09 UTC,,,,rain
+5614,monthly,,,,,rain|gdf|rd|wd
+5615,daily,09 TO 09 UTC,,,,rain
+5615,monthly,,,,,rain|gdf|rd|wd
+5619,daily,09 TO 09 UTC,,,,rain
+5619,monthly,,,,,rain|gdf|rd|wd
+5623,daily,09 TO 09 UTC,,,,rain
+5623,monthly,,,,,rain|gdf|rd|wd
+5627,daily,09 TO 09 UTC,,,,rain
+5627,monthly,,,,,rain|gdf|rd|wd
+5629,daily,09 TO 09 UTC,,,,rain
+5629,monthly,,,,,rain|gdf|rd|wd
+5631,daily,09 TO 09 UTC,,,,rain
+5631,monthly,,,,,rain|gdf|rd|wd
+5635,daily,09 TO 09 UTC,,,,rain
+5637,daily,09 TO 09 UTC,,,,rain
+5637,monthly,,,,,rain|gdf|rd|wd
+5685,daily,09 TO 09 UTC,,,,rain
+5702,daily,09 TO 09 UTC,,,,rain
+5702,monthly,,,,,rain|gdf|rd|wd
+5704,daily,09 TO 09 UTC,,,,rain
+5704,monthly,,,,,rain|gdf|rd|wd
+5706,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5711,daily,09 TO 09 UTC,,,,rain
+5711,monthly,,,,,rain|gdf|rd|wd
+5712,daily,09 TO 09 UTC,,,,rain
+5712,monthly,,,,,rain|gdf|rd|wd
+5713,daily,09 TO 09 UTC,,,,rain
+5714,daily,09 TO 09 UTC,,,,rain
+5715,daily,09 TO 09 UTC,,,,rain
+5715,monthly,,,,,rain|gdf|rd|wd
+5719,daily,09 TO 09 UTC,,,,rain
+5719,monthly,,,,,rain|gdf|rd|wd
+5723,daily,09 TO 09 UTC,,,,rain
+5723,monthly,,,,,rain|gdf|rd|wd
+5727,daily,09 TO 09 UTC,,,,rain
+5727,monthly,,,,,rain|gdf|rd|wd
+5729,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5729,monthly,,,,,rain|gdf|rd|wd
+5731,daily,09 TO 09 UTC,,,,rain
+5731,monthly,,,,,rain|gdf|rd|wd
+5735,daily,09 TO 09 UTC,,,,rain
+5735,monthly,,,,,rain|gdf|rd|wd
+5737,daily,09 TO 09 UTC,,,,rain
+5737,monthly,,,,,rain|gdf|rd|wd
+5785,daily,09 TO 09 UTC,,,,rain
+5785,monthly,,,,,rain|gdf|rd|wd
+5802,daily,09 TO 09 UTC,,,,rain
+5804,daily,09 TO 09 UTC,,,,rain
+5804,monthly,,,,,rain|gdf|rd|wd
+5806,daily,09 TO 09 UTC,,,,rain
+5806,monthly,,,,,rain|gdf|rd|wd
+5811,daily,09 TO 09 UTC,,,,rain
+5811,monthly,,,,,rain|gdf|rd|wd
+5812,monthly,,,,,rain|gdf|rd|wd
+5814,daily,09 TO 09 UTC,,,,rain
+5814,monthly,,,,,rain|gdf|rd|wd
+5815,daily,09 TO 09 UTC,,,,rain
+5815,monthly,,,,,rain|gdf|rd|wd
+5819,daily,09 TO 09 UTC,,,,rain
+5819,monthly,,,,,rain|gdf|rd|wd
+5823,daily,09 TO 09 UTC,,,,rain
+5823,monthly,,,,,rain|gdf|rd|wd
+5827,daily,09 TO 09 UTC,,,,rain
+5827,monthly,,,,,rain|gdf|rd|wd
+5829,daily,09 TO 09 UTC,,,,rain
+5829,monthly,,,,,rain|gdf|rd|wd
+5831,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5831,monthly,,,,,rain|gdf|rd|wd
+5837,daily,09 TO 09 UTC,,,,rain
+5837,monthly,,,,,rain|gdf|rd|wd
+5885,daily,09 TO 09 UTC,,,,rain
+5885,monthly,,,,,rain|gdf|rd|wd
+5902,daily,09 TO 09 UTC,,,,rain
+5904,daily,09 TO 09 UTC,,,,rain
+5904,monthly,,,,,rain|gdf|rd|wd
+5906,daily,09 TO 09 UTC,,,,rain
+5906,monthly,,,,,rain|gdf|rd|wd
+5911,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5911,monthly,,,,,rain|gdf|rd|wd
+5912,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5914,daily,09 TO 09 UTC,,,,rain
+5914,monthly,,,,,rain|gdf|rd|wd
+5915,daily,09 TO 09 UTC,,,,rain
+5919,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5923,daily,09 TO 09 UTC,,,,rain
+5923,monthly,,,,,rain|gdf|rd|wd
+5927,daily,09 TO 09 UTC,,,,rain
+5929,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5929,monthly,,,,,rain|gdf|rd|wd
+5931,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5931,monthly,,,,,rain|gdf|rd|wd
+5937,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+5937,monthly,,,,,rain|gdf|rd|wd
+5985,daily,09 TO 09 UTC,,,,rain
+6002,daily,09 TO 09 UTC,,,,rain
+6004,daily,09 TO 09 UTC,,,,rain
+6004,monthly,,,,,rain|gdf|rd|wd
+6006,daily,09 TO 09 UTC,,,,rain
+6006,monthly,,,,,rain|gdf|rd|wd
+6011,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6011,monthly,,,,,rain|gdf|rd|wd
+6012,daily,09 TO 09 UTC,,,,rain
+6012,monthly,,,,,rain|gdf|rd|wd
+6014,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6014,monthly,,,,,rain|gdf|rd|wd
+6015,daily,09 TO 09 UTC,,,,rain
+6019,daily,09 TO 09 UTC,,,,rain
+6019,monthly,,,,,rain|gdf|rd|wd
+6023,daily,09 TO 09 UTC,,,,rain
+6023,monthly,,,,,rain|gdf|rd|wd
+6027,daily,09 TO 09 UTC,,,,rain
+6027,monthly,,,,,rain|gdf|rd|wd
+6029,daily,09 TO 09 UTC,,,,rain
+6029,monthly,,,,,rain|gdf|rd|wd
+6031,daily,09 TO 09 UTC,,,,rain
+6031,monthly,,,,,rain|gdf|rd|wd
+6037,daily,09 TO 09 UTC,,,,rain
+6037,monthly,,,,,rain|gdf|rd|wd
+6085,daily,09 TO 09 UTC,,,,rain
+6102,daily,09 TO 09 UTC,,,,rain
+6104,daily,09 TO 09 UTC,,,,rain
+6104,monthly,,,,,rain|gdf|rd|wd
+6106,daily,09 TO 09 UTC,,,,rain
+6106,monthly,,,,,rain|gdf|rd|wd
+6111,daily,09 TO 09 UTC,,,,rain
+6111,monthly,,,,,rain|gdf|rd|wd
+6112,daily,09 TO 09 UTC,,,,rain
+6112,monthly,,,,,rain|gdf|rd|wd
+6114,daily,09 TO 09 UTC,,,,rain
+6114,monthly,,,,,rain|gdf|rd|wd
+6115,daily,09 TO 09 UTC,,,,rain
+6119,daily,09 TO 09 UTC,,,,rain
+6119,monthly,,,,,rain|gdf|rd|wd
+6123,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6123,monthly,,,,,rain|gdf|rd|wd
+6127,daily,09 TO 09 UTC,,,,rain
+6129,daily,09 TO 09 UTC,,,,rain
+6129,monthly,,,,,rain|gdf|rd|wd
+6131,daily,09 TO 09 UTC,,,,rain
+6131,monthly,,,,,rain|gdf|rd|wd
+6137,daily,09 TO 09 UTC,,,,rain
+6137,monthly,,,,,rain|gdf|rd|wd
+6185,daily,09 TO 09 UTC,,,,rain
+6202,daily,09 TO 09 UTC,,,,rain
+6202,monthly,,,,,rain|gdf|rd|wd
+6204,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6204,monthly,,,,,rain|gdf|rd|wd
+6206,daily,09 TO 09 UTC,,,,rain
+6206,monthly,,,,,rain|gdf|rd|wd
+6211,daily,09 TO 09 UTC,,,,rain
+6211,monthly,,,,,rain|gdf|rd|wd
+6212,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6212,monthly,,,,,rain|gdf|rd|wd
+6214,daily,09 TO 09 UTC,,,,rain
+6214,monthly,,,,,rain|gdf|rd|wd
+6215,daily,09 TO 09 UTC,,,,rain
+6219,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6219,monthly,,,,,rain|gdf|rd|wd
+6223,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6223,monthly,,,,,rain|gdf|rd|wd
+6227,daily,09 TO 09 UTC,,,,rain
+6229,daily,09 TO 09 UTC,,,,rain
+6229,monthly,,,,,rain|gdf|rd|wd
+6237,daily,09 TO 09 UTC,,,,rain
+6237,monthly,,,,,rain|gdf|rd|wd
+6285,daily,09 TO 09 UTC,,,,rain
+6304,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6304,monthly,,,,,rain|gdf|rd|wd
+6306,daily,09 TO 09 UTC,,,,rain
+6306,monthly,,,,,rain|gdf|rd|wd
+6311,daily,09 TO 09 UTC,,,,rain
+6311,monthly,,,,,rain|gdf|rd|wd
+6312,daily,09 TO 09 UTC,,,,rain
+6312,monthly,,,,,rain|gdf|rd|wd
+6314,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6314,monthly,,,,,rain|gdf|rd|wd
+6315,daily,09 TO 09 UTC,,,,rain
+6319,daily,09 TO 09 UTC,,,,rain
+6319,monthly,,,,,rain|gdf|rd|wd
+6323,daily,09 TO 09 UTC,,,,rain
+6323,monthly,,,,,rain|gdf|rd|wd
+6327,daily,09 TO 09 UTC,,,,rain
+6327,monthly,,,,,rain|gdf|rd|wd
+6329,daily,09 TO 09 UTC,,,,rain
+6329,monthly,,,,,rain|gdf|rd|wd
+6337,daily,09 TO 09 UTC,,,,rain
+6337,monthly,,,,,rain|gdf|rd|wd
+6385,daily,09 TO 09 UTC,,,,rain
+6385,monthly,,,,,rain|gdf|rd|wd
+6404,daily,09 TO 09 UTC,,,,rain
+6404,monthly,,,,,rain|gdf|rd|wd
+6406,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6406,monthly,,,,,rain|gdf|rd|wd
+6411,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6412,daily,09 TO 09 UTC,,,,rain
+6412,monthly,,,,,rain|gdf|rd|wd
+6414,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6414,monthly,,,,,rain|gdf|rd|wd
+6415,daily,09 TO 09 UTC,,,,rain
+6419,daily,09 TO 09 UTC,,,,rain
+6419,monthly,,,,,rain|gdf|rd|wd
+6423,daily,09 TO 09 UTC,,,,rain
+6423,monthly,,,,,rain|gdf|rd|wd
+6427,daily,09 TO 09 UTC,,,,rain
+6427,monthly,,,,,rain|gdf|rd|wd
+6429,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6429,monthly,,,,,rain|gdf|rd|wd
+6437,daily,09 TO 09 UTC,,,,rain
+6437,monthly,,,,,rain|gdf|rd|wd
+6485,daily,09 TO 09 UTC,,,,rain
+6485,monthly,,,,,rain|gdf|rd|wd
+6504,daily,09 TO 09 UTC,,,,rain
+6504,monthly,,,,,rain|gdf|rd|wd
+6506,daily,09 TO 09 UTC,,,,rain
+6506,monthly,,,,,rain|gdf|rd|wd
+6511,daily,09 TO 09 UTC,,,,rain
+6511,monthly,,,,,rain|gdf|rd|wd
+6512,daily,09 TO 09 UTC,,,,rain
+6512,monthly,,,,,rain|gdf|rd|wd
+6514,daily,09 TO 09 UTC,,,,rain
+6514,monthly,,,,,rain|gdf|rd|wd
+6519,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6519,monthly,,,,,rain|gdf|rd|wd
+6523,daily,09 TO 09 UTC,,,,rain
+6523,monthly,,,,,rain|gdf|rd|wd
+6529,daily,09 TO 09 UTC,,,,rain
+6529,monthly,,,,,rain|gdf|rd|wd
+6537,daily,09 TO 09 UTC,,,,rain
+6537,monthly,,,,,rain|gdf|rd|wd
+6585,daily,09 TO 09 UTC,,,,rain
+6585,monthly,,,,,rain|gdf|rd|wd
+6604,daily,09 TO 09 UTC,,,,rain
+6604,monthly,,,,,rain|gdf|rd|wd
+6606,daily,09 TO 09 UTC,,,,rain
+6606,monthly,,,,,rain|gdf|rd|wd
+6611,daily,09 TO 09 UTC,,,,rain
+6611,monthly,,,,,rain|gdf|rd|wd
+6612,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6612,monthly,,,,,rain|gdf|rd|wd
+6614,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6614,monthly,,,,,rain|gdf|rd|wd
+6619,daily,09 TO 09 UTC,,,,rain
+6619,monthly,,,,,rain|gdf|rd|wd
+6623,daily,09 TO 09 UTC,,,,rain
+6623,monthly,,,,,rain|gdf|rd|wd
+6629,daily,09 TO 09 UTC,,,,rain
+6629,monthly,,,,,rain|gdf|rd|wd
+6637,daily,09 TO 09 UTC,,,,rain
+6637,monthly,,,,,rain|gdf|rd|wd
+6685,daily,09 TO 09 UTC,,,,rain
+6685,monthly,,,,,rain|gdf|rd|wd
+6704,daily,09 TO 09 UTC,,,,rain
+6704,monthly,,,,,rain|gdf|rd|wd
+6706,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6706,monthly,,,,,rain|gdf|rd|wd
+6711,daily,09 TO 09 UTC,,,,rain
+6711,monthly,,,,,rain|gdf|rd|wd
+6712,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6712,monthly,,,,,rain|gdf|rd|wd
+6714,daily,09 TO 09 UTC,,,,rain
+6719,daily,09 TO 09 UTC,,,,rain
+6719,monthly,,,,,rain|gdf|rd|wd
+6729,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6729,monthly,,,,,rain|gdf|rd|wd
+6737,daily,09 TO 09 UTC,,,,rain
+6785,daily,09 TO 09 UTC,,,,rain
+6785,monthly,,,,,rain|gdf|rd|wd
+6804,daily,09 TO 09 UTC,,,,rain
+6804,monthly,,,,,rain|gdf|rd|wd
+6806,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+6806,monthly,,,,,rain|gdf|rd|wd
+6811,daily,09 TO 09 UTC,,,,rain
+6812,daily,09 TO 09 UTC,,,,rain
+6812,monthly,,,,,rain|gdf|rd|wd
+6814,daily,09 TO 09 UTC,,,,rain
+6814,monthly,,,,,rain|gdf|rd|wd
+6819,daily,09 TO 09 UTC,,,,rain
+6819,monthly,,,,,rain|gdf|rd|wd
+6823,daily,09 TO 09 UTC,,,,rain
+6823,monthly,,,,,rain|gdf|rd|wd
+6829,daily,09 TO 09 UTC,,,,rain
+6829,monthly,,,,,rain|gdf|rd|wd
+6837,daily,09 TO 09 UTC,,,,rain
+6885,daily,09 TO 09 UTC,,,,rain
+6885,monthly,,,,,rain|gdf|rd|wd
+6904,daily,09 TO 09 UTC,,,,rain
+6904,monthly,,,,,rain|gdf|rd|wd
+6906,daily,09 TO 09 UTC,,,,rain
+6906,monthly,,,,,rain|gdf|rd|wd
+6911,daily,09 TO 09 UTC,,,,rain
+6912,daily,09 TO 09 UTC,,,,rain
+6912,monthly,,,,,rain|gdf|rd|wd
+6914,daily,09 TO 09 UTC,,,,rain
+6914,monthly,,,,,rain|gdf|rd|wd
+6919,daily,09 TO 09 UTC,,,,rain
+6919,monthly,,,,,rain|gdf|rd|wd
+6923,daily,09 TO 09 UTC,,,,rain
+6923,monthly,,,,,rain|gdf|rd|wd
+6929,daily,09 TO 09 UTC,,,,rain
+6929,monthly,,,,,rain|gdf|rd|wd
+6985,daily,09 TO 09 UTC,,,,rain
+6985,monthly,,,,,rain|gdf|rd|wd
+7004,daily,09 TO 09 UTC,,,,rain
+7004,monthly,,,,,rain|gdf|rd|wd
+7006,daily,09 TO 09 UTC,,,,rain
+7006,monthly,,,,,rain|gdf|rd|wd
+7011,daily,09 TO 09 UTC,,,,rain
+7011,monthly,,,,,rain|gdf|rd|wd
+7014,daily,09 TO 09 UTC,,,,rain
+7014,monthly,,,,,rain|gdf|rd|wd
+7019,daily,09 TO 09 UTC,,,,rain
+7019,monthly,,,,,rain|gdf|rd|wd
+7023,daily,09 TO 09 UTC,,,,rain
+7023,monthly,,,,,rain|gdf|rd|wd
+7029,daily,09 TO 09 UTC,,,,rain
+7029,monthly,,,,,rain|gdf|rd|wd
+7104,daily,09 TO 09 UTC,,,,rain
+7104,monthly,,,,,rain|gdf|rd|wd
+7106,daily,09 TO 09 UTC,,,,rain
+7106,monthly,,,,,rain|gdf|rd|wd
+7111,daily,09 TO 09 UTC,,,,rain
+7111,monthly,,,,,rain|gdf|rd|wd
+7112,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+7112,monthly,,,,,rain|gdf|rd|wd
+7114,daily,09 TO 09 UTC,,,,rain
+7114,monthly,,,,,rain|gdf|rd|wd
+7119,daily,09 TO 09 UTC,,,,rain
+7123,daily,09 TO 09 UTC,,,,rain
+7123,monthly,,,,,rain|gdf|rd|wd
+7129,daily,09 TO 09 UTC,,,,rain
+7129,monthly,,,,,rain|gdf|rd|wd
+7204,daily,09 TO 09 UTC,,,,rain
+7204,monthly,,,,,rain|gdf|rd|wd
+7206,daily,09 TO 09 UTC,,,,rain
+7206,monthly,,,,,rain|gdf|rd|wd
+7212,daily,09 TO 09 UTC,,,,rain
+7212,monthly,,,,,rain|gdf|rd|wd
+7214,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+7214,monthly,,,,,rain|gdf|rd|wd
+7219,daily,09 TO 09 UTC,,,,rain
+7223,daily,09 TO 09 UTC,,,,rain
+7223,monthly,,,,,rain|gdf|rd|wd
+7229,daily,09 TO 09 UTC,,,,rain
+7229,monthly,,,,,rain|gdf|rd|wd
+7304,daily,09 TO 09 UTC,,,,rain
+7304,monthly,,,,,rain|gdf|rd|wd
+7306,daily,09 TO 09 UTC,,,,rain
+7306,monthly,,,,,rain|gdf|rd|wd
+7312,daily,09 TO 09 UTC,,,,rain
+7312,monthly,,,,,rain|gdf|rd|wd
+7314,daily,09 TO 09 UTC,,,,rain
+7314,monthly,,,,,rain|gdf|rd|wd
+7319,daily,09 TO 09 UTC,,,,rain
+7323,daily,09 TO 09 UTC,,,,rain
+7323,monthly,,,,,rain|gdf|rd|wd
+7329,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+7329,monthly,,,,,rain|gdf|rd|wd
+7385,daily,09 TO 09 UTC,,,,rain
+7385,monthly,,,,,rain|gdf|rd|wd
+7406,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+7406,monthly,,,,,rain|gdf|rd|wd
+7412,daily,09 TO 09 UTC,,,,rain
+7414,daily,09 TO 09 UTC,,,,rain
+7419,daily,09 TO 09 UTC,,,,rain
+7423,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+7423,monthly,,,,,rain|gdf|rd|wd
+7429,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+7429,monthly,,,,,rain|gdf|rd|wd
+7485,daily,09 TO 09 UTC,,,,rain
+7485,monthly,,,,,rain|gdf|rd|wd
+7504,daily,09 TO 09 UTC,,,,rain
+7504,monthly,,,,,rain|gdf|rd|wd
+7506,daily,09 TO 09 UTC,,,,rain
+7506,monthly,,,,,rain|gdf|rd|wd
+7512,daily,09 TO 09 UTC,,,,rain
+7512,monthly,,,,,rain|gdf|rd|wd
+7514,daily,09 TO 09 UTC,,,,rain
+7519,daily,09 TO 09 UTC,,,,rain
+7523,daily,09 TO 09 UTC,,,,rain
+7529,daily,09 TO 09 UTC,,,,rain
+7529,monthly,,,,,rain|gdf|rd|wd
+7585,daily,09 TO 09 UTC,,,,rain
+7585,monthly,,,,,rain|gdf|rd|wd
+7604,daily,09 TO 09 UTC,,,,rain
+7604,monthly,,,,,rain|gdf|rd|wd
+7606,daily,09 TO 09 UTC,,,,rain
+7606,monthly,,,,,rain|gdf|rd|wd
+7612,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+7612,monthly,,,,,rain|gdf|rd|wd
+7614,daily,09 TO 09 UTC,,,,rain
+7619,daily,09 TO 09 UTC,,,,rain
+7623,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+7623,monthly,,,,,rain|gdf|rd|wd
+7685,daily,09 TO 09 UTC,,,,rain
+7685,monthly,,,,,rain|gdf|rd|wd
+7704,daily,09 TO 09 UTC,,,,rain
+7706,daily,09 TO 09 UTC,,,,rain
+7706,monthly,,,,,rain|gdf|rd|wd
+7712,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+7712,monthly,,,,,rain|gdf|rd|wd
+7719,daily,09 TO 09 UTC,,,,rain
+7719,monthly,,,,,rain|gdf|rd|wd
+7723,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+7723,monthly,,,,,rain|gdf|rd|wd
+7785,daily,09 TO 09 UTC,,,,rain
+7785,monthly,,,,,rain|gdf|rd|wd
+7804,daily,09 TO 09 UTC,,,,rain
+7806,daily,09 TO 09 UTC,,,,rain
+7806,monthly,,,,,rain|gdf|rd|wd
+7812,daily,09 TO 09 UTC,,,,rain
+7812,monthly,,,,,rain|gdf|rd|wd
+7823,daily,09 TO 09 UTC,,,,rain
+7823,monthly,,,,,rain|gdf|rd|wd
+7885,daily,09 TO 09 UTC,,,,rain
+7885,monthly,,,,,rain|gdf|rd|wd
+7904,daily,09 TO 09 UTC,,,,rain
+7906,daily,09 TO 09 UTC,,,,rain
+7906,monthly,,,,,rain|gdf|rd|wd
+7912,daily,09 TO 09 UTC,,,,rain
+7912,monthly,,,,,rain|gdf|rd|wd
+7923,daily,09 TO 09 UTC,,,,rain
+7923,monthly,,,,,rain|gdf|rd|wd
+7985,daily,09 TO 09 UTC,,,,rain
+7985,monthly,,,,,rain|gdf|rd|wd
+8004,daily,09 TO 09 UTC,,,,rain
+8006,daily,09 TO 09 UTC,,,,rain
+8006,monthly,,,,,rain|gdf|rd|wd
+8012,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+8012,monthly,,,,,rain|gdf|rd|wd
+8023,daily,09 TO 09 UTC,,,,rain
+8023,monthly,,,,,rain|gdf|rd|wd
+8085,daily,09 TO 09 UTC,,,,rain
+8085,monthly,,,,,rain|gdf|rd|wd
+8104,daily,09 TO 09 UTC,,,,rain
+8106,daily,09 TO 09 UTC,,,,rain
+8106,monthly,,,,,rain|gdf|rd|wd
+8112,daily,09 TO 09 UTC,,,,rain
+8112,monthly,,,,,rain|gdf|rd|wd
+8123,daily,09 TO 09 UTC,,,,rain
+8123,monthly,,,,,rain|gdf|rd|wd
+8185,daily,09 TO 09 UTC,,,,rain
+8185,monthly,,,,,rain|gdf|rd|wd
+8204,daily,09 TO 09 UTC,,,,rain
+8204,monthly,,,,,rain|gdf|rd|wd
+8206,daily,09 TO 09 UTC,,,,rain
+8206,monthly,,,,,rain|gdf|rd|wd
+8212,daily,09 TO 09 UTC,,,,rain
+8212,monthly,,,,,rain|gdf|rd|wd
+8223,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+8223,monthly,,,,,rain|gdf|rd|wd
+8285,daily,09 TO 09 UTC,,,,rain
+8285,monthly,,,,,rain|gdf|rd|wd
+8306,daily,09 TO 09 UTC,,,,rain
+8306,monthly,,,,,rain|gdf|rd|wd
+8312,daily,09 TO 09 UTC,,,,rain
+8312,monthly,,,,,rain|gdf|rd|wd
+8323,daily,09 TO 09 UTC,,,,rain
+8323,monthly,,,,,rain|gdf|rd|wd
+8385,daily,09 TO 09 UTC,,,,rain
+8385,monthly,,,,,rain|gdf|rd|wd
+8406,daily,09 TO 09 UTC,,,,rain
+8406,monthly,,,,,rain|gdf|rd|wd
+8412,daily,09 TO 09 UTC,,,,rain
+8412,monthly,,,,,rain|gdf|rd|wd
+8423,daily,09 TO 09 UTC,,,,rain
+8423,monthly,,,,,rain|gdf|rd|wd
+8506,daily,09 TO 09 UTC,,,,rain
+8506,monthly,,,,,rain|gdf|rd|wd
+8512,daily,09 TO 09 UTC,,,,rain
+8512,monthly,,,,,rain|gdf|rd|wd
+8523,daily,09 TO 09 UTC,,,,rain
+8523,monthly,,,,,rain|gdf|rd|wd
+8605,daily,09 TO 09 UTC,,,,rain
+8605,monthly,,,,,rain|gdf|rd|wd
+8606,daily,09 TO 09 UTC,,,,rain
+8606,monthly,,,,,rain|gdf|rd|wd
+8612,daily,09 TO 09 UTC,,,,rain
+8612,monthly,,,,,rain|gdf|rd|wd
+8623,daily,09 TO 09 UTC,,,,rain
+8623,monthly,,,,,rain|gdf|rd|wd
+8705,daily,09 TO 09 UTC,,,,rain
+8705,monthly,,,,,rain|gdf|rd|wd
+8706,daily,09 TO 09 UTC,,,,rain
+8706,monthly,,,,,rain|gdf|rd|wd
+8712,daily,09 TO 09 UTC,,,,rain
+8720,daily,09 TO 09 UTC,,,,rain
+8720,monthly,,,,,rain|gdf|rd|wd
+8723,daily,09 TO 09 UTC,,,,rain
+8723,monthly,,,,,rain|gdf|rd|wd
+8805,daily,09 TO 09 UTC,,,,rain
+8805,monthly,,,,,rain|gdf|rd|wd
+8806,daily,09 TO 09 UTC,,,,rain
+8806,monthly,,,,,rain|gdf|rd|wd
+8812,daily,09 TO 09 UTC,,,,rain
+8812,monthly,,,,,rain|gdf|rd|wd
+8820,daily,09 TO 09 UTC,,,,rain
+8820,monthly,,,,,rain|gdf|rd|wd
+8823,daily,09 TO 09 UTC,,,,rain
+8823,monthly,,,,,rain|gdf|rd|wd
+8905,daily,09 TO 09 UTC,,,,rain
+8905,monthly,,,,,rain|gdf|rd|wd
+8906,daily,09 TO 09 UTC,,,,rain
+8906,monthly,,,,,rain|gdf|rd|wd
+8912,daily,09 TO 09 UTC,,,,rain
+8912,monthly,,,,,rain|gdf|rd|wd
+8920,daily,09 TO 09 UTC,,,,rain
+8920,monthly,,,,,rain|gdf|rd|wd
+8923,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+8923,monthly,,,,,rain|gdf|rd|wd
+9005,daily,09 TO 09 UTC,,,,rain
+9005,monthly,,,,,rain|gdf|rd|wd
+9006,daily,09 TO 09 UTC,,,,rain
+9006,monthly,,,,,rain|gdf|rd|wd
+9012,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+9012,monthly,,,,,rain|gdf|rd|wd
+9020,daily,09 TO 09 UTC,,,,rain
+9020,monthly,,,,,rain|gdf|rd|wd
+9023,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+9023,monthly,,,,,rain|gdf|rd|wd
+9103,daily,09 TO 09 UTC,,,,rain
+9103,monthly,,,,,rain|gdf|rd|wd
+9105,daily,09 TO 09 UTC,,,,rain
+9105,monthly,,,,,rain|gdf|rd|wd
+9106,daily,09 TO 09 UTC,,,,rain
+9106,monthly,,,,,rain|gdf|rd|wd
+9112,daily,09 TO 09 UTC,,,,rain
+9112,monthly,,,,,rain|gdf|rd|wd
+9120,daily,09 TO 09 UTC,,,,rain
+9120,monthly,,,,,rain|gdf|rd|wd
+9123,daily,09 TO 09 UTC,,,,rain
+9123,monthly,,,,,rain|gdf|rd|wd
+9203,daily,09 TO 09 UTC,,,,rain
+9203,monthly,,,,,rain|gdf|rd|wd
+9205,daily,09 TO 09 UTC,,,,rain
+9205,monthly,,,,,rain|gdf|rd|wd
+9206,daily,09 TO 09 UTC,,,,rain
+9206,monthly,,,,,rain|gdf|rd|wd
+9212,daily,09 TO 09 UTC,,,,rain
+9212,monthly,,,,,rain|gdf|rd|wd
+9220,daily,09 TO 09 UTC,,,,rain
+9220,monthly,,,,,rain|gdf|rd|wd
+9223,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+9223,monthly,,,,,rain|gdf|rd|wd
+9303,daily,09 TO 09 UTC,,,,rain
+9303,monthly,,,,,rain|gdf|rd|wd
+9305,daily,09 TO 09 UTC,,,,rain
+9305,monthly,,,,,rain|gdf|rd|wd
+9306,daily,09 TO 09 UTC,,,,rain
+9306,monthly,,,,,rain|gdf|rd|wd
+9312,daily,09 TO 09 UTC,,,,rain
+9312,monthly,,,,,rain|gdf|rd|wd
+9320,daily,09 TO 09 UTC,,,,rain
+9320,monthly,,,,,rain|gdf|rd|wd
+9323,daily,09 TO 09 UTC,,,,rain
+9323,monthly,,,,,rain|gdf|rd|wd
+9403,daily,09 TO 09 UTC,,,,rain
+9403,monthly,,,,,rain|gdf|rd|wd
+9405,daily,09 TO 09 UTC,,,,rain
+9405,monthly,,,,,rain|gdf|rd|wd
+9406,daily,09 TO 09 UTC,,,,rain
+9406,monthly,,,,,rain|gdf|rd|wd
+9412,daily,09 TO 09 UTC,,,,rain
+9420,daily,09 TO 09 UTC,,,,rain
+9420,monthly,,,,,rain|gdf|rd|wd
+9423,daily,09 TO 09 UTC,,,,rain
+9423,monthly,,,,,rain|gdf|rd|wd
+9503,daily,09 TO 09 UTC,,,,rain
+9503,monthly,,,,,rain|gdf|rd|wd
+9505,daily,09 TO 09 UTC,,,,rain
+9505,monthly,,,,,rain|gdf|rd|wd
+9506,daily,09 TO 09 UTC,,,,rain
+9512,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+9512,monthly,,,,,rain|gdf|rd|wd
+9520,daily,09 TO 09 UTC,,,,rain
+9520,monthly,,,,,rain|gdf|rd|wd
+9523,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+9602,daily,09 TO 09 UTC,,,,rain
+9602,monthly,,,,,rain|gdf|rd|wd
+9603,daily,09 TO 09 UTC,,,,rain
+9603,monthly,,,,,rain|gdf|rd|wd
+9604,daily,09 TO 09 UTC,,,,rain
+9604,monthly,,,,,rain|gdf|rd|wd
+9605,daily,09 TO 09 UTC,,,,rain
+9605,monthly,,,,,rain|gdf|rd|wd
+9606,daily,09 TO 09 UTC,,,,rain
+9612,daily,09 TO 09 UTC,,,,rain
+9612,monthly,,,,,rain|gdf|rd|wd
+9620,daily,09 TO 09 UTC,,,,rain
+9620,monthly,,,,,rain|gdf|rd|wd
+9623,daily,09 TO 09 UTC,,,,rain
+9623,monthly,,,,,rain|gdf|rd|wd
+9640,daily,09 TO 09 UTC,,,,rain
+9640,monthly,,,,,rain|gdf|rd|wd
+9641,daily,09 TO 09 UTC,,,,rain
+9641,monthly,,,,,rain|gdf|rd|wd
+9702,daily,09 TO 09 UTC,,,,rain
+9702,monthly,,,,,rain|gdf|rd|wd
+9703,daily,09 TO 09 UTC,,,,rain
+9703,monthly,,,,,rain|gdf|rd|wd
+9704,daily,09 TO 09 UTC,,,,rain
+9704,monthly,,,,,rain|gdf|rd|wd
+9705,daily,09 TO 09 UTC,,,,rain
+9705,monthly,,,,,rain|gdf|rd|wd
+9706,daily,09 TO 09 UTC,,,,rain
+9712,daily,09 TO 09 UTC,,,,rain
+9723,daily,09 TO 09 UTC,,,,rain
+9723,monthly,,,,,rain|gdf|rd|wd
+9726,daily,09 TO 09 UTC,,,,rain
+9726,monthly,,,,,rain|gdf|rd|wd
+9740,daily,09 TO 09 UTC,,,,rain
+9740,monthly,,,,,rain|gdf|rd|wd
+9741,daily,09 TO 09 UTC,,,,rain
+9741,monthly,,,,,rain|gdf|rd|wd
+9802,daily,09 TO 09 UTC,,,,rain
+9802,monthly,,,,,rain|gdf|rd|wd
+9803,daily,09 TO 09 UTC,,,,rain
+9803,monthly,,,,,rain|gdf|rd|wd
+9804,daily,09 TO 09 UTC,,,,rain
+9804,monthly,,,,,rain|gdf|rd|wd
+9805,daily,09 TO 09 UTC,,,,rain
+9805,monthly,,,,,rain|gdf|rd|wd
+9806,daily,09 TO 09 UTC,,,,rain
+9812,daily,09 TO 09 UTC,,,,rain
+9812,monthly,,,,,rain|gdf|rd|wd
+9813,daily,09 TO 09 UTC,,,,rain
+9813,monthly,,,,,rain|gdf|rd|wd
+9815,daily,09 TO 09 UTC,,,,rain
+9815,monthly,,,,,rain|gdf|rd|wd
+9820,daily,09 TO 09 UTC,,,,rain
+9820,monthly,,,,,rain|gdf|rd|wd
+9823,daily,09 TO 09 UTC,09:00 UTC,,,rain|maxt|mint|gmin|soil
+9826,daily,09 TO 09 UTC,,,,rain
+9826,monthly,,,,,rain|gdf|rd|wd
+9827,daily,09 TO 09 UTC,,,,rain
+9840,daily,09 TO 09 UTC,,,,rain
+9840,monthly,,,,,rain|gdf|rd|wd
+9841,daily,09 TO 09 UTC,,,,rain
+9841,monthly,,,,,rain|gdf|rd|wd
+9902,daily,09 TO 09 UTC,,,,rain
+9902,monthly,,,,,rain|gdf|rd|wd
+9903,daily,09 TO 09 UTC,,,,rain
+9903,monthly,,,,,rain|gdf|rd|wd
+9904,daily,09 TO 09 UTC,,,,rain
+9904,monthly,,,,,rain|gdf|rd|wd
+9905,daily,09 TO 09 UTC,,,,rain
+9905,monthly,,,,,rain|gdf|rd|wd
+9906,daily,09 TO 09 UTC,,,,rain
+9906,monthly,,,,,rain|gdf|rd|wd
+9907,daily,09 TO 09 UTC,,,,rain
+9907,monthly,,,,,rain|gdf|rd|wd
+9912,daily,09 TO 09 UTC,,,,rain
+9912,monthly,,,,,rain|gdf|rd|wd
+9913,daily,09 TO 09 UTC,,,,rain
+9913,monthly,,,,,rain|gdf|rd|wd
+9914,daily,09 TO 09 UTC,,,,rain
+9914,monthly,,,,,rain|gdf|rd|wd
+9915,daily,09 TO 09 UTC,,,,rain
+9915,monthly,,,,,rain|gdf|rd|wd
+9917,daily,09 TO 09 UTC,,,,rain
+9917,monthly,,,,,rain|gdf|rd|wd
+9922,daily,09 TO 09 UTC,,,,rain
+9922,monthly,,,,,rain|gdf|rd|wd
+9923,daily,09 TO 09 UTC,,,,rain
+9923,monthly,,,,,rain|gdf|rd|wd
+9924,daily,09 TO 09 UTC,,,,rain
+9924,monthly,,,,,rain|gdf|rd|wd
+9926,daily,09 TO 09 UTC,,,,rain
+9926,monthly,,,,,rain|gdf|rd|wd
+9927,daily,09 TO 09 UTC,,,,rain
+9927,monthly,,,,,rain|gdf|rd|wd
+9929,daily,09 TO 09 UTC,,,,rain
+9929,monthly,,,,,rain|gdf|rd|wd
+9931,daily,09 TO 09 UTC,,,,rain
+9931,monthly,,,,,rain|gdf|rd|wd
+9933,daily,09 TO 09 UTC,,,,rain
+9933,monthly,,,,,rain|gdf|rd|wd
+9936,daily,09 TO 09 UTC,,,,rain
+9937,daily,09 TO 09 UTC,,,,rain
+9937,monthly,,,,,rain|gdf|rd|wd
+9938,daily,09 TO 09 UTC,,,,rain
+9938,monthly,,,,,rain|gdf|rd|wd
+9940,daily,09 TO 09 UTC,,,,rain
+9940,monthly,,,,,rain|gdf|rd|wd
+9941,daily,09 TO 09 UTC,,,,rain
+9941,monthly,,,,,rain|gdf|rd|wd
+9942,daily,09 TO 09 UTC,,,,rain
+10006,daily,09 TO 09 UTC,,,,rain
+10012,daily,09 TO 09 UTC,,,,rain
+10023,daily,09 TO 09 UTC,,,,rain
+10023,monthly,,,,,rain|gdf|rd|wd
+10112,daily,09 TO 09 UTC,,,,rain
+10123,daily,09 TO 09 UTC,,,,rain
+10123,monthly,,,,,rain|gdf|rd|wd
+10212,daily,09 TO 09 UTC,,,,rain
+10223,daily,09 TO 09 UTC,,,,rain
+10323,daily,09 TO 09 UTC,,,,rain
+18523,daily,09 TO 09 UTC,,,,rain
+18523,monthly,,,,,rain|gdf|rd|wd
+18623,daily,09 TO 09 UTC,,,,rain
+18623,monthly,,,,,rain|gdf|rd|wd
+18723,daily,09 TO 09 UTC,,,,rain
+18723,monthly,,,,,rain|gdf|rd|wd
+18823,daily,09 TO 09 UTC,,,,rain
+18823,monthly,,,,,rain|gdf|rd|wd
+18923,daily,09 TO 09 UTC,,,,rain
+19023,daily,09 TO 09 UTC,,,,rain
+19123,daily,09 TO 09 UTC,,,,rain
+19123,monthly,,,,,rain|gdf|rd|wd
+19223,daily,09 TO 09 UTC,,,,rain
+19223,monthly,,,,,rain|gdf|rd|wd
+19323,daily,09 TO 09 UTC,,,,rain
+19323,monthly,,,,,rain|gdf|rd|wd
+19423,daily,09 TO 09 UTC,,,,rain
+19423,monthly,,,,,rain|gdf|rd|wd
+19523,daily,09 TO 09 UTC,,,,rain
+19523,monthly,,,,,rain|gdf|rd|wd
+19623,daily,09 TO 09 UTC,,,,rain
+19623,monthly,,,,,rain|gdf|rd|wd
+19723,daily,09 TO 09 UTC,,,,rain
+19723,monthly,,,,,rain|gdf|rd|wd
+19823,daily,09 TO 09 UTC,,,,rain
+19823,monthly,,,,,rain|gdf|rd|wd
+19923,daily,09 TO 09 UTC,,,,rain
+19923,monthly,,,,,rain|gdf|rd|wd
