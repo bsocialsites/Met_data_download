@@ -1,6 +1,7 @@
 # Irish Climate Data | Met Éireann Historical Data Downloader
-![Version](https://img.shields.io/badge/Version-1.8.6-blue)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25595877.svg)](https://doi.org/10.5281/zenodo.25595877)
+![Version](https://img.shields.io/badge/Version-1.9.1-blue)
+[![Software v1.8.6 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25595877.svg)](https://doi.org/10.5281/zenodo.25595877)
+[![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25618579.svg)](https://doi.org/10.5281/zenodo.25618579)
 ![Stations](https://img.shields.io/badge/Weather_Stations-2%2C088-green)
 ![Data Source](https://img.shields.io/badge/Data_Source-Met_Éireann-darkgreen)
 ![R Script](https://img.shields.io/badge/R_Script-v5.1.0-276DC3)
@@ -47,7 +48,7 @@ If your request fails, retain the request reference and use Contact & Support to
 - **Interactive station map** for geographical station selection.
 - **2,088 weather stations**, including operational and closed stations.
 - **1-minute, 10-minute, hourly, daily and monthly** meteorological observations.
-- **Custom variable selection** based on research requirements.
+- **Station-specific variable selection** before your first download. The live file confirms the fields available.
 - **Automated data cleaning** and standardisation.
 - **Data completeness assessment** for individual weather variables.
 - **Automatic detection** of missing observations, duplicate timestamps and data gaps.
@@ -232,7 +233,17 @@ print(weather.attrs["metadata"])
 | `end_time` | `NULL` | `None` | Minute data only. UTC HH:MM on the final date, default 23:59 or 23:50. |
 | `export_excel` | `NULL` | `None` | Write a new Excel workbook in an existing folder. |
 
+## Checking units and availability
+
+The web app compares each requested file with the station reference. If a recognised live unit conflicts with the expected unit, the app withholds that measurement and explains the omission. If no selected measurements can be supplied, the request stops. Check **Variables** and **Metadata** for unverified units, source changes and unavailable selections. Verify uncertain units against the original source before conversion or analysis.
+
 ## Weather variable reference
+
+The [station field list](Met_Station_Variables.csv) covers 4,085 station and frequency combinations. The [variable dictionary](Met_Variables.csv) describes source codes, units and equivalent names. A listed field may contain gaps. The minute inventory uses November 2026 samples. Verify minute units before converting values.
+
+Daily reporting periods vary by station. Check **Metadata** before combining records. The app preserves original field names, including daily `maxt`, `mint` and `g_rad` (equivalent to `maxtp`, `mintp` and `glorad`) and monthly `maxgt` (equivalent to `mxgt`). The meaning and unit of `dos` remain unconfirmed.
+
+Monthly `gdf` is the greatest daily rainfall in mm. The counts `rd` and `wd` use daily rainfall thresholds of at least 0.2 mm and 1.0 mm respectively.
 
 The fields below are common examples. Consult the **Variables** sheet for the exact columns in your download. Wind speeds are in knots (kt). Present and past weather codes are categories.
 
@@ -406,11 +417,17 @@ The interactive station map uses coastline data from [Natural Earth](https://www
 
 ## How to cite
 
-The recommended citation for Irish Climate Data is:
+**Station metadata and variable availability**
+
+> Macartan, B. P. (2026). *Harmonised station metadata and meteorological variable availability for 2,088 weather stations in Ireland* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25618579
+
+**Software**
+
+Cite the release you used. The following DOI identifies the earlier v1.8.6 archive. For the v1.9.1 web app, record the version, web address and access date until its own DOI is available.
 
 > Macartan, B. P. (2026). *Irish Climate Data: A Research-Oriented Tool for the Extraction, Processing and Completeness Assessment of Historical Meteorological Observations in Ireland* (Version 1.8.6) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25595877
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25595877.svg)](https://doi.org/10.5281/zenodo.25595877)
+[![Software v1.8.6 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25595877.svg)](https://doi.org/10.5281/zenodo.25595877)
 
 Please also acknowledge Met Éireann as the original provider
 of the meteorological observations.
