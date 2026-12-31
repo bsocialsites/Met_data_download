@@ -4,8 +4,8 @@
 [![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25827679.svg)](https://doi.org/10.5281/zenodo.25827679)
 ![Stations](https://img.shields.io/badge/Weather_Stations-2%2C088-green)
 ![Data Source](https://img.shields.io/badge/Data_Source-Met_Éireann-darkgreen)
-![R Script](https://img.shields.io/badge/R_Script-v5.1.0-276DC3)
-![Python Script](https://img.shields.io/badge/Python_Script-v5.1.0-3776AB)
+![R Script](https://img.shields.io/badge/R_Script-v5.2.0-276DC3)
+![Python Script](https://img.shields.io/badge/Python_Script-v5.2.0-3776AB)
 ![Platform](https://img.shields.io/badge/Platform-Google_Apps_Script-orange)
 [![Data Licence](https://img.shields.io/badge/Data_Licence-CC_BY_4.0-green)](https://clidata.met.ie/cli/climate_data/showdata.php?action=data&file=Data_Licence.pdf)
 
