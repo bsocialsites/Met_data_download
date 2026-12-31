@@ -150,12 +150,12 @@ print(matches[["Station Number", "Station Name", "Opening Year"]])
 
 ## Download observations with the Version 5.1.0 scripts
 
-The Version 5.1.0 scripts are available directly from this repository.
+The Version 5.2.0 scripts are available directly from this repository.
 
 | Language | Script | Version |
 |---|---|---|
-| R | [Download R Script](download_met_data_v5.R) | 5.1.0 |
-| Python | [Download Python Script](download_met_data.py) | 5.1.0 |
+| R | [Download R Script](download_met_data_v5.R) | 5.2.0 |
+| Python | [Download Python Script](download_met_data.py) | 5.2.0 |
 
 Download the appropriate script and save it in your working directory
 before running the examples below.
