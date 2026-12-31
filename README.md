@@ -1,5 +1,5 @@
 # Irish Climate Data | Met Éireann Historical Data Downloader
-![Version](https://img.shields.io/badge/Version-1.9.1-blue)
+![Version](https://img.shields.io/badge/Version-1.9.4-blue)
 [![Software v1.8.6 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25595877.svg)](https://doi.org/10.5281/zenodo.25595877)
 [![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25827679.svg)](https://doi.org/10.5281/zenodo.25827679)
 ![Stations](https://img.shields.io/badge/Weather_Stations-2%2C088-green)
@@ -239,6 +239,8 @@ The web app compares each requested file with the station reference. If a recogn
 
 ## Weather variable reference
 
+The [coverage table](Met_Station_Coverage.csv) reports the first and last readable dates for each station and frequency. Select **Find stations by study period** to match any overlap or both endpoints. These ranges can include gaps. The November 2026 minute sample cannot establish historical availability. Use **All listed files** and **Refresh availability** to check for updates to files that were empty at the audit.
+
 The [station field list](Met_Station_Variables.csv) covers 4,085 station and frequency combinations. The [variable dictionary](Met_Variables.csv) describes source codes, units and equivalent names. A listed field may contain gaps. The minute inventory uses November 2026 samples. Verify minute units before converting values.
 
 Daily reporting periods vary by station. Check **Metadata** before combining records. The app preserves original field names, including daily `maxt`, `mint` and `g_rad` (equivalent to `maxtp`, `mintp` and `glorad`) and monthly `maxgt` (equivalent to `mxgt`). The meaning and unit of `dos` remain unconfirmed.
@@ -419,11 +421,11 @@ The interactive station map uses coastline data from [Natural Earth](https://www
 
 **Station metadata and variable availability**
 
-> Macartan, B. P. (2026). *Harmonised station metadata and meteorological variable availability for 2,088 weather stations in Ireland* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25618579
+> Macartan, B. P. (2026). *Harmonised station metadata and meteorological variable availability for 2,088 weather stations in Ireland* (Version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25827679
 
 **Software**
 
-Cite the release you used. The following DOI identifies the earlier v1.8.6 archive. For the v1.9.1 web app, record the version, web address and access date until its own DOI is available.
+Cite the release you used. The following DOI identifies the earlier v1.8.6 archive. For the v1.9.4 web app, record the version, web address and access date until its own DOI is available.
 
 > Macartan, B. P. (2026). *Irish Climate Data: A Research-Oriented Tool for the Extraction, Processing and Completeness Assessment of Historical Meteorological Observations in Ireland* (Version 1.8.6) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25595877
 
