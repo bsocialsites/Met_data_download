@@ -427,7 +427,7 @@ The interactive station map uses coastline data from [Natural Earth](https://www
 
 Cite the release you used. The following DOI identifies the earlier v1.8.6 archive. For the v1.9.4 web app, record the version, web address and access date until its own DOI is available.
 
-> Macartan, B. P. (2026). *Irish Climate Data: A Research-Oriented Tool for the Extraction, Processing and Completeness Assessment of Historical Meteorological Observations in Ireland* (Version 1.8.6) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25595877
+> Macartan, B. P. (2026). *Irish Climate Data: A research tool for the extraction, processing and analysis of historical meteorological observations in Ireland* (Version 1.8.6) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25595877
 
 [![Software v1.8.6 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25595877.svg)](https://doi.org/10.5281/zenodo.25595877)
 
