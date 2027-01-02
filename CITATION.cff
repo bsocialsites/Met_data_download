@@ -4,8 +4,8 @@ message: >-
   and acknowledge Met Éireann as the source of the meteorological observations.
 type: software
 title: >-
-  Irish Climate Data: A Research-Oriented Tool for the Extraction, Processing
-  and Completeness Assessment of Historical Meteorological Observations in Ireland
+  Irish Climate Data: A Research Tool for the Extraction, Processing
+  and Analysis of Historical Meteorological Observations in Ireland
 authors:
   - family-names: Macartan
     given-names: Benjamin Peter
